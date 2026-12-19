@@ -52,7 +52,8 @@ Os nomes dos capítulos e códigos CID-10/CIAP2, do SIGTAP e das categorias est�
 - **Competências fechadas:** uma competência M só é baixada a partir do dia 1º de M + 6, depois do prazo de envio,
   das 4 competências de complementação e da validação do SIAPS. Por isso os números não mudam depois de publicados,
   salvo reprocessamento.
-- **Período:** de janeiro de 2016 em diante (ano atual e os 10 anteriores).
+- **Período:** de abril de 2013 (primeira competência da API pública) em diante. Os anos de 2013 a 2015 estão
+  sendo publicados; a cobertura de cada ano está em [aps/COBERTURA.md](aps/COBERTURA.md).
 
 ## Arquivos
 
