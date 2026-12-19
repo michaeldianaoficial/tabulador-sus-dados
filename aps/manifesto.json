@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "gerado_em": "2026-12-19T19:59:37-03:00",
+ "gerado_em": "2026-12-19T20:43:43-03:00",
  "fonte": {
   "acesso": "público",
   "descricao": "Dados baixados do acesso público do SIAPS: painel público \"Práticas assistenciais\" do Ministério da Saúde, sem login e sem acesso restrito.",
@@ -67,7 +67,7 @@
  "catalogo": {
   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-catalogos/catalogos.json",
   "tamanho": 2641613,
-  "sha256": "c9c601cd4f806a89825a0a91ee0aded7e7a31064841744c3d2a9a51569f62ac7"
+  "sha256": "029bc755b7688a6343ea1235cd08b691ccf306a0254065b4c1bd35a24984607b"
  },
  "arquivos": [
   {
