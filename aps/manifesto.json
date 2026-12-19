@@ -1,0 +1,1291 @@
+{
+ "formato": 1,
+ "gerado_em": "2026-12-19T19:56:33-03:00",
+ "fonte": {
+  "acesso": "público",
+  "descricao": "Dados baixados do acesso público do SIAPS: painel público \"Práticas assistenciais\" do Ministério da Saúde, sem login e sem acesso restrito.",
+  "painel": "https://siaps.saude.gov.br/publico/praticas-assistenciais",
+  "api": "https://apisiaps.saude.gov.br/api/public/praticas-assistenciais",
+  "aviso": "Derivação feita pelo Tabulador SUS a partir de tabelas agregadas por município e competência; não é publicação oficial do Ministério da Saúde."
+ },
+ "repositorio": "https://github.com/michaeldianaoficial/tabulador-sus-dados",
+ "particao": "fatos/aps_<tabela>/ano_arquivo=AAAA/AAAAMM.parquet",
+ "tabelas": {
+  "ac_tipo": {
+   "rotulo": "Atividades coletivas: tipo de atividade",
+   "colunas": {
+    "competencia": "DATE",
+    "municipio": "INTEGER",
+    "tipo_atividade": "SMALLINT",
+    "quantidade": "BIGINT"
+   }
+  }
+ },
+ "catalogo": {
+  "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-catalogos/catalogos.json",
+  "tamanho": 2641613,
+  "sha256": "c9c601cd4f806a89825a0a91ee0aded7e7a31064841744c3d2a9a51569f62ac7"
+ },
+ "arquivos": [
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201601",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/ac_tipo_201601.parquet",
+   "tamanho": 18349,
+   "sha256": "20fcd0ff261967cb69a082fcfad2f5e324a1abd04b5716e90e5e2d853f776239",
+   "linhas": 10605,
+   "quantidade": 125575,
+   "carregado_em": "2026-12-17T23:39:33-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201602",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/ac_tipo_201602.parquet",
+   "tamanho": 22429,
+   "sha256": "e6ebade53febfb7fe39af498d614ea7677288a732edd5e0d81bb45d584ea9009",
+   "linhas": 14070,
+   "quantidade": 191054,
+   "carregado_em": "2026-12-17T23:39:19-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201603",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/ac_tipo_201603.parquet",
+   "tamanho": 29741,
+   "sha256": "25a9966a040812a17b9660a062a2380c8614e5ed53f3007d49baa78b99469ac8",
+   "linhas": 16948,
+   "quantidade": 310283,
+   "carregado_em": "2026-12-17T23:39:16-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201604",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/ac_tipo_201604.parquet",
+   "tamanho": 28874,
+   "sha256": "7a0241582f20f19470ec36a14b8acfd5aa01febc7631a11db1e40b4a1cac17b2",
+   "linhas": 16094,
+   "quantidade": 293992,
+   "carregado_em": "2026-12-17T23:39:05-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201605",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/ac_tipo_201605.parquet",
+   "tamanho": 29431,
+   "sha256": "460964e98b4c61bd6202737b40062828689cbb43e5d511850ca36114b4291b2b",
+   "linhas": 15982,
+   "quantidade": 296068,
+   "carregado_em": "2026-12-17T23:39:01-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201606",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/ac_tipo_201606.parquet",
+   "tamanho": 28087,
+   "sha256": "75b38bb71b2e635dae76cbe0c0a99fd32841858cdfc25f5397e7f06fda76e8d3",
+   "linhas": 15740,
+   "quantidade": 311899,
+   "carregado_em": "2026-12-17T23:39:13-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201607",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/ac_tipo_201607.parquet",
+   "tamanho": 26174,
+   "sha256": "d1412764fed7e329ed37bfd96de393d90a651740a9e1af7a7c414fd195ffbd12",
+   "linhas": 14324,
+   "quantidade": 254260,
+   "carregado_em": "2026-12-17T23:38:58-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201608",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/ac_tipo_201608.parquet",
+   "tamanho": 28922,
+   "sha256": "286ba3aa4a3500980aae13cfa59b9a920487299f92dbd1eb0d3bfac5b719212d",
+   "linhas": 15758,
+   "quantidade": 338096,
+   "carregado_em": "2026-12-17T23:38:52-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201609",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/ac_tipo_201609.parquet",
+   "tamanho": 27522,
+   "sha256": "8200641f816785381c61ebaf8b3eb380e6be29fb3997aa0fb104c2a4512d8692",
+   "linhas": 14610,
+   "quantidade": 298409,
+   "carregado_em": "2026-12-17T23:38:34-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201610",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/ac_tipo_201610.parquet",
+   "tamanho": 26715,
+   "sha256": "9d336c5d5c752b61e24cfd2d1738c5df2fdb943a72c888cf5b0f0fe531f472bd",
+   "linhas": 13718,
+   "quantidade": 248427,
+   "carregado_em": "2026-12-17T23:38:52-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201611",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/ac_tipo_201611.parquet",
+   "tamanho": 25388,
+   "sha256": "ae3b54ef2b9695fad644de539d3aa6f25e7e16b98a2baed375bf6d9ea15eab36",
+   "linhas": 13078,
+   "quantidade": 242534,
+   "carregado_em": "2026-12-17T23:38:48-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201612",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/ac_tipo_201612.parquet",
+   "tamanho": 18913,
+   "sha256": "0cf9c1575ee7c1354c566fec7a87df12e861f465cbebb2d7f864b9f49e286a0e",
+   "linhas": 10004,
+   "quantidade": 151267,
+   "carregado_em": "2026-12-17T23:32:49-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201701",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2017/ac_tipo_201701.parquet",
+   "tamanho": 19892,
+   "sha256": "8680c36bd796a7469406e7630b4fc551bc56e33ec20f7bebddbf1c67b63b0461",
+   "linhas": 11109,
+   "quantidade": 167880,
+   "carregado_em": "2026-12-17T23:33:07-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201702",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2017/ac_tipo_201702.parquet",
+   "tamanho": 26330,
+   "sha256": "8ca7410810dc01e2e3f61d04094dcd890dc799f93c484e5413942fef7463da66",
+   "linhas": 14069,
+   "quantidade": 214938,
+   "carregado_em": "2026-12-17T23:32:48-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201703",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2017/ac_tipo_201703.parquet",
+   "tamanho": 32088,
+   "sha256": "4a62508bf5dafea9c28a9a7f3c969675a81c370c6a302bec6dc07e1ac09153c1",
+   "linhas": 17563,
+   "quantidade": 343305,
+   "carregado_em": "2026-12-17T23:32:41-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201704",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2017/ac_tipo_201704.parquet",
+   "tamanho": 32156,
+   "sha256": "fb2188c58f32771130c00edaf8ba30ff8ce28d5f82c65147bda193674f230587",
+   "linhas": 18288,
+   "quantidade": 333079,
+   "carregado_em": "2026-12-17T23:32:39-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201705",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2017/ac_tipo_201705.parquet",
+   "tamanho": 33223,
+   "sha256": "6336f1b5128659f9c47922fa5a01fd3d821ed53b4a9236f9470bdd911731e2be",
+   "linhas": 18943,
+   "quantidade": 404843,
+   "carregado_em": "2026-12-17T23:32:39-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201706",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2017/ac_tipo_201706.parquet",
+   "tamanho": 32402,
+   "sha256": "cb9f9230e4e033258aa0fa22db59f57bdc51b721502bd3a702b9f449d0c6a8c4",
+   "linhas": 18202,
+   "quantidade": 353885,
+   "carregado_em": "2026-12-17T23:32:24-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201707",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2017/ac_tipo_201707.parquet",
+   "tamanho": 32171,
+   "sha256": "8f271677dc6e7059a810b5da8aa0c2171f9706bb5072743951d513cf507c483c",
+   "linhas": 18200,
+   "quantidade": 321871,
+   "carregado_em": "2026-12-17T23:32:24-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201708",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2017/ac_tipo_201708.parquet",
+   "tamanho": 35613,
+   "sha256": "f05114755dadb8c6aebfa55d6437877084ccaf9e8dd7e588e79ba5a27fa6d631",
+   "linhas": 20517,
+   "quantidade": 458163,
+   "carregado_em": "2026-12-17T23:32:07-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201709",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2017/ac_tipo_201709.parquet",
+   "tamanho": 35818,
+   "sha256": "250e3e630fbf9e11cc0f57760d11cc1351f75bb39492be67ae5c09a28d730953",
+   "linhas": 21171,
+   "quantidade": 462428,
+   "carregado_em": "2026-12-17T23:32:27-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201710",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2017/ac_tipo_201710.parquet",
+   "tamanho": 36486,
+   "sha256": "8cb3756c7b50f5784fd648a5d13f592cbf6d8c94e595589464fd61fd4e715d48",
+   "linhas": 21915,
+   "quantidade": 506652,
+   "carregado_em": "2026-12-17T23:31:47-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201711",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2017/ac_tipo_201711.parquet",
+   "tamanho": 36264,
+   "sha256": "b273933f59a79c44227d4fd5b860b88587e9d97fb8c5bd4504d04bfe97ac902c",
+   "linhas": 21136,
+   "quantidade": 477368,
+   "carregado_em": "2026-12-17T23:31:39-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201712",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2017/ac_tipo_201712.parquet",
+   "tamanho": 29145,
+   "sha256": "38bd05fce601c1d0798f667709ae295fd236ca663236cbd80bd8d3fa4fd48e88",
+   "linhas": 16530,
+   "quantidade": 262306,
+   "carregado_em": "2026-12-17T23:31:37-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201801",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2018/ac_tipo_201801.parquet",
+   "tamanho": 28269,
+   "sha256": "3022b03fac3f2bcde691046199595d3810895e47b0e283ff775d44d46029799c",
+   "linhas": 15276,
+   "quantidade": 263393,
+   "carregado_em": "2026-12-17T23:31:34-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201802",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2018/ac_tipo_201802.parquet",
+   "tamanho": 31339,
+   "sha256": "cbbdb7ae856c3853a8e0ab5e65e846ea94151ac9a610d1c6d8f18fe980c3fbab",
+   "linhas": 17847,
+   "quantidade": 298718,
+   "carregado_em": "2026-12-17T23:31:21-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201803",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2018/ac_tipo_201803.parquet",
+   "tamanho": 35779,
+   "sha256": "1e0f21d2717297cbc0ce7ca0929099f1083c00285b75a36616a78a04c5eb5f66",
+   "linhas": 21363,
+   "quantidade": 500539,
+   "carregado_em": "2026-12-17T23:31:22-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201804",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2018/ac_tipo_201804.parquet",
+   "tamanho": 35675,
+   "sha256": "f2ef9f868ddf8b02f920b8ece994181ace8503f66bb70d46476aa529337f091c",
+   "linhas": 21666,
+   "quantidade": 560724,
+   "carregado_em": "2026-12-17T23:31:30-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201805",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2018/ac_tipo_201805.parquet",
+   "tamanho": 37451,
+   "sha256": "a02e5bfc609e7eca12f0bb8e3f75942680aa183e9f9961959978ba08eaa46515",
+   "linhas": 21634,
+   "quantidade": 536104,
+   "carregado_em": "2026-12-17T23:31:05-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201806",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2018/ac_tipo_201806.parquet",
+   "tamanho": 35425,
+   "sha256": "cc6a403a73f2d1fec3f1168c4facb3e94d2a09171acd612b2880e63f1106e685",
+   "linhas": 20476,
+   "quantidade": 483155,
+   "carregado_em": "2026-12-17T23:31:07-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201807",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2018/ac_tipo_201807.parquet",
+   "tamanho": 33824,
+   "sha256": "e7e979a775020f91a762bb691a56f336e5377a5b3d031a4a0afb7122f3534b1e",
+   "linhas": 19518,
+   "quantidade": 397853,
+   "carregado_em": "2026-12-17T23:31:09-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201808",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2018/ac_tipo_201808.parquet",
+   "tamanho": 37049,
+   "sha256": "bc9ca2afb65f8e65bb60983331f19ddda8855bd9e3c123549dca8be7e6296c4c",
+   "linhas": 21664,
+   "quantidade": 543238,
+   "carregado_em": "2026-12-17T23:30:48-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201809",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2018/ac_tipo_201809.parquet",
+   "tamanho": 35248,
+   "sha256": "9da2750326f1720b412e8cd45a54e38fae80c97e494956f8136625a32130a52d",
+   "linhas": 21187,
+   "quantidade": 508520,
+   "carregado_em": "2026-12-17T23:30:48-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201810",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2018/ac_tipo_201810.parquet",
+   "tamanho": 36990,
+   "sha256": "cfd61ec83f7061ad426eaf8cae3fe7da035ddf84998687c177f3585a002fa2fa",
+   "linhas": 21805,
+   "quantidade": 572772,
+   "carregado_em": "2026-12-17T23:30:42-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201811",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2018/ac_tipo_201811.parquet",
+   "tamanho": 35050,
+   "sha256": "1b10f7b5e5b89e1b73b895c10c5fbefda6c0fdd38786d8a934beebbafdcfb6eb",
+   "linhas": 20524,
+   "quantidade": 487536,
+   "carregado_em": "2026-12-17T23:30:33-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201812",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2018/ac_tipo_201812.parquet",
+   "tamanho": 30262,
+   "sha256": "c24b4e694437e53be9f6e1ed8760a1f11b84f72f2c1182d45aeed38db0494b47",
+   "linhas": 16270,
+   "quantidade": 296262,
+   "carregado_em": "2026-12-17T23:30:20-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201901",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2019/ac_tipo_201901.parquet",
+   "tamanho": 28741,
+   "sha256": "c4069e50d9dd5b766009b8fac48e833b6fab296467d4229f7c04517fdf22a8f1",
+   "linhas": 15499,
+   "quantidade": 332041,
+   "carregado_em": "2026-12-17T23:30:12-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201902",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2019/ac_tipo_201902.parquet",
+   "tamanho": 34204,
+   "sha256": "63411d9cdb1c70744b111a1ea815b243b644c078c3b12b232b13d1c92b956958",
+   "linhas": 19251,
+   "quantidade": 440351,
+   "carregado_em": "2026-12-17T23:30:12-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201903",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2019/ac_tipo_201903.parquet",
+   "tamanho": 35784,
+   "sha256": "219446f96fdcc2dcccff31ac7ed74d637f3030b768272008468f95e91ac50d14",
+   "linhas": 20934,
+   "quantidade": 471717,
+   "carregado_em": "2026-12-17T23:30:04-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201904",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2019/ac_tipo_201904.parquet",
+   "tamanho": 37692,
+   "sha256": "216572b78336d7e89cf0b745d4947fc0910c50f863b45a01b59697898b471162",
+   "linhas": 22215,
+   "quantidade": 587239,
+   "carregado_em": "2026-12-17T23:29:51-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201905",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2019/ac_tipo_201905.parquet",
+   "tamanho": 37959,
+   "sha256": "c4a99d0d9b0bdb72523fef7bcc00bc77f7ef6b51e0e66b9086bd834d96253f29",
+   "linhas": 22497,
+   "quantidade": 614823,
+   "carregado_em": "2026-12-17T23:29:57-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201906",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2019/ac_tipo_201906.parquet",
+   "tamanho": 34735,
+   "sha256": "7767b78c2dec8b6e589fd36ba411b1522a423998f1aed5443820d3003a3e29c4",
+   "linhas": 20885,
+   "quantidade": 459332,
+   "carregado_em": "2026-12-17T23:29:38-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201907",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2019/ac_tipo_201907.parquet",
+   "tamanho": 34115,
+   "sha256": "dd60deebc4f0031d7ba51f4dd1d4a36bda34b0443d8aba44ab2eda026fa5cdbe",
+   "linhas": 20387,
+   "quantidade": 445483,
+   "carregado_em": "2026-12-17T23:29:28-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201908",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2019/ac_tipo_201908.parquet",
+   "tamanho": 37243,
+   "sha256": "4840e25effe90a48763191bcf7c9a992a95ae02876f468897790628b272394b1",
+   "linhas": 22351,
+   "quantidade": 556249,
+   "carregado_em": "2026-12-17T23:29:09-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201909",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2019/ac_tipo_201909.parquet",
+   "tamanho": 37615,
+   "sha256": "f483ddd2cef29e8651154e3f4bf488ca450f1ca9ece13a29c11843e02ec7018c",
+   "linhas": 22416,
+   "quantidade": 587877,
+   "carregado_em": "2026-12-17T23:28:56-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201910",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2019/ac_tipo_201910.parquet",
+   "tamanho": 38013,
+   "sha256": "63ba4ca970a1217ffa87b66fc570d29b8edd5eca4f74ed7a91f7074eecf0af42",
+   "linhas": 22643,
+   "quantidade": 624866,
+   "carregado_em": "2026-12-17T23:29:15-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201911",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2019/ac_tipo_201911.parquet",
+   "tamanho": 36310,
+   "sha256": "2bead114f7bd389b3a0ab7c13ec45faf9899c43a1216c9ba2b984c94e2bce312",
+   "linhas": 21580,
+   "quantidade": 542029,
+   "carregado_em": "2026-12-17T23:29:52-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201912",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2019/ac_tipo_201912.parquet",
+   "tamanho": 29526,
+   "sha256": "5eafbef90423d8ec3717d07602d91701b0f08133ec45b27e2f359006398d9e5c",
+   "linhas": 17019,
+   "quantidade": 304579,
+   "carregado_em": "2026-12-17T23:28:44-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202001",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2020/ac_tipo_202001.parquet",
+   "tamanho": 27532,
+   "sha256": "2cb2bb07879bea5352d6ab4203fccb930a0e53469323f99bc521e17386a89b42",
+   "linhas": 15262,
+   "quantidade": 287348,
+   "carregado_em": "2026-12-17T23:28:42-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202002",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2020/ac_tipo_202002.parquet",
+   "tamanho": 30587,
+   "sha256": "745c224a92714eace7c766679818f48160ea50e0dc2cfbc1d65171967b8c7558",
+   "linhas": 17595,
+   "quantidade": 312743,
+   "carregado_em": "2026-12-17T23:28:37-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202003",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2020/ac_tipo_202003.parquet",
+   "tamanho": 30377,
+   "sha256": "21ce02cd3d8825e83a115ac5b487f8cd8ed8122977ca9b1ebcacf195631fc767",
+   "linhas": 17746,
+   "quantidade": 286015,
+   "carregado_em": "2026-12-17T23:28:27-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202004",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2020/ac_tipo_202004.parquet",
+   "tamanho": 16855,
+   "sha256": "8a574fe7462545d1b0910d7c9b96388fe31684f54cf377f581ab72793bbc288e",
+   "linhas": 8685,
+   "quantidade": 105273,
+   "carregado_em": "2026-12-17T23:28:29-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202005",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2020/ac_tipo_202005.parquet",
+   "tamanho": 17464,
+   "sha256": "1360089d3ef4eed6b59123f4f8372d352cf21b4950666159fd28125542a3d928",
+   "linhas": 8785,
+   "quantidade": 117232,
+   "carregado_em": "2026-12-17T23:27:59-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202006",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2020/ac_tipo_202006.parquet",
+   "tamanho": 17524,
+   "sha256": "5755d38e550564f0b88ae500b7732d902ab5c21d64eb56fcec39a7ce7f54abfc",
+   "linhas": 8851,
+   "quantidade": 123576,
+   "carregado_em": "2026-12-17T23:28:36-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202007",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2020/ac_tipo_202007.parquet",
+   "tamanho": 18022,
+   "sha256": "9ab17c4a1bed89c9f31c82cfc7581c523587aa5a2566036afeb2a788c93d5391",
+   "linhas": 9144,
+   "quantidade": 136855,
+   "carregado_em": "2026-12-17T23:27:56-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202008",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2020/ac_tipo_202008.parquet",
+   "tamanho": 18820,
+   "sha256": "c8da161fa3742ca6cc50c92920fb145f911e97d56b3dcd264e68275921b84c1c",
+   "linhas": 9757,
+   "quantidade": 137898,
+   "carregado_em": "2026-12-17T23:27:53-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202009",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2020/ac_tipo_202009.parquet",
+   "tamanho": 20016,
+   "sha256": "5672a1a30720a0bcfe1ff0a44798ddc4afd0014e2c1ad91475936a45cd20869f",
+   "linhas": 10589,
+   "quantidade": 150203,
+   "carregado_em": "2026-12-17T23:27:51-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202010",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2020/ac_tipo_202010.parquet",
+   "tamanho": 20332,
+   "sha256": "23a9140928ea4be830e7f5a37a76183d05ce76ef1c2f7418b71e83b89a3453ac",
+   "linhas": 11081,
+   "quantidade": 156232,
+   "carregado_em": "2026-12-17T23:27:51-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202011",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2020/ac_tipo_202011.parquet",
+   "tamanho": 18559,
+   "sha256": "f68897a3f0d64174fa4d0605701210135e7438a670d7740af4aaf748590b55c3",
+   "linhas": 9573,
+   "quantidade": 142935,
+   "carregado_em": "2026-12-17T23:27:45-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202012",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2020/ac_tipo_202012.parquet",
+   "tamanho": 15420,
+   "sha256": "511515ff2088126d8029b14b9214599c9b901f054ab14833c337cb679a457861",
+   "linhas": 7368,
+   "quantidade": 103634,
+   "carregado_em": "2026-12-17T23:27:41-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202101",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2021/ac_tipo_202101.parquet",
+   "tamanho": 16800,
+   "sha256": "d61c1b31e45ee8e00ad2b0a01625b7772bd7de6e81a86af7ce04d2437b569c99",
+   "linhas": 8235,
+   "quantidade": 107216,
+   "carregado_em": "2026-12-17T23:27:42-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202102",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2021/ac_tipo_202102.parquet",
+   "tamanho": 18616,
+   "sha256": "2e5650511dcc95898d34ec69316e0e534f438ef854f6cc73eb6910df9262dc85",
+   "linhas": 10131,
+   "quantidade": 129243,
+   "carregado_em": "2026-12-17T23:27:36-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202103",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2021/ac_tipo_202103.parquet",
+   "tamanho": 19738,
+   "sha256": "6f856d7dcc521d9e9b8284cfbb733279de7b3ba7935a692262eb2cbdf9aa8b7d",
+   "linhas": 10830,
+   "quantidade": 152543,
+   "carregado_em": "2026-12-17T23:27:36-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202104",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2021/ac_tipo_202104.parquet",
+   "tamanho": 20044,
+   "sha256": "2122ebe07e51dce8201a58123bd41488363fd66ae5413022ce29864816a3cff9",
+   "linhas": 10860,
+   "quantidade": 154663,
+   "carregado_em": "2026-12-17T23:27:35-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202105",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2021/ac_tipo_202105.parquet",
+   "tamanho": 24201,
+   "sha256": "507c164783220beeb4545e6974db1031db74e927da937b00717f357d414e411f",
+   "linhas": 11903,
+   "quantidade": 189094,
+   "carregado_em": "2026-12-17T23:27:31-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202106",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2021/ac_tipo_202106.parquet",
+   "tamanho": 23521,
+   "sha256": "ad2579535bf65e998c0237ce049e9490382ad8234a9145122225fe03e888d51b",
+   "linhas": 11797,
+   "quantidade": 190599,
+   "carregado_em": "2026-12-17T23:27:33-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202107",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2021/ac_tipo_202107.parquet",
+   "tamanho": 24465,
+   "sha256": "2df8be68eb2fc4a022c7203090fcb2158cb8d827e897b3049934d41927b66fe7",
+   "linhas": 12549,
+   "quantidade": 200932,
+   "carregado_em": "2026-12-17T23:27:26-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202108",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2021/ac_tipo_202108.parquet",
+   "tamanho": 27023,
+   "sha256": "ac1e769ebdcb2c30b089416d36a9af4f8d8dfec5d9c87f9d3e00fd3e04bb7c3a",
+   "linhas": 14864,
+   "quantidade": 256825,
+   "carregado_em": "2026-12-17T23:27:29-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202109",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2021/ac_tipo_202109.parquet",
+   "tamanho": 27941,
+   "sha256": "3ce4bc21ba3bf1b1bd4d3f579682e51cf8cab0fb02482c26562f370a6e23258e",
+   "linhas": 15488,
+   "quantidade": 278633,
+   "carregado_em": "2026-12-17T23:27:25-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202110",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2021/ac_tipo_202110.parquet",
+   "tamanho": 29283,
+   "sha256": "e9d0e1d0a5e89bb02772f7b817f0584b39d246584f1180c9b48aa9f81087b172",
+   "linhas": 16460,
+   "quantidade": 291413,
+   "carregado_em": "2026-12-17T23:27:22-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202111",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2021/ac_tipo_202111.parquet",
+   "tamanho": 29823,
+   "sha256": "30c84a49f83cb8b48d9cd77cb4cf8d3c96195c18c862e5fb106aedabfe7b131e",
+   "linhas": 16841,
+   "quantidade": 324037,
+   "carregado_em": "2026-12-17T23:27:20-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202112",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2021/ac_tipo_202112.parquet",
+   "tamanho": 25970,
+   "sha256": "a7002c967ab329ea47979832bb4432a41e6f5d140477daa711b805b663f20ee7",
+   "linhas": 13735,
+   "quantidade": 223953,
+   "carregado_em": "2026-12-17T23:27:17-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202201",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2022/ac_tipo_202201.parquet",
+   "tamanho": 20284,
+   "sha256": "7fdc7595727fb67e96476e73c42bdc3a73a7a26f6c298a086db087749883bf51",
+   "linhas": 11005,
+   "quantidade": 156515,
+   "carregado_em": "2026-12-17T23:27:13-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202202",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2022/ac_tipo_202202.parquet",
+   "tamanho": 26081,
+   "sha256": "09dcd0a06d9098452a3358a905a63bde06802e618b592b153038c72ee69c3a21",
+   "linhas": 13827,
+   "quantidade": 206202,
+   "carregado_em": "2026-12-17T23:27:09-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202203",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2022/ac_tipo_202203.parquet",
+   "tamanho": 31838,
+   "sha256": "3d626e68cd23f80b0b2c0ff8b5d80f5049667f9111c8e04380a5d0b59350df93",
+   "linhas": 17917,
+   "quantidade": 333974,
+   "carregado_em": "2026-12-17T23:27:05-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202204",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2022/ac_tipo_202204.parquet",
+   "tamanho": 31759,
+   "sha256": "3fc620620147a61f4ca224df1dba88e4bc6c603708c467b6a195b35445e6622d",
+   "linhas": 17726,
+   "quantidade": 328532,
+   "carregado_em": "2026-12-17T23:27:06-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202205",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2022/ac_tipo_202205.parquet",
+   "tamanho": 32486,
+   "sha256": "2fcc1e0f2c75674e3616f5d9b2d97faf361ea683da08236ae147e56a2e345648",
+   "linhas": 18862,
+   "quantidade": 396812,
+   "carregado_em": "2026-12-17T23:27:02-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202206",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2022/ac_tipo_202206.parquet",
+   "tamanho": 30938,
+   "sha256": "d7ec3d4983c059d24434a57ef9d425ac905dc589ad3796863cd7898a5c55b382",
+   "linhas": 17703,
+   "quantidade": 347994,
+   "carregado_em": "2026-12-17T23:26:58-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202207",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2022/ac_tipo_202207.parquet",
+   "tamanho": 30213,
+   "sha256": "12df157430172d9c6964ab24c3b91fc783d340df6d0b4a669bf01681791e79de",
+   "linhas": 16869,
+   "quantidade": 308237,
+   "carregado_em": "2026-12-17T23:26:45-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202208",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2022/ac_tipo_202208.parquet",
+   "tamanho": 33657,
+   "sha256": "0d2cd7bb8a923476f1aab1edc06823483731b717375b44bd5b7da9f88d8de91e",
+   "linhas": 19907,
+   "quantidade": 450363,
+   "carregado_em": "2026-12-17T23:26:50-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202209",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2022/ac_tipo_202209.parquet",
+   "tamanho": 33629,
+   "sha256": "168c7894220bd259b2bf04c732660e43ca7b46848178e57fc60a7a4dff7bfdbb",
+   "linhas": 19468,
+   "quantidade": 431948,
+   "carregado_em": "2026-12-17T23:26:45-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202210",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2022/ac_tipo_202210.parquet",
+   "tamanho": 33386,
+   "sha256": "195c3dcb13403b3a60027bbc1980f24986effd44bbe4907f186d72ff31e1be15",
+   "linhas": 19570,
+   "quantidade": 421343,
+   "carregado_em": "2026-12-17T23:26:38-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202211",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2022/ac_tipo_202211.parquet",
+   "tamanho": 32710,
+   "sha256": "fa2cdbf1877e48593e92d992bc966c6457dfbfd559f2894c1d2f5b28581c7240",
+   "linhas": 18580,
+   "quantidade": 395107,
+   "carregado_em": "2026-12-17T23:26:37-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202212",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2022/ac_tipo_202212.parquet",
+   "tamanho": 27588,
+   "sha256": "495f6e1895ceace015c76dcdb71a28b5b53ceaba2faf4d3cb3c2e6f8fc512c3c",
+   "linhas": 14723,
+   "quantidade": 270050,
+   "carregado_em": "2026-12-17T23:26:36-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202301",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2023/ac_tipo_202301.parquet",
+   "tamanho": 27440,
+   "sha256": "5a13b7613fe8f3fc073454e128e22eb364db2b3a95bf1f51d14fe2e7f5fee69c",
+   "linhas": 14208,
+   "quantidade": 298647,
+   "carregado_em": "2026-12-17T23:26:25-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202302",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2023/ac_tipo_202302.parquet",
+   "tamanho": 29626,
+   "sha256": "8c4a66a672391a77a0b460e3ec89a29f91d704f0b5534fac79262d91c635f29c",
+   "linhas": 16412,
+   "quantidade": 326352,
+   "carregado_em": "2026-12-17T23:26:17-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202303",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2023/ac_tipo_202303.parquet",
+   "tamanho": 35292,
+   "sha256": "4296be526beb032e69f905aea3ebf1f192f74baf9c8ab4036ccf056b3604277d",
+   "linhas": 20244,
+   "quantidade": 535040,
+   "carregado_em": "2026-12-17T23:26:14-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202304",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2023/ac_tipo_202304.parquet",
+   "tamanho": 33284,
+   "sha256": "823c2a2af732982dd7c5389c71f24b3af00b0d010741923106673e56dce008ad",
+   "linhas": 19106,
+   "quantidade": 479333,
+   "carregado_em": "2026-12-17T23:26:12-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202305",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2023/ac_tipo_202305.parquet",
+   "tamanho": 35542,
+   "sha256": "0ab1af14cf6a38cc46799d240ae79879aa7d51292d836307fbd46a7cbbf45de5",
+   "linhas": 20510,
+   "quantidade": 604080,
+   "carregado_em": "2026-12-17T23:26:21-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202306",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2023/ac_tipo_202306.parquet",
+   "tamanho": 34133,
+   "sha256": "20f90a78f565ea79e9536058c99b0140cf21c4035ced614974c00b9c6de10466",
+   "linhas": 19345,
+   "quantidade": 520368,
+   "carregado_em": "2026-12-17T23:26:02-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202307",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2023/ac_tipo_202307.parquet",
+   "tamanho": 32457,
+   "sha256": "279b8a48e668034241c52828a291a9365593622279b61510d2f51ee14d9954da",
+   "linhas": 17946,
+   "quantidade": 442957,
+   "carregado_em": "2026-12-17T23:25:58-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202308",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2023/ac_tipo_202308.parquet",
+   "tamanho": 36452,
+   "sha256": "81710df4e8939c5602c71a99b184c950a5e8eb3ce5df58013b1fab4e529586f4",
+   "linhas": 20498,
+   "quantidade": 612265,
+   "carregado_em": "2026-12-17T23:26:01-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202309",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2023/ac_tipo_202309.parquet",
+   "tamanho": 35279,
+   "sha256": "1ba885f44375e057225ce4e3a8529b1c06e8f4f382b991acb53263f3f7190d81",
+   "linhas": 20103,
+   "quantidade": 562269,
+   "carregado_em": "2026-12-17T23:25:51-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202310",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2023/ac_tipo_202310.parquet",
+   "tamanho": 35704,
+   "sha256": "01713cbf0024fa565e700c04b59b479829036aee81e39efdaa88420868e9b680",
+   "linhas": 20476,
+   "quantidade": 591364,
+   "carregado_em": "2026-12-17T23:25:46-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202311",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2023/ac_tipo_202311.parquet",
+   "tamanho": 34727,
+   "sha256": "c20d23dded7e7a212a81c788e36df019ba03a062924202f7465ef6a5ce34f2dd",
+   "linhas": 19329,
+   "quantidade": 560174,
+   "carregado_em": "2026-12-17T23:25:43-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202312",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2023/ac_tipo_202312.parquet",
+   "tamanho": 29772,
+   "sha256": "6d3416ca195bce48afcf00ab25be3e6f1264db28065816e36fcfbeb9b1032961",
+   "linhas": 15423,
+   "quantidade": 388033,
+   "carregado_em": "2026-12-17T23:25:38-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202401",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2024/ac_tipo_202401.parquet",
+   "tamanho": 28003,
+   "sha256": "d426732a75b6a2ca726c6662aa7fd6b75d6404a7983ad1aff7d3f23274c58c74",
+   "linhas": 14460,
+   "quantidade": 411693,
+   "carregado_em": "2026-12-17T23:25:29-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202402",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2024/ac_tipo_202402.parquet",
+   "tamanho": 30944,
+   "sha256": "5d4973b45fd5517bfe3b51d1f1c3a768d6165e29967744893da9e5159436175f",
+   "linhas": 17028,
+   "quantidade": 470166,
+   "carregado_em": "2026-12-17T23:25:31-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202403",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2024/ac_tipo_202403.parquet",
+   "tamanho": 34729,
+   "sha256": "ff3b96922c69aa9a8be29e78a57893717abea0c29226a36efc8749b5cd6bd32a",
+   "linhas": 19636,
+   "quantidade": 607152,
+   "carregado_em": "2026-12-17T23:25:32-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202404",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2024/ac_tipo_202404.parquet",
+   "tamanho": 36577,
+   "sha256": "a8b7d52007ec3ed7e168c9f63d0355aaab77466116d1824d0daaa89a06a41485",
+   "linhas": 20354,
+   "quantidade": 730535,
+   "carregado_em": "2026-12-17T23:25:21-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202405",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2024/ac_tipo_202405.parquet",
+   "tamanho": 36049,
+   "sha256": "e311a6af23609e5756da9dc347650c1f8d66c2e1071d50937d3d11a7e39e3291",
+   "linhas": 19777,
+   "quantidade": 688664,
+   "carregado_em": "2026-12-17T23:25:18-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202406",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2024/ac_tipo_202406.parquet",
+   "tamanho": 33785,
+   "sha256": "8f7a25455cdbf1cd127b88a47de372e429340c8b47bfc2cd1e3f87e35822b314",
+   "linhas": 18868,
+   "quantidade": 647012,
+   "carregado_em": "2026-12-17T23:25:22-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202407",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2024/ac_tipo_202407.parquet",
+   "tamanho": 32567,
+   "sha256": "36b7a39ff4db94125009e2b2af07d262ab61cd2e46991ebd656d3fde3bc5d91b",
+   "linhas": 17782,
+   "quantidade": 609277,
+   "carregado_em": "2026-12-17T23:25:00-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202408",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2024/ac_tipo_202408.parquet",
+   "tamanho": 35006,
+   "sha256": "44d134cd46bfdcca87576f640432e547a30c26be3de44e008cd8669a14de83c3",
+   "linhas": 19431,
+   "quantidade": 709996,
+   "carregado_em": "2026-12-17T23:25:01-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202409",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2024/ac_tipo_202409.parquet",
+   "tamanho": 35798,
+   "sha256": "c9355d9f0edf9a9c8e3eac95c999f1f8adbae9a98a6cb59cc2d487228dc2682d",
+   "linhas": 18955,
+   "quantidade": 707360,
+   "carregado_em": "2026-12-17T23:24:47-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202410",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2024/ac_tipo_202410.parquet",
+   "tamanho": 34768,
+   "sha256": "a573dbb3194a530087e49f13833176c257e2250cdc330a682bf843efa7667cdc",
+   "linhas": 18941,
+   "quantidade": 735149,
+   "carregado_em": "2026-12-17T23:25:05-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202411",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2024/ac_tipo_202411.parquet",
+   "tamanho": 32829,
+   "sha256": "b50410a144779546fa9e4a62d97529918fd45aae20ea5d93cc7f94ee2785da78",
+   "linhas": 17919,
+   "quantidade": 643318,
+   "carregado_em": "2026-12-17T23:24:52-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202412",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2024/ac_tipo_202412.parquet",
+   "tamanho": 27612,
+   "sha256": "f2eace449ebb78a406dbd0014b118f3f7376f6f7c4a73ea3c95ead2dfa065d71",
+   "linhas": 13276,
+   "quantidade": 435445,
+   "carregado_em": "2026-12-17T23:24:31-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202501",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2025/ac_tipo_202501.parquet",
+   "tamanho": 27825,
+   "sha256": "708c3c440cdd25c40245a6cbe63eced5df5ff3b34e42c044b45fb2fc8488af01",
+   "linhas": 14048,
+   "quantidade": 472048,
+   "carregado_em": "2026-12-17T23:24:25-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202502",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2025/ac_tipo_202502.parquet",
+   "tamanho": 32864,
+   "sha256": "61b79b612b3074382bd90e04512c264406353d470954f3c7b7b3d9131c850218",
+   "linhas": 17868,
+   "quantidade": 588842,
+   "carregado_em": "2026-12-17T23:24:20-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202503",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2025/ac_tipo_202503.parquet",
+   "tamanho": 35365,
+   "sha256": "d84ae000540855914e098b5217fb5e02cb8c5bb03a9b14aedd0eb71eb72d36c9",
+   "linhas": 19913,
+   "quantidade": 664646,
+   "carregado_em": "2026-12-17T23:24:32-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202504",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2025/ac_tipo_202504.parquet",
+   "tamanho": 37253,
+   "sha256": "0d11b32ee4325ee607fe5f55c93e7ca45df77c49f6db740ddc89e7fed5ca1d94",
+   "linhas": 21315,
+   "quantidade": 756985,
+   "carregado_em": "2026-12-17T23:24:09-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202505",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2025/ac_tipo_202505.parquet",
+   "tamanho": 38197,
+   "sha256": "9f65b0467cb5b0d71b82f007870f4cb70385faae13c5c8e7cd09770803969871",
+   "linhas": 22036,
+   "quantidade": 839266,
+   "carregado_em": "2026-12-17T23:24:05-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202506",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2025/ac_tipo_202506.parquet",
+   "tamanho": 35997,
+   "sha256": "a68632f180edba2aa9f9c44af5466e3dd5a6e5bb4d39105ac995a4191fe393e6",
+   "linhas": 20919,
+   "quantidade": 735198,
+   "carregado_em": "2026-12-17T23:23:56-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202507",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2025/ac_tipo_202507.parquet",
+   "tamanho": 36271,
+   "sha256": "4bc584a37f477c076a8de85da4882ef351ae8dd20f3cd485023e5b98d2f5f1d5",
+   "linhas": 21249,
+   "quantidade": 727590,
+   "carregado_em": "2026-12-17T23:24:31-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202508",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2025/ac_tipo_202508.parquet",
+   "tamanho": 38809,
+   "sha256": "032abc6de408734cf18b6e87c618cd40aee715279da9a7e0e3e7d07ec73674f1",
+   "linhas": 23205,
+   "quantidade": 831115,
+   "carregado_em": "2026-12-17T23:23:42-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202509",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2025/ac_tipo_202509.parquet",
+   "tamanho": 40297,
+   "sha256": "05896a5102965400d6bf363c688a98f6f2c8d99c3fbf10a83545323dbcd3efad",
+   "linhas": 23950,
+   "quantidade": 898294,
+   "carregado_em": "2026-12-17T23:23:42-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202510",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2025/ac_tipo_202510.parquet",
+   "tamanho": 39896,
+   "sha256": "28e88b59943d6c6ac816ee64c134c48ea8b9622893c6a1ede5dd4d38fb8ba58c",
+   "linhas": 23921,
+   "quantidade": 886905,
+   "carregado_em": "2026-12-17T23:23:49-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202511",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2025/ac_tipo_202511.parquet",
+   "tamanho": 38369,
+   "sha256": "f0f968a5f97dfb68d3bbc6b31770f59fe67a7cec326fc164915afec7941dbf6b",
+   "linhas": 22656,
+   "quantidade": 773458,
+   "carregado_em": "2026-12-17T23:23:26-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202512",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2025/ac_tipo_202512.parquet",
+   "tamanho": 33546,
+   "sha256": "d03d85c862fe94d1e3353a92f3183eb4014e11ceee0ffdfe982fd6d40d22e5d7",
+   "linhas": 18487,
+   "quantidade": 547472,
+   "carregado_em": "2026-12-17T23:23:26-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202601",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2026/ac_tipo_202601.parquet",
+   "tamanho": 31423,
+   "sha256": "4fbe7af1074dd7b8cae88bf1a9ab9a11379b4ced36dce8c6c60a3087a5aac9a2",
+   "linhas": 17303,
+   "quantidade": 540405,
+   "carregado_em": "2026-12-17T23:23:26-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202602",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2026/ac_tipo_202602.parquet",
+   "tamanho": 34068,
+   "sha256": "9d7d61d299c92169050f60ff61c7f21046e3ba0913dae88138dacf2b42438604",
+   "linhas": 19793,
+   "quantidade": 589896,
+   "carregado_em": "2026-12-17T23:22:11-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202603",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2026/ac_tipo_202603.parquet",
+   "tamanho": 38728,
+   "sha256": "de25a491dde8a4cd6ac1df67b96593a628526121ba7ce5572fafbaabb0f0a036",
+   "linhas": 23467,
+   "quantidade": 879201,
+   "carregado_em": "2026-12-17T23:21:57-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202604",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2026/ac_tipo_202604.parquet",
+   "tamanho": 38607,
+   "sha256": "94c7c4112df235e5d2b27100505b631435dd928ce09af28cc1ee34b701f32c92",
+   "linhas": 22907,
+   "quantidade": 840412,
+   "carregado_em": "2026-12-17T23:21:58-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202605",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2026/ac_tipo_202605.parquet",
+   "tamanho": 39537,
+   "sha256": "280016391e98693951ced3c3bdc2756859e02373af3515e800088a7f7db169fc",
+   "linhas": 23498,
+   "quantidade": 868054,
+   "carregado_em": "2026-12-17T23:21:53-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "202606",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2026/ac_tipo_202606.parquet",
+   "tamanho": 37451,
+   "sha256": "e8eb2014f2cbd3d79b72da3e151a89c06eb001d41b27661b6af375a8f092f6d3",
+   "linhas": 21996,
+   "quantidade": 759044,
+   "carregado_em": "2026-12-17T23:10:28-03:00"
+  }
+ ]
+}
