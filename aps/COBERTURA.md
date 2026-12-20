@@ -4,6 +4,9 @@
 
 | Tabela | Ano | Competências | Linhas | Quantidade | Tamanho |
 |---|---|---|---:|---:|---:|
+| Atividades coletivas: tipo de atividade (`ac_tipo`) | 2013 | 04 a 12/2013 (9) | 6.477 | 69.927 | 0,0 MB |
+| Atividades coletivas: tipo de atividade (`ac_tipo`) | 2014 | 01 a 12/2014 (12) | 38.002 | 587.174 | 0,1 MB |
+| Atividades coletivas: tipo de atividade (`ac_tipo`) | 2015 | 01 a 12/2015 (12) | 107.138 | 1.441.816 | 0,2 MB |
 | Atividades coletivas: tipo de atividade (`ac_tipo`) | 2016 | 01 a 12/2016 (12) | 170.931 | 3.061.864 | 0,3 MB |
 | Atividades coletivas: tipo de atividade (`ac_tipo`) | 2017 | 01 a 12/2017 (12) | 217.643 | 4.306.718 | 0,4 MB |
 | Atividades coletivas: tipo de atividade (`ac_tipo`) | 2018 | 01 a 12/2018 (12) | 239.230 | 5.448.814 | 0,4 MB |
@@ -15,6 +18,9 @@
 | Atividades coletivas: tipo de atividade (`ac_tipo`) | 2024 | 01 a 12/2024 (12) | 216.427 | 7.395.767 | 0,4 MB |
 | Atividades coletivas: tipo de atividade (`ac_tipo`) | 2025 | 01 a 12/2025 (12) | 249.567 | 8.721.819 | 0,4 MB |
 | Atividades coletivas: tipo de atividade (`ac_tipo`) | 2026 | 01 a 06/2026 (6) | 128.964 | 4.477.012 | 0,2 MB |
+| Atendimentos individuais: diagnóstico ou problema (CID-10 e CIAP2), faixa etária e sexo (`ai_diagnostico`) | 2013 | 04 a 12/2013 (9) | 13 | 13 | 0,0 MB |
+| Atendimentos individuais: diagnóstico ou problema (CID-10 e CIAP2), faixa etária e sexo (`ai_diagnostico`) | 2014 | 01 a 12/2014 (12) | 145.073 | 244.192 | 0,4 MB |
+| Atendimentos individuais: diagnóstico ou problema (CID-10 e CIAP2), faixa etária e sexo (`ai_diagnostico`) | 2015 | 01 a 12/2015 (12) | 6.851.579 | 15.061.359 | 13,5 MB |
 | Atendimentos individuais: diagnóstico ou problema (CID-10 e CIAP2), faixa etária e sexo (`ai_diagnostico`) | 2016 | 01 a 12/2016 (12) | 19.410.880 | 54.801.744 | 37,8 MB |
 | Atendimentos individuais: diagnóstico ou problema (CID-10 e CIAP2), faixa etária e sexo (`ai_diagnostico`) | 2017 | 01 a 12/2017 (12) | 29.825.406 | 84.247.355 | 57,3 MB |
 | Atendimentos individuais: diagnóstico ou problema (CID-10 e CIAP2), faixa etária e sexo (`ai_diagnostico`) | 2018 | 01 a 12/2018 (12) | 38.762.313 | 114.928.964 | 74,1 MB |
@@ -26,6 +32,9 @@
 | Atendimentos individuais: diagnóstico ou problema (CID-10 e CIAP2), faixa etária e sexo (`ai_diagnostico`) | 2024 | 01 a 12/2024 (12) | 81.108.821 | 326.554.283 | 153,6 MB |
 | Atendimentos individuais: diagnóstico ou problema (CID-10 e CIAP2), faixa etária e sexo (`ai_diagnostico`) | 2025 | 01 a 12/2025 (12) | 86.001.629 | 360.362.655 | 163,8 MB |
 | Atendimentos individuais: diagnóstico ou problema (CID-10 e CIAP2), faixa etária e sexo (`ai_diagnostico`) | 2026 | 01 a 06/2026 (6) | 45.769.333 | 201.674.662 | 87,8 MB |
+| Atendimentos odontológicos: faixa etária e sexo (`od_faixa_sexo`) | 2013 | 04 a 12/2013 (9) | 3.340 | 67.532 | 0,0 MB |
+| Atendimentos odontológicos: faixa etária e sexo (`od_faixa_sexo`) | 2014 | 01 a 12/2014 (12) | 116.270 | 3.670.886 | 0,2 MB |
+| Atendimentos odontológicos: faixa etária e sexo (`od_faixa_sexo`) | 2015 | 01 a 12/2015 (12) | 617.607 | 14.417.425 | 1,0 MB |
 | Atendimentos odontológicos: faixa etária e sexo (`od_faixa_sexo`) | 2016 | 01 a 12/2016 (12) | 1.033.866 | 36.906.516 | 1,6 MB |
 | Atendimentos odontológicos: faixa etária e sexo (`od_faixa_sexo`) | 2017 | 01 a 12/2017 (12) | 1.142.914 | 35.987.275 | 1,7 MB |
 | Atendimentos odontológicos: faixa etária e sexo (`od_faixa_sexo`) | 2018 | 01 a 12/2018 (12) | 1.228.221 | 46.609.373 | 1,8 MB |
@@ -37,6 +46,9 @@
 | Atendimentos odontológicos: faixa etária e sexo (`od_faixa_sexo`) | 2024 | 01 a 12/2024 (12) | 1.372.343 | 52.602.723 | 2,0 MB |
 | Atendimentos odontológicos: faixa etária e sexo (`od_faixa_sexo`) | 2025 | 01 a 12/2025 (12) | 1.394.765 | 56.875.660 | 2,1 MB |
 | Atendimentos odontológicos: faixa etária e sexo (`od_faixa_sexo`) | 2026 | 01 a 06/2026 (6) | 708.979 | 28.910.710 | 1,0 MB |
+| Procedimentos: procedimento (SIGTAP), faixa etária e sexo (`pr_procedimento`) | 2013 | 04 a 12/2013 (9) | 5.713 | 168.147 | 0,0 MB |
+| Procedimentos: procedimento (SIGTAP), faixa etária e sexo (`pr_procedimento`) | 2014 | 01 a 12/2014 (12) | 334.698 | 11.212.710 | 0,7 MB |
+| Procedimentos: procedimento (SIGTAP), faixa etária e sexo (`pr_procedimento`) | 2015 | 01 a 12/2015 (12) | 4.430.307 | 55.186.512 | 6,7 MB |
 | Procedimentos: procedimento (SIGTAP), faixa etária e sexo (`pr_procedimento`) | 2016 | 01 a 12/2016 (12) | 10.459.080 | 179.053.967 | 15,0 MB |
 | Procedimentos: procedimento (SIGTAP), faixa etária e sexo (`pr_procedimento`) | 2017 | 01 a 12/2017 (12) | 13.554.786 | 207.550.807 | 19,2 MB |
 | Procedimentos: procedimento (SIGTAP), faixa etária e sexo (`pr_procedimento`) | 2018 | 01 a 12/2018 (12) | 17.509.202 | 321.634.489 | 24,9 MB |
@@ -48,6 +60,9 @@
 | Procedimentos: procedimento (SIGTAP), faixa etária e sexo (`pr_procedimento`) | 2024 | 01 a 12/2024 (12) | 35.275.189 | 1.154.288.714 | 51,2 MB |
 | Procedimentos: procedimento (SIGTAP), faixa etária e sexo (`pr_procedimento`) | 2025 | 01 a 12/2025 (12) | 38.160.881 | 1.316.258.079 | 55,8 MB |
 | Procedimentos: procedimento (SIGTAP), faixa etária e sexo (`pr_procedimento`) | 2026 | 01 a 06/2026 (6) | 20.954.866 | 729.049.807 | 30,8 MB |
+| Visitas domiciliares: desfecho, faixa etária e sexo (`vd_desfecho`) | 2013 | 04 a 12/2013 (9) | 6.220 | 337.260 | 0,0 MB |
+| Visitas domiciliares: desfecho, faixa etária e sexo (`vd_desfecho`) | 2014 | 01 a 12/2014 (12) | 269.574 | 20.697.307 | 0,6 MB |
+| Visitas domiciliares: desfecho, faixa etária e sexo (`vd_desfecho`) | 2015 | 01 a 12/2015 (12) | 1.419.605 | 100.680.293 | 2,3 MB |
 | Visitas domiciliares: desfecho, faixa etária e sexo (`vd_desfecho`) | 2016 | 01 a 12/2016 (12) | 2.077.268 | 241.047.453 | 3,4 MB |
 | Visitas domiciliares: desfecho, faixa etária e sexo (`vd_desfecho`) | 2017 | 01 a 12/2017 (12) | 2.593.990 | 300.061.065 | 4,2 MB |
 | Visitas domiciliares: desfecho, faixa etária e sexo (`vd_desfecho`) | 2018 | 01 a 12/2018 (12) | 2.579.280 | 332.654.904 | 4,2 MB |

@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "gerado_em": "2026-12-19T20:43:43-03:00",
+ "gerado_em": "2026-12-20T01:48:09-03:00",
  "fonte": {
   "acesso": "público",
   "descricao": "Dados baixados do acesso público do SIAPS: painel público \"Práticas assistenciais\" do Ministério da Saúde, sem login e sem acesso restrito.",
@@ -70,6 +70,336 @@
   "sha256": "029bc755b7688a6343ea1235cd08b691ccf306a0254065b4c1bd35a24984607b"
  },
  "arquivos": [
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201304",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ac_tipo_201304.parquet",
+   "tamanho": 2809,
+   "sha256": "eed30d2be553eb2b8f1c170c32c03e01bdaa7cb3f6834810365153b70781097f",
+   "linhas": 510,
+   "quantidade": 6183,
+   "carregado_em": "2026-12-19T20:49:11-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201305",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ac_tipo_201305.parquet",
+   "tamanho": 2714,
+   "sha256": "01505d1c0dfa0813e65ee9e1ec5655cb719ce26ff665487cfca330a51b7f4ef7",
+   "linhas": 463,
+   "quantidade": 4783,
+   "carregado_em": "2026-12-19T20:49:04-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201306",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ac_tipo_201306.parquet",
+   "tamanho": 2367,
+   "sha256": "fbd8bac97a0934eee833e227188a052ce40f63585e3f0a6441b6816efa64eae0",
+   "linhas": 368,
+   "quantidade": 4035,
+   "carregado_em": "2026-12-19T20:49:03-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201307",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ac_tipo_201307.parquet",
+   "tamanho": 2277,
+   "sha256": "2208d9aabab2616c302992616df344812a494244a0848a16783c6f7691351619",
+   "linhas": 382,
+   "quantidade": 2438,
+   "carregado_em": "2026-12-19T20:48:54-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201308",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ac_tipo_201308.parquet",
+   "tamanho": 3676,
+   "sha256": "453de16b8c33307ecc30fcbd7083064e34d094c47002a223e16c927a86bd0387",
+   "linhas": 860,
+   "quantidade": 7743,
+   "carregado_em": "2026-12-19T20:48:40-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201309",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ac_tipo_201309.parquet",
+   "tamanho": 3918,
+   "sha256": "c8ad13070f496ffb513814ef11e5c4bbab519158d54ffabb0f783d453c1a6939",
+   "linhas": 915,
+   "quantidade": 9309,
+   "carregado_em": "2026-12-19T20:48:59-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201310",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ac_tipo_201310.parquet",
+   "tamanho": 4471,
+   "sha256": "c60144b7f76ceb790d300adcfd17054ab6bf51d3ce7d6bbdf27db6345fedf547",
+   "linhas": 1122,
+   "quantidade": 13835,
+   "carregado_em": "2026-12-19T20:48:09-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201311",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ac_tipo_201311.parquet",
+   "tamanho": 4590,
+   "sha256": "87122fcb1617af3ca81b6715b62743eb72bed0ae414ca6bb0dff47b8d462a2a8",
+   "linhas": 1203,
+   "quantidade": 16271,
+   "carregado_em": "2026-12-19T20:48:11-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201312",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ac_tipo_201312.parquet",
+   "tamanho": 3114,
+   "sha256": "6f42f0c285e3aaf500c9e2a6578bb4d62a78d6aea07aec7388542b6dc16a3bb0",
+   "linhas": 654,
+   "quantidade": 5330,
+   "carregado_em": "2026-12-19T20:47:43-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201401",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ac_tipo_201401.parquet",
+   "tamanho": 2489,
+   "sha256": "3e84957ab1e2588e04e8e9e3f0d10eb07b0c431175317302d3974e94e22ee3b2",
+   "linhas": 533,
+   "quantidade": 3021,
+   "carregado_em": "2026-12-19T20:47:52-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201402",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ac_tipo_201402.parquet",
+   "tamanho": 4090,
+   "sha256": "06473ce54558c550a2aaa7f8050dd72333151a2c335265bea119c58a4fc6c884",
+   "linhas": 1038,
+   "quantidade": 9648,
+   "carregado_em": "2026-12-19T20:47:33-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201403",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ac_tipo_201403.parquet",
+   "tamanho": 5896,
+   "sha256": "b05714f499ff98d5829fc4f3f7685b322a0d80e6856cfc0e55b28065c1138b81",
+   "linhas": 1715,
+   "quantidade": 19163,
+   "carregado_em": "2026-12-19T20:48:28-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201404",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ac_tipo_201404.parquet",
+   "tamanho": 7930,
+   "sha256": "5adc8310bc8cad3ccdfb1acf019ee5aea599d85cf16c537c7b4a3163663f017d",
+   "linhas": 2572,
+   "quantidade": 56190,
+   "carregado_em": "2026-12-19T20:47:32-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201405",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ac_tipo_201405.parquet",
+   "tamanho": 7129,
+   "sha256": "711e9823dd77764eeb3b67317601be2e5ffac51391a45844c7afec7e2b14aeb2",
+   "linhas": 2349,
+   "quantidade": 43154,
+   "carregado_em": "2026-12-19T20:47:25-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201406",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ac_tipo_201406.parquet",
+   "tamanho": 7325,
+   "sha256": "a7273ebdb791d1b677e661a6a622103d1e60b078a3a67b229e8cb8ff743a3a0c",
+   "linhas": 2630,
+   "quantidade": 38193,
+   "carregado_em": "2026-12-19T20:47:13-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201407",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ac_tipo_201407.parquet",
+   "tamanho": 9191,
+   "sha256": "7841993cb4713753183d1b1014a1e8584443283616b8e60e9a098f3a196edec5",
+   "linhas": 4048,
+   "quantidade": 58322,
+   "carregado_em": "2026-12-19T20:47:12-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201408",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ac_tipo_201408.parquet",
+   "tamanho": 10569,
+   "sha256": "bbb233757ce3d64a9577ff16c37a2f5d3de49b3770b08d909a6c2430a1f2310e",
+   "linhas": 4850,
+   "quantidade": 80814,
+   "carregado_em": "2026-12-19T20:46:56-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201409",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ac_tipo_201409.parquet",
+   "tamanho": 10815,
+   "sha256": "c2c7aab7c6941e7c49ac0af913ef6286dc5492570734ae032692060bc7cafbd0",
+   "linhas": 5006,
+   "quantidade": 88745,
+   "carregado_em": "2026-12-19T20:47:14-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201410",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ac_tipo_201410.parquet",
+   "tamanho": 10300,
+   "sha256": "2a3196353e37c9df3282f387d9d24c97a60fbdd53fb1fb234307f13339d44678",
+   "linhas": 4912,
+   "quantidade": 78917,
+   "carregado_em": "2026-12-19T20:46:21-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201411",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ac_tipo_201411.parquet",
+   "tamanho": 10096,
+   "sha256": "22742fa273be547e561c0f4891a0b95a5430bb94819f5ca26c69ab197918c4f2",
+   "linhas": 4795,
+   "quantidade": 69708,
+   "carregado_em": "2026-12-19T20:47:03-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201412",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ac_tipo_201412.parquet",
+   "tamanho": 8291,
+   "sha256": "c83d5e536faf707911702b30e8286143bf0979ea416d8389c6068f4a6256b4b5",
+   "linhas": 3554,
+   "quantidade": 41299,
+   "carregado_em": "2026-12-19T20:46:27-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201501",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ac_tipo_201501.parquet",
+   "tamanho": 8369,
+   "sha256": "eeb7616aebea10900b9d4cb0f6e6cd383416a802a4bbf2249fbdadd01befd09d",
+   "linhas": 3589,
+   "quantidade": 33007,
+   "carregado_em": "2026-12-19T20:46:06-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201502",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ac_tipo_201502.parquet",
+   "tamanho": 9636,
+   "sha256": "34324a2adfe87a056e9d2df3010e256889682b6a976b4617236377da03b434c0",
+   "linhas": 4547,
+   "quantidade": 45188,
+   "carregado_em": "2026-12-19T20:46:10-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201503",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ac_tipo_201503.parquet",
+   "tamanho": 12749,
+   "sha256": "68f889e2bc7338055ccc9e2af3b61f0907ede78998df4e915f1c469f7eec93f9",
+   "linhas": 6558,
+   "quantidade": 91833,
+   "carregado_em": "2026-12-19T20:46:14-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201504",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ac_tipo_201504.parquet",
+   "tamanho": 14024,
+   "sha256": "019f78371dbcc613d0dac4728e0bd4bc6de5805a9da2728b3db88c177838c76e",
+   "linhas": 7364,
+   "quantidade": 104726,
+   "carregado_em": "2026-12-19T20:45:54-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201505",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ac_tipo_201505.parquet",
+   "tamanho": 16311,
+   "sha256": "77905912d3d3d5081407b12802b56c3929e5006d8b2d94d07d68fd62970d50f1",
+   "linhas": 8866,
+   "quantidade": 128322,
+   "carregado_em": "2026-12-19T20:45:51-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201506",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ac_tipo_201506.parquet",
+   "tamanho": 16876,
+   "sha256": "613e3cf5adfa20f464f04fd706e9969f7f7bf6fc05be6b152e0895c2522081ca",
+   "linhas": 9705,
+   "quantidade": 121614,
+   "carregado_em": "2026-12-19T20:45:29-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201507",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ac_tipo_201507.parquet",
+   "tamanho": 16265,
+   "sha256": "e7d376cfc18362f27fba3ded513845e0b3d6ffbd0d0441078124609bce4f11c0",
+   "linhas": 9457,
+   "quantidade": 107368,
+   "carregado_em": "2026-12-19T20:44:54-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201508",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ac_tipo_201508.parquet",
+   "tamanho": 18958,
+   "sha256": "09e473b20c10c3dee88c47a5855f01aa7f808d5abfa528c776b754e0f2c5532c",
+   "linhas": 11244,
+   "quantidade": 165581,
+   "carregado_em": "2026-12-19T20:45:33-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201509",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ac_tipo_201509.parquet",
+   "tamanho": 19622,
+   "sha256": "b23bfa5bc6086119096a527278257f513fd69990f290ce01f5ddfffebab2e396",
+   "linhas": 11567,
+   "quantidade": 176492,
+   "carregado_em": "2026-12-19T20:45:09-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201510",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ac_tipo_201510.parquet",
+   "tamanho": 20413,
+   "sha256": "374862b0cbdce478b56e6e66503014e1352e8463cf03dbb44798462e6e2390c6",
+   "linhas": 12170,
+   "quantidade": 185050,
+   "carregado_em": "2026-12-19T20:44:37-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201511",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ac_tipo_201511.parquet",
+   "tamanho": 20234,
+   "sha256": "7f84ee18cb842aed2ea863b0ac348dbe11a9297b7dbf05092e660b6133721700",
+   "linhas": 12091,
+   "quantidade": 175290,
+   "carregado_em": "2026-12-19T20:44:27-03:00"
+  },
+  {
+   "tabela": "ac_tipo",
+   "competencia": "201512",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ac_tipo_201512.parquet",
+   "tamanho": 17344,
+   "sha256": "84c0b3e5f341d6620f12b4174db2b4766ae7505c04899910c5311ba828c9b02e",
+   "linhas": 9980,
+   "quantidade": 107345,
+   "carregado_em": "2026-12-19T20:44:11-03:00"
+  },
   {
    "tabela": "ac_tipo",
    "competencia": "201601",
@@ -1329,6 +1659,336 @@
    "linhas": 21996,
    "quantidade": 759044,
    "carregado_em": "2026-12-17T23:10:28-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201304",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ai_diagnostico_201304.parquet",
+   "tamanho": 214,
+   "sha256": "0f174afa5142062473a8c5c0a9dbcae84ba32c2e1f7fffaa7b8f0f94a64d9571",
+   "linhas": 0,
+   "quantidade": 0,
+   "carregado_em": "2026-12-20T01:47:26-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201305",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ai_diagnostico_201305.parquet",
+   "tamanho": 214,
+   "sha256": "0f174afa5142062473a8c5c0a9dbcae84ba32c2e1f7fffaa7b8f0f94a64d9571",
+   "linhas": 0,
+   "quantidade": 0,
+   "carregado_em": "2026-12-20T01:46:11-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201306",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ai_diagnostico_201306.parquet",
+   "tamanho": 214,
+   "sha256": "0f174afa5142062473a8c5c0a9dbcae84ba32c2e1f7fffaa7b8f0f94a64d9571",
+   "linhas": 0,
+   "quantidade": 0,
+   "carregado_em": "2026-12-20T01:42:08-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201307",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ai_diagnostico_201307.parquet",
+   "tamanho": 214,
+   "sha256": "0f174afa5142062473a8c5c0a9dbcae84ba32c2e1f7fffaa7b8f0f94a64d9571",
+   "linhas": 0,
+   "quantidade": 0,
+   "carregado_em": "2026-12-20T01:36:51-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201308",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ai_diagnostico_201308.parquet",
+   "tamanho": 214,
+   "sha256": "0f174afa5142062473a8c5c0a9dbcae84ba32c2e1f7fffaa7b8f0f94a64d9571",
+   "linhas": 0,
+   "quantidade": 0,
+   "carregado_em": "2026-12-20T01:34:23-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201309",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ai_diagnostico_201309.parquet",
+   "tamanho": 214,
+   "sha256": "0f174afa5142062473a8c5c0a9dbcae84ba32c2e1f7fffaa7b8f0f94a64d9571",
+   "linhas": 0,
+   "quantidade": 0,
+   "carregado_em": "2026-12-20T01:29:07-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201310",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ai_diagnostico_201310.parquet",
+   "tamanho": 214,
+   "sha256": "0f174afa5142062473a8c5c0a9dbcae84ba32c2e1f7fffaa7b8f0f94a64d9571",
+   "linhas": 0,
+   "quantidade": 0,
+   "carregado_em": "2026-12-20T01:23:47-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201311",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ai_diagnostico_201311.parquet",
+   "tamanho": 214,
+   "sha256": "0f174afa5142062473a8c5c0a9dbcae84ba32c2e1f7fffaa7b8f0f94a64d9571",
+   "linhas": 0,
+   "quantidade": 0,
+   "carregado_em": "2026-12-20T01:21:44-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201312",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ai_diagnostico_201312.parquet",
+   "tamanho": 1361,
+   "sha256": "f7aca86314014df0cf41f16fd7d6d8aa617c1ddb19ee245abc01da0da4d77b8a",
+   "linhas": 13,
+   "quantidade": 13,
+   "carregado_em": "2026-12-20T01:16:40-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201401",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ai_diagnostico_201401.parquet",
+   "tamanho": 2036,
+   "sha256": "b618000641a1991ce8579482d20b6545c75190527e3be3089aac84f40984a273",
+   "linhas": 145,
+   "quantidade": 151,
+   "carregado_em": "2026-12-20T01:09:43-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201402",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ai_diagnostico_201402.parquet",
+   "tamanho": 1788,
+   "sha256": "98d7a38d5480866a57d1efd0507ed1226134b42cb16ab9f8fbf0ec02624310ca",
+   "linhas": 96,
+   "quantidade": 101,
+   "carregado_em": "2026-12-20T01:11:20-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201403",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ai_diagnostico_201403.parquet",
+   "tamanho": 1446,
+   "sha256": "d58ed214c5c9fdc900572b581aec33f0c51e88f0d5b4829215abff47ac49b390",
+   "linhas": 30,
+   "quantidade": 31,
+   "carregado_em": "2026-12-20T01:05:40-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201404",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ai_diagnostico_201404.parquet",
+   "tamanho": 1680,
+   "sha256": "79668942313fd303cf1b48005dda20c33a80f70b1c57f3dc864e2430814b00ae",
+   "linhas": 63,
+   "quantidade": 64,
+   "carregado_em": "2026-12-20T00:56:09-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201405",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ai_diagnostico_201405.parquet",
+   "tamanho": 1698,
+   "sha256": "5b98fd4c513f08315554721bcc011286a7c1985feef0d356201ab061693ca7dc",
+   "linhas": 58,
+   "quantidade": 75,
+   "carregado_em": "2026-12-20T00:54:18-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201406",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ai_diagnostico_201406.parquet",
+   "tamanho": 1778,
+   "sha256": "e158af0e0177ac16c3ca4a51b8f314eea0d18a376e2ad06bf844887182a67df6",
+   "linhas": 74,
+   "quantidade": 79,
+   "carregado_em": "2026-12-20T00:55:18-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201407",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ai_diagnostico_201407.parquet",
+   "tamanho": 3286,
+   "sha256": "a066dd438469f3d82527b8e031548b8b223c14ebfa2681abddf7a0a1ed845773",
+   "linhas": 490,
+   "quantidade": 678,
+   "carregado_em": "2026-12-20T00:39:36-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201408",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ai_diagnostico_201408.parquet",
+   "tamanho": 9835,
+   "sha256": "5eabd09c6941fcec442b97a7cdbe598b7914b19c2cb8fab21acc92ade02c685f",
+   "linhas": 3278,
+   "quantidade": 7986,
+   "carregado_em": "2026-12-20T00:39:33-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201409",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ai_diagnostico_201409.parquet",
+   "tamanho": 30874,
+   "sha256": "90cdab64a85e891e25cedd44dd64206abc71e2f0d5c04492f8d7840b04b336e1",
+   "linhas": 9663,
+   "quantidade": 21831,
+   "carregado_em": "2026-12-20T00:38:48-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201410",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ai_diagnostico_201410.parquet",
+   "tamanho": 50197,
+   "sha256": "933db438100b407965a6cf06cbd9be8b2acd5602598284e6103bab1caf825909",
+   "linhas": 18002,
+   "quantidade": 32255,
+   "carregado_em": "2026-12-20T00:13:04-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201411",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ai_diagnostico_201411.parquet",
+   "tamanho": 113342,
+   "sha256": "976dccf8058547f67d3bb8b8871c3abd1bd805ae55d3a45a196c69a1305cd70e",
+   "linhas": 49449,
+   "quantidade": 77958,
+   "carregado_em": "2026-12-20T00:12:19-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201412",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/ai_diagnostico_201412.parquet",
+   "tamanho": 150388,
+   "sha256": "906930d124713e2ee960bb5ca26e1605e337d444acb0387531ba5384581fa91b",
+   "linhas": 63725,
+   "quantidade": 102983,
+   "carregado_em": "2026-12-20T00:10:38-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201501",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ai_diagnostico_201501.parquet",
+   "tamanho": 240658,
+   "sha256": "a864ad693bbb97d1337950ec13eea5cda24b24572f337720d8a033124c386d0e",
+   "linhas": 110398,
+   "quantidade": 198361,
+   "carregado_em": "2026-12-19T23:47:08-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201502",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ai_diagnostico_201502.parquet",
+   "tamanho": 276030,
+   "sha256": "e0c0d1c11ba4d1e63b50b7e6f65f11e7782e1311abf1deec057c07ac221781e1",
+   "linhas": 126194,
+   "quantidade": 227223,
+   "carregado_em": "2026-12-19T23:46:39-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201503",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ai_diagnostico_201503.parquet",
+   "tamanho": 428510,
+   "sha256": "0373d178f9893859f5008fce82dda10214365914a5d8ccce8ffa3f733dfd261d",
+   "linhas": 201911,
+   "quantidade": 382961,
+   "carregado_em": "2026-12-19T23:46:06-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201504",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ai_diagnostico_201504.parquet",
+   "tamanho": 448805,
+   "sha256": "de2e2ba01aee5d02dc4255b1c784ddca3ebb702dc278b3bc19b8ea6a6f306307",
+   "linhas": 213666,
+   "quantidade": 384560,
+   "carregado_em": "2026-12-19T23:15:59-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201505",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ai_diagnostico_201505.parquet",
+   "tamanho": 730457,
+   "sha256": "4151d885437582f2ea0aa280dc73ba74b70355e80bc35aa4e68c9cec0e1d3222",
+   "linhas": 354703,
+   "quantidade": 699932,
+   "carregado_em": "2026-12-19T23:19:16-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201506",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ai_diagnostico_201506.parquet",
+   "tamanho": 1009817,
+   "sha256": "7f2eb02c669e6c8cdf4c86b39e7cde6a8148fb6f9037745113937cd4016e3ffd",
+   "linhas": 494370,
+   "quantidade": 957186,
+   "carregado_em": "2026-12-19T23:19:55-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201507",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ai_diagnostico_201507.parquet",
+   "tamanho": 1232149,
+   "sha256": "936accd7160326a68d47f4fe0a26c6788a63f5c6b60201269022f12a9ede6f3e",
+   "linhas": 605215,
+   "quantidade": 1160279,
+   "carregado_em": "2026-12-19T22:36:52-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201508",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ai_diagnostico_201508.parquet",
+   "tamanho": 1676239,
+   "sha256": "d291dbc6b6468f6909bcc296d2cfe27b4a6e0f8768253413b91a2ea04f3dff98",
+   "linhas": 829216,
+   "quantidade": 1707041,
+   "carregado_em": "2026-12-19T22:38:38-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201509",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ai_diagnostico_201509.parquet",
+   "tamanho": 1907033,
+   "sha256": "061e21bd3cec9cd3eb66e110321f7d44b4704e8a51466c699f94bbf748698ecc",
+   "linhas": 933783,
+   "quantidade": 2098255,
+   "carregado_em": "2026-12-19T22:38:21-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201510",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ai_diagnostico_201510.parquet",
+   "tamanho": 2022328,
+   "sha256": "f6b283efd0d91cb088d9c0d02a28e7ebf8dab844dd29c55e156876ea52197df6",
+   "linhas": 983566,
+   "quantidade": 2347206,
+   "carregado_em": "2026-12-19T21:03:55-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201511",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ai_diagnostico_201511.parquet",
+   "tamanho": 2174352,
+   "sha256": "b5b03d7909b73e1dfcdf9319dcf89bf2e57416ab04f00781a03cad5f7425e7cd",
+   "linhas": 1053159,
+   "quantidade": 2504698,
+   "carregado_em": "2026-12-19T21:03:51-03:00"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "201512",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/ai_diagnostico_201512.parquet",
+   "tamanho": 1974955,
+   "sha256": "d9905a9dadefed58d93f4bfd8f81a8b011b1c7ae947161dd54a8f5208c51a10f",
+   "linhas": 945398,
+   "quantidade": 2393657,
+   "carregado_em": "2026-12-19T21:03:11-03:00"
   },
   {
    "tabela": "ai_diagnostico",
@@ -2592,6 +3252,336 @@
   },
   {
    "tabela": "od_faixa_sexo",
+   "competencia": "201304",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/od_faixa_sexo_201304.parquet",
+   "tamanho": 1099,
+   "sha256": "e50643fc8a383876151ab7fed94a90e6150375276ddd2bbc5142b460b9354e6f",
+   "linhas": 20,
+   "quantidade": 28,
+   "carregado_em": "2026-12-19T20:57:37-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201305",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/od_faixa_sexo_201305.parquet",
+   "tamanho": 1029,
+   "sha256": "ff7a1bea56962931974853bc5ac8969dba510a92490e18692483e6bacc44c7dc",
+   "linhas": 21,
+   "quantidade": 172,
+   "carregado_em": "2026-12-19T20:57:25-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201306",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/od_faixa_sexo_201306.parquet",
+   "tamanho": 1230,
+   "sha256": "b782b1343da68a3ea0175a935243a2c3d549bcd3f8f94bd8e9940b16f8f4a4d7",
+   "linhas": 57,
+   "quantidade": 549,
+   "carregado_em": "2026-12-19T20:57:02-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201307",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/od_faixa_sexo_201307.parquet",
+   "tamanho": 1644,
+   "sha256": "d56c647fca4205d41e96a096633e0794bd235ce44d780a7fe4b452a69957b240",
+   "linhas": 200,
+   "quantidade": 4418,
+   "carregado_em": "2026-12-19T20:56:45-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201308",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/od_faixa_sexo_201308.parquet",
+   "tamanho": 2003,
+   "sha256": "61dbc88cd4a59374a06615ba291ab0f68f857f6867dcf5e099d0d9d19594219e",
+   "linhas": 338,
+   "quantidade": 7126,
+   "carregado_em": "2026-12-19T20:56:31-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201309",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/od_faixa_sexo_201309.parquet",
+   "tamanho": 2185,
+   "sha256": "2a3dfb8a157d09c9065f819c8a3d602bbf20fff91cd1695742916fd756c8e2d6",
+   "linhas": 433,
+   "quantidade": 9216,
+   "carregado_em": "2026-12-19T20:55:36-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201310",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/od_faixa_sexo_201310.parquet",
+   "tamanho": 3024,
+   "sha256": "80ac9d1f94743ed26cc75fe09e60e19bca4fd0e6db7ce9e5c35219853da3d1ca",
+   "linhas": 654,
+   "quantidade": 14137,
+   "carregado_em": "2026-12-19T20:55:23-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201311",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/od_faixa_sexo_201311.parquet",
+   "tamanho": 3461,
+   "sha256": "2fa67946bd65727fe875cd9151a8edaed74d7223d4cf88eb6bcae0c800074656",
+   "linhas": 803,
+   "quantidade": 18046,
+   "carregado_em": "2026-12-19T20:55:17-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201312",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/od_faixa_sexo_201312.parquet",
+   "tamanho": 3324,
+   "sha256": "3fad546a2b07d40358ca6dd1f9331bd9ee593b84319609571f2a191db2a0efa9",
+   "linhas": 814,
+   "quantidade": 13840,
+   "carregado_em": "2026-12-19T20:54:48-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201401",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/od_faixa_sexo_201401.parquet",
+   "tamanho": 5584,
+   "sha256": "4d42fac5fe951c216269a291657fe7f19d9a6a9b98ed044ffec50da151a7d738",
+   "linhas": 1832,
+   "quantidade": 29052,
+   "carregado_em": "2026-12-19T20:54:21-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201402",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/od_faixa_sexo_201402.parquet",
+   "tamanho": 6626,
+   "sha256": "b1555086a997082480a03ef2f4851129580967345a792e42b4117cafb1a506d1",
+   "linhas": 2084,
+   "quantidade": 38477,
+   "carregado_em": "2026-12-19T20:54:00-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201403",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/od_faixa_sexo_201403.parquet",
+   "tamanho": 6876,
+   "sha256": "e7e7473feda4659c384c2a55a2b7b5727c560f9eaa218628f184afc485840af2",
+   "linhas": 2264,
+   "quantidade": 42991,
+   "carregado_em": "2026-12-19T20:53:38-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201404",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/od_faixa_sexo_201404.parquet",
+   "tamanho": 7974,
+   "sha256": "ff3fd6bfe463ef9adcc3b62b2aeab2fa3a80f0399df32737e26e2bf029228770",
+   "linhas": 2828,
+   "quantidade": 59513,
+   "carregado_em": "2026-12-19T20:53:08-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201405",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/od_faixa_sexo_201405.parquet",
+   "tamanho": 10041,
+   "sha256": "ec2f6d62bfe393e24addac770569ce891ac9bdce13e636adde623e56322d7dda",
+   "linhas": 3598,
+   "quantidade": 87903,
+   "carregado_em": "2026-12-19T20:53:09-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201406",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/od_faixa_sexo_201406.parquet",
+   "tamanho": 15166,
+   "sha256": "562b178ad75ccd79354cf42b5c50c838a783b5fea9e09b27ca3551da64704470",
+   "linhas": 6625,
+   "quantidade": 156958,
+   "carregado_em": "2026-12-19T20:52:14-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201407",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/od_faixa_sexo_201407.parquet",
+   "tamanho": 28719,
+   "sha256": "694dc95bc9f9ba667d99fd9517b8d6b5f1e9c66ed8c859b9f22729b8c8b9c64b",
+   "linhas": 12424,
+   "quantidade": 434231,
+   "carregado_em": "2026-12-19T20:52:00-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201408",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/od_faixa_sexo_201408.parquet",
+   "tamanho": 31864,
+   "sha256": "1128eeff6727cfed9ed405dc03bfcf8b05d26512c3b1c3bafe77335f23b616e0",
+   "linhas": 13825,
+   "quantidade": 503424,
+   "carregado_em": "2026-12-19T20:51:54-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201409",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/od_faixa_sexo_201409.parquet",
+   "tamanho": 34239,
+   "sha256": "3283462dcbf9dc9b741c83a36761df6347e8667f8bb798d145abc9f75691a7e4",
+   "linhas": 14910,
+   "quantidade": 535908,
+   "carregado_em": "2026-12-19T20:50:39-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201410",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/od_faixa_sexo_201410.parquet",
+   "tamanho": 35570,
+   "sha256": "b3d6291803ac52bb01d80ebddeaced5834ceda9548d19d6a53ad70d671a99060",
+   "linhas": 16541,
+   "quantidade": 486280,
+   "carregado_em": "2026-12-19T20:50:24-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201411",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/od_faixa_sexo_201411.parquet",
+   "tamanho": 39151,
+   "sha256": "11eddb0396df39b45c4b936176d6921e8d214718ab09209ac6b2c3d3e4147954",
+   "linhas": 19850,
+   "quantidade": 784927,
+   "carregado_em": "2026-12-19T20:50:20-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201412",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/od_faixa_sexo_201412.parquet",
+   "tamanho": 36828,
+   "sha256": "1aff85666c94d7340d8f72da90cc4ce10b56c1f09bc38c784370864b99c87bc0",
+   "linhas": 19489,
+   "quantidade": 511222,
+   "carregado_em": "2026-12-19T20:48:25-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201501",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/od_faixa_sexo_201501.parquet",
+   "tamanho": 43839,
+   "sha256": "810f022d5f7830df943956e5c8d123eda89e6405cdb88ae5705f9400ec97e0e3",
+   "linhas": 24193,
+   "quantidade": 659412,
+   "carregado_em": "2026-12-19T20:47:47-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201502",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/od_faixa_sexo_201502.parquet",
+   "tamanho": 51817,
+   "sha256": "6a82c5c99d644300a72fb6a29a2686cebabd5f535629b727f16e8753f78b279f",
+   "linhas": 28105,
+   "quantidade": 509898,
+   "carregado_em": "2026-12-19T20:48:26-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201503",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/od_faixa_sexo_201503.parquet",
+   "tamanho": 58954,
+   "sha256": "ec775596635b2117edbe1c53ba35d8eac32c8bb8d320fb634c0ed25a8577afcd",
+   "linhas": 33205,
+   "quantidade": 941830,
+   "carregado_em": "2026-12-19T20:47:32-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201504",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/od_faixa_sexo_201504.parquet",
+   "tamanho": 60279,
+   "sha256": "01ee940561ec9dd7d04880a375ea17b5e6c0c93ec3846d57ccac58dbef949bd2",
+   "linhas": 36025,
+   "quantidade": 735185,
+   "carregado_em": "2026-12-19T20:48:13-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201505",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/od_faixa_sexo_201505.parquet",
+   "tamanho": 79049,
+   "sha256": "ea058563001a7f63b676f132dea4d48d671984f5869885feed0d8f51c1049e94",
+   "linhas": 47597,
+   "quantidade": 1325699,
+   "carregado_em": "2026-12-19T20:46:32-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201506",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/od_faixa_sexo_201506.parquet",
+   "tamanho": 89143,
+   "sha256": "3eb8c5f7f4c849b737fe17bb029bf8e3a1c93650ec2d3e18041fc55888f80fb8",
+   "linhas": 56718,
+   "quantidade": 1301862,
+   "carregado_em": "2026-12-19T20:45:53-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201507",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/od_faixa_sexo_201507.parquet",
+   "tamanho": 92833,
+   "sha256": "696823fb8c7fcdc11717e8228fde3ecd2c3e326747c8e4a8f9b14fe2aa227e93",
+   "linhas": 59926,
+   "quantidade": 1271267,
+   "carregado_em": "2026-12-19T20:45:58-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201508",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/od_faixa_sexo_201508.parquet",
+   "tamanho": 99263,
+   "sha256": "e4723fe4b2e31f404101c0c5f8b936ccf29b7daaa7156155dcb109fe400b8aa6",
+   "linhas": 64049,
+   "quantidade": 1652049,
+   "carregado_em": "2026-12-19T20:46:01-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201509",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/od_faixa_sexo_201509.parquet",
+   "tamanho": 100290,
+   "sha256": "bf9310c4efa81966db8bb274fca4cb4a574173b8fe2d0365c8ef20b54139e3c1",
+   "linhas": 65179,
+   "quantidade": 1663334,
+   "carregado_em": "2026-12-19T20:45:18-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201510",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/od_faixa_sexo_201510.parquet",
+   "tamanho": 106841,
+   "sha256": "0e45357220b2912a9033a15c0801326c0209385214f38fd502555aa8a92c467d",
+   "linhas": 66864,
+   "quantidade": 1532772,
+   "carregado_em": "2026-12-19T20:45:01-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201511",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/od_faixa_sexo_201511.parquet",
+   "tamanho": 109638,
+   "sha256": "0edfb59e6ac0c16d6480211be1a2f15ee90be60b04c9c1417013d010b2e9890e",
+   "linhas": 69041,
+   "quantidade": 1606147,
+   "carregado_em": "2026-12-19T20:45:02-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
+   "competencia": "201512",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/od_faixa_sexo_201512.parquet",
+   "tamanho": 105187,
+   "sha256": "a1a617801042156175d5451e11bf746ea788b653cd03c181738d23f436f52c5c",
+   "linhas": 66705,
+   "quantidade": 1217970,
+   "carregado_em": "2026-12-19T20:44:11-03:00"
+  },
+  {
+   "tabela": "od_faixa_sexo",
    "competencia": "201601",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/od_faixa_sexo_201601.parquet",
    "tamanho": 122581,
@@ -3852,6 +4842,336 @@
   },
   {
    "tabela": "pr_procedimento",
+   "competencia": "201304",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/pr_procedimento_201304.parquet",
+   "tamanho": 1269,
+   "sha256": "1b777944899c96cbf42b9f76a38f3fce4924d7801b183796fe4cc092385e218d",
+   "linhas": 20,
+   "quantidade": 214,
+   "carregado_em": "2026-12-19T21:59:15-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201305",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/pr_procedimento_201305.parquet",
+   "tamanho": 1227,
+   "sha256": "8ac081daced860d23c57bada2d41e7d94280efdd67a290df0b9e3de96b5b0ff1",
+   "linhas": 11,
+   "quantidade": 148,
+   "carregado_em": "2026-12-19T21:59:11-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201306",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/pr_procedimento_201306.parquet",
+   "tamanho": 1504,
+   "sha256": "cd4b89f32f45649ae0a58f837858cfa0ec883c6ab2727be23ce21304ad88764f",
+   "linhas": 73,
+   "quantidade": 814,
+   "carregado_em": "2026-12-19T21:59:09-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201307",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/pr_procedimento_201307.parquet",
+   "tamanho": 2367,
+   "sha256": "a191c255f4297b061d73549cb05870247bf9cb4cbb83fca9b339c9e7b81b18be",
+   "linhas": 312,
+   "quantidade": 8468,
+   "carregado_em": "2026-12-19T21:58:54-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201308",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/pr_procedimento_201308.parquet",
+   "tamanho": 2814,
+   "sha256": "01ec4dd1145cb165745545b6f7e85e807dcdf70c5607a62488904d21cebd58a0",
+   "linhas": 528,
+   "quantidade": 15358,
+   "carregado_em": "2026-12-19T21:58:48-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201309",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/pr_procedimento_201309.parquet",
+   "tamanho": 3927,
+   "sha256": "8a273a1d1b1005368479724332c2103fbb002ebee3210b7a00b8454826d60caa",
+   "linhas": 696,
+   "quantidade": 18945,
+   "carregado_em": "2026-12-19T21:58:47-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201310",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/pr_procedimento_201310.parquet",
+   "tamanho": 4991,
+   "sha256": "1871fb4307aef8b651db2c939131b83c50ba78f9dc7a3a6bbbb06d5c08fafd0f",
+   "linhas": 1160,
+   "quantidade": 34522,
+   "carregado_em": "2026-12-19T21:58:30-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201311",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/pr_procedimento_201311.parquet",
+   "tamanho": 5771,
+   "sha256": "622719b608f5f50b2305fc71f7759d49099599434268967b5ca9cfd321b1ae5f",
+   "linhas": 1440,
+   "quantidade": 50731,
+   "carregado_em": "2026-12-19T21:58:27-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201312",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/pr_procedimento_201312.parquet",
+   "tamanho": 5713,
+   "sha256": "2eaf349f6957292d47a3be08b2a3c587910e56e57897a584174c017112aa9093",
+   "linhas": 1473,
+   "quantidade": 38947,
+   "carregado_em": "2026-12-19T21:58:25-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201401",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/pr_procedimento_201401.parquet",
+   "tamanho": 11651,
+   "sha256": "ca3396719232db59c3c1796c89c43173c50f980248e4cfefcf47c1351ea814fd",
+   "linhas": 3496,
+   "quantidade": 78076,
+   "carregado_em": "2026-12-19T21:58:05-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201402",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/pr_procedimento_201402.parquet",
+   "tamanho": 12028,
+   "sha256": "7ed0763736fb9263ed1835460c6968f8cc4197d9b0e16091f6638e1d3f1bf3e8",
+   "linhas": 3843,
+   "quantidade": 114709,
+   "carregado_em": "2026-12-19T21:58:03-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201403",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/pr_procedimento_201403.parquet",
+   "tamanho": 13587,
+   "sha256": "0660e363dcd7574ebb27df415127938a911aba961ce2daa15689b0a53077cc84",
+   "linhas": 4379,
+   "quantidade": 128991,
+   "carregado_em": "2026-12-19T21:57:56-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201404",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/pr_procedimento_201404.parquet",
+   "tamanho": 17671,
+   "sha256": "5c31adf88b2eec4cb712afa587b14387d2cc81639ef08241be0d41cef639fd42",
+   "linhas": 5883,
+   "quantidade": 184101,
+   "carregado_em": "2026-12-19T21:57:29-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201405",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/pr_procedimento_201405.parquet",
+   "tamanho": 20891,
+   "sha256": "ae12c52e2d44c562e2ab04021cbb6e66f2594286ce23c11728a937a98aa0153d",
+   "linhas": 7447,
+   "quantidade": 258431,
+   "carregado_em": "2026-12-19T21:57:21-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201406",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/pr_procedimento_201406.parquet",
+   "tamanho": 37209,
+   "sha256": "98242fa0baa7370f04a910c76042bce6f8dd248004158f68d190f93fb85d9a65",
+   "linhas": 14591,
+   "quantidade": 520717,
+   "carregado_em": "2026-12-19T21:57:29-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201407",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/pr_procedimento_201407.parquet",
+   "tamanho": 72891,
+   "sha256": "3d0e611c24d8a534b011d5a8dd9cce15da58a9d0fe4a2154286c11b9a15aa044",
+   "linhas": 29513,
+   "quantidade": 1365432,
+   "carregado_em": "2026-12-19T21:56:30-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201408",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/pr_procedimento_201408.parquet",
+   "tamanho": 84566,
+   "sha256": "85846f9034eab3e7c7370e6c709a097205531fac13b20ea7e8635a6ba574d67f",
+   "linhas": 33901,
+   "quantidade": 1663167,
+   "carregado_em": "2026-12-19T21:56:35-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201409",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/pr_procedimento_201409.parquet",
+   "tamanho": 92622,
+   "sha256": "4c2d3158e7d396c335fbfc6b6be079752b111918c79595c225083da2267cc763",
+   "linhas": 37865,
+   "quantidade": 1785050,
+   "carregado_em": "2026-12-19T21:56:21-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201410",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/pr_procedimento_201410.parquet",
+   "tamanho": 110397,
+   "sha256": "ca1b3e02aeba589ec12a7e2e629a5d2d673cc1359e4d53f0ad3feb8358594270",
+   "linhas": 47442,
+   "quantidade": 1701879,
+   "carregado_em": "2026-12-19T21:54:12-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201411",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/pr_procedimento_201411.parquet",
+   "tamanho": 143619,
+   "sha256": "25f0b2ce40169e60a321e0c17acf20c020d445d1dd7927b38b6aa47ad81f4d00",
+   "linhas": 70789,
+   "quantidade": 1895699,
+   "carregado_em": "2026-12-19T21:54:04-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201412",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/pr_procedimento_201412.parquet",
+   "tamanho": 149808,
+   "sha256": "cd7af059ca088c637ee42f6686de4a1b51a00cf54ee7c8aaec18273b7c578610",
+   "linhas": 75549,
+   "quantidade": 1516458,
+   "carregado_em": "2026-12-19T21:53:35-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201501",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/pr_procedimento_201501.parquet",
+   "tamanho": 199707,
+   "sha256": "ce8c21beae92b9ae31e30a1e0fd3fa90f69e585e2c7f22c0626598bb98610154",
+   "linhas": 108795,
+   "quantidade": 1939960,
+   "carregado_em": "2026-12-19T21:50:27-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201502",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/pr_procedimento_201502.parquet",
+   "tamanho": 280271,
+   "sha256": "3bf0c535bcd71f0a9f6787c96c838b5f6760a8bc4ac191f00dee87e170203b38",
+   "linhas": 159516,
+   "quantidade": 2210547,
+   "carregado_em": "2026-12-19T21:50:20-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201503",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/pr_procedimento_201503.parquet",
+   "tamanho": 307631,
+   "sha256": "e0499ebcd19cbb809a28feeb771755c4b6f95c4d1063d2cf5b660e1abd3ec159",
+   "linhas": 177348,
+   "quantidade": 2823357,
+   "carregado_em": "2026-12-19T21:49:39-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201504",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/pr_procedimento_201504.parquet",
+   "tamanho": 320695,
+   "sha256": "43fa57f4459cba5283444b8075ea68844a38abda5b1fa4cf792453f3de6f4bf1",
+   "linhas": 188839,
+   "quantidade": 2392769,
+   "carregado_em": "2026-12-19T21:43:05-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201505",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/pr_procedimento_201505.parquet",
+   "tamanho": 449652,
+   "sha256": "8f6a1277f8c9b397d3f4fceb81b85aa90a3597d4f0484693bc4ceadfdebd310e",
+   "linhas": 269272,
+   "quantidade": 3998063,
+   "carregado_em": "2026-12-19T21:44:47-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201506",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/pr_procedimento_201506.parquet",
+   "tamanho": 570055,
+   "sha256": "aacbdb95d387044bfd480d9ebbea19a1192600ca6a062d5e410873ed257522a7",
+   "linhas": 351429,
+   "quantidade": 4704496,
+   "carregado_em": "2026-12-19T21:44:56-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201507",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/pr_procedimento_201507.parquet",
+   "tamanho": 632196,
+   "sha256": "994d77d3144d5dee2e65372110ed1aafe8d573fb4300d5b34547685fff366162",
+   "linhas": 397140,
+   "quantidade": 4748703,
+   "carregado_em": "2026-12-19T21:32:52-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201508",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/pr_procedimento_201508.parquet",
+   "tamanho": 773356,
+   "sha256": "589864cd9bd442b1a7377f0bf03e5b3fe71ec6b3904e967f4781fa12af751df7",
+   "linhas": 498274,
+   "quantidade": 6312396,
+   "carregado_em": "2026-12-19T21:33:52-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201509",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/pr_procedimento_201509.parquet",
+   "tamanho": 826681,
+   "sha256": "6bf36a96e45cfc7e667d7fd9c3340da526d023a48a73fa93cf82dce53b64e5ac",
+   "linhas": 540398,
+   "quantidade": 6177729,
+   "carregado_em": "2026-12-19T21:33:34-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201510",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/pr_procedimento_201510.parquet",
+   "tamanho": 867606,
+   "sha256": "8d3e6d13c3ba21069ed0084029945bf17234bdbb4ee071a67d8dc0bd1bab839c",
+   "linhas": 569719,
+   "quantidade": 6670402,
+   "carregado_em": "2026-12-19T21:15:11-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201511",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/pr_procedimento_201511.parquet",
+   "tamanho": 911505,
+   "sha256": "1bec54ee6da97629e8383fcefe7c9dfbc088c123fa9e0c0b480297432473b35b",
+   "linhas": 604128,
+   "quantidade": 7181347,
+   "carregado_em": "2026-12-19T21:13:43-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
+   "competencia": "201512",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/pr_procedimento_201512.parquet",
+   "tamanho": 860131,
+   "sha256": "5007bdf47b933adeaa3dbec5752f9eb976a672f420b327bfbc711aad7a074be6",
+   "linhas": 565449,
+   "quantidade": 6026743,
+   "carregado_em": "2026-12-19T21:13:19-03:00"
+  },
+  {
+   "tabela": "pr_procedimento",
    "competencia": "201601",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2016/pr_procedimento_201601.parquet",
    "tamanho": 1000850,
@@ -5109,6 +6429,336 @@
    "linhas": 3550431,
    "quantidade": 121749441,
    "carregado_em": "2026-12-18T04:18:58-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201304",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/vd_desfecho_201304.parquet",
+   "tamanho": 1350,
+   "sha256": "01946f31110dbbeac018f1c5e1dcda70d2c3e7be1ee090e2c390ad50ff85f04a",
+   "linhas": 28,
+   "quantidade": 40,
+   "carregado_em": "2026-12-19T21:14:06-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201305",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/vd_desfecho_201305.parquet",
+   "tamanho": 1402,
+   "sha256": "9aba8228713d525dd068da0e1b57dd056f8660f2fb0c6287a0e4a003cf32d540",
+   "linhas": 49,
+   "quantidade": 97,
+   "carregado_em": "2026-12-19T21:13:53-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201306",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/vd_desfecho_201306.parquet",
+   "tamanho": 1750,
+   "sha256": "6575fdaab1122e93a95308ab1be797c91ab304878fe90475835fd39dfc3a1aa9",
+   "linhas": 100,
+   "quantidade": 819,
+   "carregado_em": "2026-12-19T21:13:23-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201307",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/vd_desfecho_201307.parquet",
+   "tamanho": 2384,
+   "sha256": "8ddb1d6e5049333509bb4f3453d17ba033d55a3c8e10b5c51ac17650f17da7e8",
+   "linhas": 389,
+   "quantidade": 26650,
+   "carregado_em": "2026-12-19T21:12:07-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201308",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/vd_desfecho_201308.parquet",
+   "tamanho": 2963,
+   "sha256": "cbd1fe7292c5e055394790707108250b26898f33ffadb48b31b6aa2461bc3b7c",
+   "linhas": 693,
+   "quantidade": 52917,
+   "carregado_em": "2026-12-19T21:11:46-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201309",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/vd_desfecho_201309.parquet",
+   "tamanho": 3183,
+   "sha256": "1179022e0a2bf2203ddfcb95ae92bdf7a03c1f37b78404b2e08d2e4b74ad918f",
+   "linhas": 748,
+   "quantidade": 53397,
+   "carregado_em": "2026-12-19T21:11:15-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201310",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/vd_desfecho_201310.parquet",
+   "tamanho": 3844,
+   "sha256": "4eae8abd43beb5b95a7478343d83bd166fb8b31347fb2a4877fc344f8ab07a38",
+   "linhas": 1108,
+   "quantidade": 60621,
+   "carregado_em": "2026-12-19T21:09:45-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201311",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/vd_desfecho_201311.parquet",
+   "tamanho": 5516,
+   "sha256": "59089bad45005a64f5077e6fe9c31b4ac0b5a24614b45f566644dd4d2628cb3f",
+   "linhas": 1545,
+   "quantidade": 77950,
+   "carregado_em": "2026-12-19T21:09:26-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201312",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/vd_desfecho_201312.parquet",
+   "tamanho": 5293,
+   "sha256": "2992d97cccd51463c3e060d802c9faca99353022f70e2e3cb44564e2e0009c59",
+   "linhas": 1560,
+   "quantidade": 64769,
+   "carregado_em": "2026-12-19T21:09:04-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201401",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/vd_desfecho_201401.parquet",
+   "tamanho": 15441,
+   "sha256": "5924886652e705ac86b7de16cb357593b5267e7e7464fb29799098f2e4ec5df8",
+   "linhas": 5899,
+   "quantidade": 152249,
+   "carregado_em": "2026-12-19T21:07:18-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201402",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/vd_desfecho_201402.parquet",
+   "tamanho": 15459,
+   "sha256": "03e300d9d63343d7d03338c306198ffbeea3d7de200fc400f58139870a1a02b9",
+   "linhas": 5789,
+   "quantidade": 195129,
+   "carregado_em": "2026-12-19T21:07:01-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201403",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/vd_desfecho_201403.parquet",
+   "tamanho": 14065,
+   "sha256": "bb3dff67f1e263d7729e7178c7be20a425d227cec315dd1a09da9cb24a38438b",
+   "linhas": 4991,
+   "quantidade": 212602,
+   "carregado_em": "2026-12-19T21:06:28-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201404",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/vd_desfecho_201404.parquet",
+   "tamanho": 17774,
+   "sha256": "2f7f2fe3e9f02b7cbdc06b5ea6c24eb4d4e2be52b41fe66f16fcc6675f6b89fb",
+   "linhas": 7022,
+   "quantidade": 243553,
+   "carregado_em": "2026-12-19T21:04:50-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201405",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/vd_desfecho_201405.parquet",
+   "tamanho": 19048,
+   "sha256": "27afbae129a23be71fbf1c7183860a41ec7b9f0eaa024acff956ee0f6824ef52",
+   "linhas": 7546,
+   "quantidade": 280122,
+   "carregado_em": "2026-12-19T21:04:38-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201406",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/vd_desfecho_201406.parquet",
+   "tamanho": 33089,
+   "sha256": "8211e3f11ed053e4528abd6d66e5320316a4eff49b8ae6ec6a349006df1d505b",
+   "linhas": 13689,
+   "quantidade": 733266,
+   "carregado_em": "2026-12-19T21:04:08-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201407",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/vd_desfecho_201407.parquet",
+   "tamanho": 58642,
+   "sha256": "148b25a367bf8fe9f2e4e77b65e071a43166100bf4be0074ed2407c67715b928",
+   "linhas": 25858,
+   "quantidade": 2597867,
+   "carregado_em": "2026-12-19T21:02:00-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201408",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/vd_desfecho_201408.parquet",
+   "tamanho": 67936,
+   "sha256": "3ff9b1709d691a0ea84f377b9ea29d2b46caacce9f36e8f87eaaaa1e23785090",
+   "linhas": 30169,
+   "quantidade": 3262277,
+   "carregado_em": "2026-12-19T21:01:55-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201409",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/vd_desfecho_201409.parquet",
+   "tamanho": 73285,
+   "sha256": "e0a0ef623ffc931862c8a7226d0d22d901b7f498511643f2d51a8341218fce25",
+   "linhas": 33636,
+   "quantidade": 3678152,
+   "carregado_em": "2026-12-19T21:01:26-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201410",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/vd_desfecho_201410.parquet",
+   "tamanho": 83055,
+   "sha256": "999ef6e9a7e24bc4a0c0efe01cd5b162d68daa9ac13bd5a54a6fffb0038ccc7e",
+   "linhas": 39612,
+   "quantidade": 3544447,
+   "carregado_em": "2026-12-19T20:58:58-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201411",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/vd_desfecho_201411.parquet",
+   "tamanho": 91255,
+   "sha256": "4f0f92ec43fd61dda0a60a1a5b453be985fa56ea6a97265e8684fc15e51f0c4d",
+   "linhas": 47013,
+   "quantidade": 3169297,
+   "carregado_em": "2026-12-19T20:58:56-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201412",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2014/vd_desfecho_201412.parquet",
+   "tamanho": 89165,
+   "sha256": "cdfb5619b8133b8e7abfa7b9a291b7266932c1fa1bfc4b91a84d4d4a07687f27",
+   "linhas": 48350,
+   "quantidade": 2628346,
+   "carregado_em": "2026-12-19T20:58:15-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201501",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/vd_desfecho_201501.parquet",
+   "tamanho": 115322,
+   "sha256": "2b71b33971602b4fa2d5d360958121f0cd7b46ae1d942a41143ba42f24f5bedc",
+   "linhas": 65843,
+   "quantidade": 3499950,
+   "carregado_em": "2026-12-19T20:56:09-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201502",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/vd_desfecho_201502.parquet",
+   "tamanho": 124911,
+   "sha256": "a37441e861f7cebe4877b95b007ca2187eb48a438168639e80a8d6dd7840994a",
+   "linhas": 72705,
+   "quantidade": 3572992,
+   "carregado_em": "2026-12-19T20:56:03-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201503",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/vd_desfecho_201503.parquet",
+   "tamanho": 136442,
+   "sha256": "c95165707df8da347cec57c35903bbe470d77d0ea9ccb53e9da97b5a5e2f26e4",
+   "linhas": 80455,
+   "quantidade": 4786131,
+   "carregado_em": "2026-12-19T20:55:38-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201504",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/vd_desfecho_201504.parquet",
+   "tamanho": 152611,
+   "sha256": "a0f72fdc70a5560e65b4a79a474ef4adacc5c81e382bea640c970014aebb6959",
+   "linhas": 89583,
+   "quantidade": 4756061,
+   "carregado_em": "2026-12-19T20:52:52-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201505",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/vd_desfecho_201505.parquet",
+   "tamanho": 196223,
+   "sha256": "44d3b44765e89e55beec777d1f5ccd8444c3ba3971455dd9c84d9a14918f7134",
+   "linhas": 114707,
+   "quantidade": 6939119,
+   "carregado_em": "2026-12-19T20:52:43-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201506",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/vd_desfecho_201506.parquet",
+   "tamanho": 228071,
+   "sha256": "d0e97c6b80c5718b2cff8f4d5a0594bba9e96a24a0dca7a9aa68897ee6574f7a",
+   "linhas": 137265,
+   "quantidade": 8629692,
+   "carregado_em": "2026-12-19T20:51:39-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201507",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/vd_desfecho_201507.parquet",
+   "tamanho": 241738,
+   "sha256": "a59e0084c4ee561fc868e91b740d240a71801a02705567be0083a67a90efaa82",
+   "linhas": 142916,
+   "quantidade": 10021433,
+   "carregado_em": "2026-12-19T20:47:42-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201508",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/vd_desfecho_201508.parquet",
+   "tamanho": 244364,
+   "sha256": "81fb2cd05cba67741b4909c25cc75454f8211470e960e2f088bee847d4ddb242",
+   "linhas": 143510,
+   "quantidade": 11861382,
+   "carregado_em": "2026-12-19T20:47:56-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201509",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/vd_desfecho_201509.parquet",
+   "tamanho": 244623,
+   "sha256": "878af8d1eb1bb77ec244c261e44de217accbcf5575a6e966c8f8e6f1bd88a00c",
+   "linhas": 140536,
+   "quantidade": 11320027,
+   "carregado_em": "2026-12-19T20:46:16-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201510",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/vd_desfecho_201510.parquet",
+   "tamanho": 247462,
+   "sha256": "63d9c6d670e616510ad3cba56f677a97e32e7e8754b3486b3ac9d9f49b34b9af",
+   "linhas": 141784,
+   "quantidade": 11583907,
+   "carregado_em": "2026-12-19T20:45:19-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201511",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/vd_desfecho_201511.parquet",
+   "tamanho": 253011,
+   "sha256": "7a85bf35b1f0c37be37e8f2130c86bf5ff51f1411d6e9666b42e123499553f48",
+   "linhas": 145508,
+   "quantidade": 12004619,
+   "carregado_em": "2026-12-19T20:46:33-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "201512",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2015/vd_desfecho_201512.parquet",
+   "tamanho": 249121,
+   "sha256": "3abb11491535510de8e1673400303f8552ab121071d86a696c1fcd2663aee876",
+   "linhas": 144793,
+   "quantidade": 11704980,
+   "carregado_em": "2026-12-19T20:45:44-03:00"
   },
   {
    "tabela": "vd_desfecho",
