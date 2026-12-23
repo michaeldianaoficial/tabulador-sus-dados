@@ -1,0 +1,188 @@
+{
+ "formato": 1,
+ "gerado_em": "2026-12-22T21:17:22-03:00",
+ "fonte": {
+  "acesso": "público",
+  "descricao": "Dados baixados dos relatórios públicos do e-Gestor APS (financiamento: pagamento, validação de equipes, profissionais e estabelecimentos, suspensões e homologação), sem login.",
+  "painel": "https://relatorioaps.saude.gov.br/",
+  "api": "https://relatorioaps-prd.saude.gov.br",
+  "aviso": "Cópia feita pelo Tabulador SUS a partir da API dos relatórios públicos; não é publicação oficial do Ministério da Saúde. Os valores de uma parcela podem mudar com ajustes posteriores."
+ },
+ "repositorio": "https://github.com/michaeldianaoficial/tabulador-sus-dados",
+ "particao": "fatos/egestor_<tabela>/ano_arquivo=AAAA/<chave>.parquet (chave: parcela AAAAMM; competência CNES nas suspensões; mês de coleta na homologação)",
+ "tabelas": {
+  "pagamento": {
+   "rotulo": "e-Gestor: pagamento por município (relatório completo)"
+  },
+  "valores": {
+   "rotulo": "e-Gestor: valores e quantidades por componente e município"
+  },
+  "equipes": {
+   "rotulo": "e-Gestor: validação das equipes"
+  },
+  "profissionais": {
+   "rotulo": "e-Gestor: validação de profissionais e duplicidades"
+  },
+  "estabelecimentos": {
+   "rotulo": "e-Gestor: validação de estabelecimentos"
+  },
+  "justificativas": {
+   "rotulo": "e-Gestor: justificativas de ajustes e descontos"
+  },
+  "composicao": {
+   "rotulo": "e-Gestor: composição contada nas eSF/eAP incompletas"
+  },
+  "suspensoes": {
+   "rotulo": "e-Gestor: sujeitos de suspensão por competência CNES"
+  },
+  "homologacao": {
+   "rotulo": "e-Gestor: equipes e estabelecimentos homologados (retrato do mês)"
+  }
+ },
+ "arquivos": [
+  {
+   "tabela": "homologacao",
+   "chave": "202612",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_homologacao_202612.parquet",
+   "tamanho": 631306,
+   "sha256": "04df9af062a755cc26cbce866466286bef3df69595033f63295c0b2a4783d712",
+   "carregado_em": "2026-12-22T21:03:14-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202505",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2025/egestor_suspensoes_202505.parquet",
+   "tamanho": 493549,
+   "sha256": "eac0c34f963c61ef08f4bbeee192b79e3ba2eb7cc7be1d220b7c45c9b45d61e5",
+   "carregado_em": "2026-12-22T21:04:14-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202506",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2025/egestor_suspensoes_202506.parquet",
+   "tamanho": 504703,
+   "sha256": "3675422913fa93011640a480f27406337ffbf20155cd6ad861390bcccdf69701",
+   "carregado_em": "2026-12-22T21:04:10-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202507",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2025/egestor_suspensoes_202507.parquet",
+   "tamanho": 461689,
+   "sha256": "49ad5498ee54e2747aef2370bd3aacf18f157182ff6aa33d73383c88a67517c6",
+   "carregado_em": "2026-12-22T21:04:06-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202508",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2025/egestor_suspensoes_202508.parquet",
+   "tamanho": 438308,
+   "sha256": "0c61aec7ff19802bd2a0f48c2c4849b7f14ec6dae2be5ae33d909c97a2b713a1",
+   "carregado_em": "2026-12-22T21:04:02-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202509",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2025/egestor_suspensoes_202509.parquet",
+   "tamanho": 432082,
+   "sha256": "5ae50c8f2aaa491cc2538cfeed7e139e22310a5739896791cfa0075a099ae6e9",
+   "carregado_em": "2026-12-22T21:03:57-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202510",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2025/egestor_suspensoes_202510.parquet",
+   "tamanho": 404935,
+   "sha256": "a6c5a0ec2e6a41b9cdf9f76c6c94f664054e207c1e38f7793f1541f0c651adef",
+   "carregado_em": "2026-12-22T21:03:54-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202511",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2025/egestor_suspensoes_202511.parquet",
+   "tamanho": 426418,
+   "sha256": "72064b6bb18b7a42c691d1bab9e472e9c5694158adb01d61a643528bf45c3747",
+   "carregado_em": "2026-12-22T21:03:50-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202512",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2025/egestor_suspensoes_202512.parquet",
+   "tamanho": 450725,
+   "sha256": "627a9e60c45de5da5fd15fc3f6fba5da679201455819efa74e85f9580e2a3102",
+   "carregado_em": "2026-12-22T21:03:47-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202601",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_suspensoes_202601.parquet",
+   "tamanho": 518267,
+   "sha256": "c66dbab92814c60bbd0a8ff62c3fb7b6cfe49cbf04c4dd59c1d9c88d20f3e23a",
+   "carregado_em": "2026-12-22T21:03:44-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202602",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_suspensoes_202602.parquet",
+   "tamanho": 385956,
+   "sha256": "526fd1120f5b607e5b8ca409fcb43fbebbc5eab43ab0c2c9d5317c25b8ed2708",
+   "carregado_em": "2026-12-22T21:03:40-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202603",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_suspensoes_202603.parquet",
+   "tamanho": 370686,
+   "sha256": "bfb27ce14c8f35a39bc10ce53667febe412c5be128a9245e4f8331bd11952c8d",
+   "carregado_em": "2026-12-22T21:03:37-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202604",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_suspensoes_202604.parquet",
+   "tamanho": 351761,
+   "sha256": "8762fb4437cd2b5e6f6a3012ede3c619077e55a38138b6f39b540bb9575f8f8f",
+   "carregado_em": "2026-12-22T21:03:34-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202605",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_suspensoes_202605.parquet",
+   "tamanho": 374530,
+   "sha256": "c99b618df3692b782b2fc2b391932102e34cf60d1ab9c6dec7f305ebce4d74d2",
+   "carregado_em": "2026-12-22T21:03:31-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202606",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_suspensoes_202606.parquet",
+   "tamanho": 384066,
+   "sha256": "1fd4e6b6a3b74a944fa3138af23bc723756a232584a6fdbbb9e2a06ade5aff53",
+   "carregado_em": "2026-12-22T21:03:28-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202607",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_suspensoes_202607.parquet",
+   "tamanho": 340290,
+   "sha256": "51e9a8167d047cdf3ff6bee0c65e99d5467ba0d4198600749e1b45bc4eaa218d",
+   "carregado_em": "2026-12-22T21:03:24-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202608",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_suspensoes_202608.parquet",
+   "tamanho": 312374,
+   "sha256": "39837ebca8e68c15ddf229f906255e6f381406140c8929708dc4918bada8f662",
+   "carregado_em": "2026-12-22T21:03:21-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202609",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_suspensoes_202609.parquet",
+   "tamanho": 290152,
+   "sha256": "4a798724d96f7bc5ead0b39fb39fd63864769b2091ad86caa2fd3b4aa7322dbc",
+   "carregado_em": "2026-12-22T21:03:17-03:00"
+  }
+ ]
+}
