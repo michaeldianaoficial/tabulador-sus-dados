@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "gerado_em": "2026-12-23T12:14:09-03:00",
+ "gerado_em": "2026-12-23T14:13:41-03:00",
  "fonte": {
   "acesso": "público",
   "descricao": "Dados baixados dos relatórios públicos do e-Gestor APS (financiamento: pagamento, validação de equipes, profissionais e estabelecimentos, suspensões e homologação), sem login.",
@@ -40,6 +40,14 @@
   }
  },
  "arquivos": [
+  {
+   "tabela": "composicao",
+   "chave": "202602",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_composicao_202602.parquet",
+   "tamanho": 24986,
+   "sha256": "f8dc0541e5211c7af2bca632d86984f372e3562f57fe38cc7345da82d3060b3d",
+   "carregado_em": "2026-12-23T14:13:31-03:00"
+  },
   {
    "tabela": "composicao",
    "chave": "202603",
@@ -114,6 +122,14 @@
   },
   {
    "tabela": "equipes",
+   "chave": "202602",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_equipes_202602.parquet",
+   "tamanho": 2139106,
+   "sha256": "38ad7ec956638ed4a76c4e802ffe81e6d60f66cf492b2237d0ff5ddc2d21b77d",
+   "carregado_em": "2026-12-23T14:13:31-03:00"
+  },
+  {
+   "tabela": "equipes",
    "chave": "202603",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_equipes_202603.parquet",
    "tamanho": 2113009,
@@ -183,6 +199,14 @@
    "tamanho": 2143232,
    "sha256": "9f544589edd1a9d5265a0ec9b89727b98e9c0b68bf74fe3ed59cbc1a85e6b5e2",
    "carregado_em": "2026-12-22T22:26:18-03:00"
+  },
+  {
+   "tabela": "estabelecimentos",
+   "chave": "202602",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_estabelecimentos_202602.parquet",
+   "tamanho": 62954,
+   "sha256": "04314119e64df3ec0387b6fd95dce62f2c6183daacf940e270328d4e89948146",
+   "carregado_em": "2026-12-23T14:13:31-03:00"
   },
   {
    "tabela": "estabelecimentos",
@@ -266,6 +290,14 @@
   },
   {
    "tabela": "justificativas",
+   "chave": "202602",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_justificativas_202602.parquet",
+   "tamanho": 9617,
+   "sha256": "ad0c6cdf34be7f3771a714a2d7c9f4bb6afddf8fe3ebdc253772d461086fa5c1",
+   "carregado_em": "2026-12-23T14:13:31-03:00"
+  },
+  {
+   "tabela": "justificativas",
    "chave": "202603",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_justificativas_202603.parquet",
    "tamanho": 7166,
@@ -338,6 +370,14 @@
   },
   {
    "tabela": "pagamento",
+   "chave": "202602",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_pagamento_202602.parquet",
+   "tamanho": 357796,
+   "sha256": "c96e40122d1fb83cf5485f52b6e4544e47c1cfb43d278014ba017f9d326236bd",
+   "carregado_em": "2026-12-23T14:13:31-03:00"
+  },
+  {
+   "tabela": "pagamento",
    "chave": "202603",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_pagamento_202603.parquet",
    "tamanho": 389889,
@@ -407,6 +447,14 @@
    "tamanho": 413176,
    "sha256": "5c6f1950c073fe3273ed4ffb736a0058d701c5c91569b1fe64e41392012c28e4",
    "carregado_em": "2026-12-22T22:26:18-03:00"
+  },
+  {
+   "tabela": "profissionais",
+   "chave": "202602",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_profissionais_202602.parquet",
+   "tamanho": 3976994,
+   "sha256": "22a2bfeda5d1d6141d06875abeb5a09f1fcb72cc739014f88b9655103dfed335",
+   "carregado_em": "2026-12-23T14:13:31-03:00"
   },
   {
    "tabela": "profissionais",
@@ -615,6 +663,14 @@
    "tamanho": 290152,
    "sha256": "4a798724d96f7bc5ead0b39fb39fd63864769b2091ad86caa2fd3b4aa7322dbc",
    "carregado_em": "2026-12-22T21:03:17-03:00"
+  },
+  {
+   "tabela": "valores",
+   "chave": "202602",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_valores_202602.parquet",
+   "tamanho": 361558,
+   "sha256": "8fa9d223252001ac5ee846e21a4aea469a7b5fe426dca5c07cede0d17bdd4f9a",
+   "carregado_em": "2026-12-23T14:13:31-03:00"
   },
   {
    "tabela": "valores",
