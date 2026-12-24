@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "gerado_em": "2026-12-24T11:23:15-03:00",
+ "gerado_em": "2026-12-24T12:22:04-03:00",
  "fonte": {
   "acesso": "público",
   "descricao": "Dados do CNES (Cadastro Nacional de Estabelecimentos de Saúde): bases de dados completas mensais do FTP do DATASUS (desde 02/2017) e arquivos do CNES do TabWin antes delas, convertidos pelo Tabulador SUS (leitos, habilitações, equipamentos, serviços, estabelecimentos, equipes, profissionais e instalações).",
@@ -32295,8 +32295,8 @@
    "conjunto": "equipes",
    "caminho": "equipes/acs_cofinanciamento.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_equipes__acs_cofinanciamento.parquet",
-   "tamanho": 54529251,
-   "sha256": "98a266ea452c12e300fe5dd76fba6a23a370e4607fe80a9907356f864d5a0bab"
+   "tamanho": 56789976,
+   "sha256": "08c6ae1bb344ad0cda2e38fcaee4f4b1ac73f0e05daf4d9f7d9ec7308782033d"
   },
   {
    "conjunto": "equipes",
@@ -32330,8 +32330,8 @@
    "conjunto": "equipes",
    "caminho": "equipes/credenciamento.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_equipes__credenciamento.parquet",
-   "tamanho": 8413849,
-   "sha256": "56732e60f757e18a49a74b7ba5d047337254200f0cdad53c58c37aad1f61922a"
+   "tamanho": 8550147,
+   "sha256": "af7b08d4ef53b6c2d09811f9667c8fc28e72b94b995ee6b5e08e1a374274814c"
   },
   {
    "conjunto": "equipes",
