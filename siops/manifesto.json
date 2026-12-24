@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "gerado_em": "2026-12-23T07:51:23-03:00",
+ "gerado_em": "2026-12-23T22:25:24-03:00",
  "fonte": {
   "acesso": "público",
   "descricao": "Dados do SIOPS (Sistema de Informações sobre Orçamentos Públicos em Saúde), anos fechados (6º bimestre): API da consulta pública (indicadores, despesa por subfunção e fonte, anexo Saúde do RREO) e consulta \"valores informados\" do site do SIOPS (despesas por natureza e fonte, receitas), sem login; IPCA do IBGE (SIDRA, tabela 1737).",
@@ -36,11 +36,67 @@
  "arquivos": [
   {
    "tabela": "despesas",
+   "chave": "2018",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2018/siops_despesas_2018.parquet",
+   "tamanho": 29139700,
+   "sha256": "6f0d4d04c5d9a1007b935f1baef05fbe8f852223e1f6c738cf3803472c229a19",
+   "carregado_em": "2026-12-23T22:24:31-03:00"
+  },
+  {
+   "tabela": "despesas",
+   "chave": "2019",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2019/siops_despesas_2019.parquet",
+   "tamanho": 29723817,
+   "sha256": "26500927d68c94be92fc9d503a55e5f53816b115b5dc9c2686c402f819176a8b",
+   "carregado_em": "2026-12-23T21:07:49-03:00"
+  },
+  {
+   "tabela": "despesas",
+   "chave": "2020",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2020/siops_despesas_2020.parquet",
+   "tamanho": 30659243,
+   "sha256": "819122fc0e93cbacc75a280f6ca88ea2cf35b9866687b4a0ebf488ebf614ec48",
+   "carregado_em": "2026-12-23T19:52:20-03:00"
+  },
+  {
+   "tabela": "despesas",
+   "chave": "2021",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2021/siops_despesas_2021.parquet",
+   "tamanho": 35990496,
+   "sha256": "874a5c2c78e47e4bce92394f35ab66f57c67b609e6481894dddbd582e13cec5d",
+   "carregado_em": "2026-12-23T18:28:08-03:00"
+  },
+  {
+   "tabela": "despesas",
+   "chave": "2022",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2022/siops_despesas_2022.parquet",
+   "tamanho": 36269145,
+   "sha256": "7bc2b9ff5946dda03dea739f1f1b81d8f5b2b1977489f405b00490fc57d66cac",
+   "carregado_em": "2026-12-23T14:01:34-03:00"
+  },
+  {
+   "tabela": "despesas",
+   "chave": "2023",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2023/siops_despesas_2023.parquet",
+   "tamanho": 37326644,
+   "sha256": "5930ea291ab082b42544a808728278fd86dd10aa75064b2ff46f603a4bede609",
+   "carregado_em": "2026-12-23T12:00:29-03:00"
+  },
+  {
+   "tabela": "despesas",
    "chave": "2024",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2024/siops_despesas_2024.parquet",
    "tamanho": 37188585,
    "sha256": "d92d232254ab2614130137492e3cd921572ec43888509d7f2c22975937c48ed3",
    "carregado_em": "2026-12-23T04:34:51-03:00"
+  },
+  {
+   "tabela": "despesas",
+   "chave": "2025",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2025/siops_despesas_2025.parquet",
+   "tamanho": 38161971,
+   "sha256": "dfde8f97df775dae0660d9baafbaee538023d8a1fce4d6927ec1352b6617b1f4",
+   "carregado_em": "2026-12-23T10:02:03-03:00"
   },
   {
    "tabela": "entes",
@@ -164,11 +220,67 @@
   },
   {
    "tabela": "receitas",
+   "chave": "2018",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2018/siops_receitas_2018.parquet",
+   "tamanho": 28063451,
+   "sha256": "f616c779db3faee8d7f47658e4110786d2734e689c0cf233ce667ec04e91d2c1",
+   "carregado_em": "2026-12-23T22:24:31-03:00"
+  },
+  {
+   "tabela": "receitas",
+   "chave": "2019",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2019/siops_receitas_2019.parquet",
+   "tamanho": 28453874,
+   "sha256": "2fe9fef6c3e36beebcb3315602d18caf029f8f7abbe149d813e8562425b940ec",
+   "carregado_em": "2026-12-23T21:07:49-03:00"
+  },
+  {
+   "tabela": "receitas",
+   "chave": "2020",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2020/siops_receitas_2020.parquet",
+   "tamanho": 28682057,
+   "sha256": "daa3dff63fe127e7697e8f60c8a16649f7cd4abd0fcd0f13dcf9bdac5a55c7fd",
+   "carregado_em": "2026-12-23T19:52:20-03:00"
+  },
+  {
+   "tabela": "receitas",
+   "chave": "2021",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2021/siops_receitas_2021.parquet",
+   "tamanho": 27684646,
+   "sha256": "b92d983c72a594b520499a02b4eb41d84fab63a7e25fa8cbf1b6732d27b02c21",
+   "carregado_em": "2026-12-23T18:28:08-03:00"
+  },
+  {
+   "tabela": "receitas",
+   "chave": "2022",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2022/siops_receitas_2022.parquet",
+   "tamanho": 25852391,
+   "sha256": "e985b502f92b8ae1ca4eea048af5b37e172ebc06cd3d9f020bbb26724f57e62c",
+   "carregado_em": "2026-12-23T14:01:34-03:00"
+  },
+  {
+   "tabela": "receitas",
+   "chave": "2023",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2023/siops_receitas_2023.parquet",
+   "tamanho": 25910056,
+   "sha256": "ba0ed4c414205f4198ce791e4599562dd085123ed4f56f6167110edf6c2f755f",
+   "carregado_em": "2026-12-23T12:00:29-03:00"
+  },
+  {
+   "tabela": "receitas",
    "chave": "2024",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2024/siops_receitas_2024.parquet",
    "tamanho": 26937865,
    "sha256": "4774e4f50ef48b2472b065c5589f8d0db1bacdbe7cbef45a016c24ccc82ce9c1",
    "carregado_em": "2026-12-23T04:34:51-03:00"
+  },
+  {
+   "tabela": "receitas",
+   "chave": "2025",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2025/siops_receitas_2025.parquet",
+   "tamanho": 27281874,
+   "sha256": "012e55a3976f9362cd240a1906e6a73d5baaa76bdc731400e37faec9620c004a",
+   "carregado_em": "2026-12-23T10:02:03-03:00"
   },
   {
    "tabela": "rreo",
