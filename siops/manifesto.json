@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "gerado_em": "2026-12-23T22:25:24-03:00",
+ "gerado_em": "2026-12-24T14:36:56-03:00",
  "fonte": {
   "acesso": "público",
   "descricao": "Dados do SIOPS (Sistema de Informações sobre Orçamentos Públicos em Saúde), anos fechados (6º bimestre): API da consulta pública (indicadores, despesa por subfunção e fonte, anexo Saúde do RREO) e consulta \"valores informados\" do site do SIOPS (despesas por natureza e fonte, receitas), sem login; IPCA do IBGE (SIDRA, tabela 1737).",
@@ -26,6 +26,9 @@
   "receitas": {
    "rotulo": "SIOPS: receitas por conta contábil e fase"
   },
+  "uniao": {
+   "rotulo": "Siconfi (Tesouro): despesa da União na função Saúde por subfunção (RREO, anexo 2), 2015 em diante"
+  },
   "entes": {
    "rotulo": "SIOPS: municípios e estados (código IBGE e nome no SIOPS)"
   },
@@ -38,64 +41,64 @@
    "tabela": "despesas",
    "chave": "2018",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2018/siops_despesas_2018.parquet",
-   "tamanho": 29139700,
-   "sha256": "6f0d4d04c5d9a1007b935f1baef05fbe8f852223e1f6c738cf3803472c229a19",
+   "tamanho": 28956409,
+   "sha256": "893a3516bb9db9f8e06bd0fbe6243ac509538b367ad58fc9f699fd29f58b9a1f",
    "carregado_em": "2026-12-23T22:24:31-03:00"
   },
   {
    "tabela": "despesas",
    "chave": "2019",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2019/siops_despesas_2019.parquet",
-   "tamanho": 29723817,
-   "sha256": "26500927d68c94be92fc9d503a55e5f53816b115b5dc9c2686c402f819176a8b",
+   "tamanho": 29605560,
+   "sha256": "1ac5fa360bf81cd93e9d621fb330bbcd19291fae2daf018187bb883e6c5c274e",
    "carregado_em": "2026-12-23T21:07:49-03:00"
   },
   {
    "tabela": "despesas",
    "chave": "2020",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2020/siops_despesas_2020.parquet",
-   "tamanho": 30659243,
-   "sha256": "819122fc0e93cbacc75a280f6ca88ea2cf35b9866687b4a0ebf488ebf614ec48",
+   "tamanho": 30708566,
+   "sha256": "0b76071655f2efae171926c093087323552ef8ffa26c5dbf54bb5aadf01802ac",
    "carregado_em": "2026-12-23T19:52:20-03:00"
   },
   {
    "tabela": "despesas",
    "chave": "2021",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2021/siops_despesas_2021.parquet",
-   "tamanho": 35990496,
-   "sha256": "874a5c2c78e47e4bce92394f35ab66f57c67b609e6481894dddbd582e13cec5d",
+   "tamanho": 36190691,
+   "sha256": "2cf29da9d4173ca95c7f3b6c4634dcad03dd55cff58a93e410277afed257fe47",
    "carregado_em": "2026-12-23T18:28:08-03:00"
   },
   {
    "tabela": "despesas",
    "chave": "2022",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2022/siops_despesas_2022.parquet",
-   "tamanho": 36269145,
-   "sha256": "7bc2b9ff5946dda03dea739f1f1b81d8f5b2b1977489f405b00490fc57d66cac",
+   "tamanho": 36418711,
+   "sha256": "ae882062901d73df3ce5c469cd69ae63ad37ffdbec4580f87a9bea43a2936f9d",
    "carregado_em": "2026-12-23T14:01:34-03:00"
   },
   {
    "tabela": "despesas",
    "chave": "2023",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2023/siops_despesas_2023.parquet",
-   "tamanho": 37326644,
-   "sha256": "5930ea291ab082b42544a808728278fd86dd10aa75064b2ff46f603a4bede609",
+   "tamanho": 37447333,
+   "sha256": "eaab4b9d1e9a11f6ece57d41661cf3d8550d497a11ca04b4765f2c24ee111ad1",
    "carregado_em": "2026-12-23T12:00:29-03:00"
   },
   {
    "tabela": "despesas",
    "chave": "2024",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2024/siops_despesas_2024.parquet",
-   "tamanho": 37188585,
-   "sha256": "d92d232254ab2614130137492e3cd921572ec43888509d7f2c22975937c48ed3",
+   "tamanho": 37286517,
+   "sha256": "50de7fa36e5c81fda6f89454aa2da4ffc66a42a12fc41286501e845142fa89e0",
    "carregado_em": "2026-12-23T04:34:51-03:00"
   },
   {
    "tabela": "despesas",
    "chave": "2025",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2025/siops_despesas_2025.parquet",
-   "tamanho": 38161971,
-   "sha256": "dfde8f97df775dae0660d9baafbaee538023d8a1fce4d6927ec1352b6617b1f4",
+   "tamanho": 38238108,
+   "sha256": "3bf6ded6fca9c06fb4eac86ecd4056884ddd5507c20156cec175334070ae359f",
    "carregado_em": "2026-12-23T10:02:03-03:00"
   },
   {
@@ -110,104 +113,104 @@
    "tabela": "indicadores",
    "chave": "2013",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2013/siops_indicadores_2013.parquet",
-   "tamanho": 1313881,
-   "sha256": "627118573b93b1c7610faff815a6cc7d98c6f9fe1e0bbaea85911cb8e30de908",
+   "tamanho": 1313781,
+   "sha256": "b3aa7704e26f73fbce44f3d5e3a329a9251010a5733c9cb231ac897031babb9d",
    "carregado_em": "2026-12-23T06:01:09-03:00"
   },
   {
    "tabela": "indicadores",
    "chave": "2014",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2014/siops_indicadores_2014.parquet",
-   "tamanho": 1277313,
-   "sha256": "1e39db1317feedf8a5ef9a4e92aa1a44d7f94f37f34247cbc3ded154b97a52d7",
+   "tamanho": 1277157,
+   "sha256": "530b76f9a91304f4adba670e092aa4c36b54927bc2914d832c23659ab09d459d",
    "carregado_em": "2026-12-23T05:51:20-03:00"
   },
   {
    "tabela": "indicadores",
    "chave": "2015",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2015/siops_indicadores_2015.parquet",
-   "tamanho": 1272785,
-   "sha256": "4b9efed1d96842ee3d9af0319bb8a8a102600f9114fba31d9f606a6679b809bc",
+   "tamanho": 1272621,
+   "sha256": "484ec7dc47dc45be8adc7acdecd58e7771f3811b35f0177a2c174416573fa0f8",
    "carregado_em": "2026-12-23T05:39:12-03:00"
   },
   {
    "tabela": "indicadores",
    "chave": "2016",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2016/siops_indicadores_2016.parquet",
-   "tamanho": 925784,
-   "sha256": "3c8610b26b4806bdf694671a611d24f9f39d9b5c6611b0b2fe1e115c0f4595ae",
+   "tamanho": 925676,
+   "sha256": "652ed4f02a63de01c26c05a3b45f68732d50d3babac665ac84532997bc3c4d91",
    "carregado_em": "2026-12-23T05:27:39-03:00"
   },
   {
    "tabela": "indicadores",
    "chave": "2017",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2017/siops_indicadores_2017.parquet",
-   "tamanho": 931196,
-   "sha256": "b92d42f3278d77411166f058dc08442d6d270ccdcb33f0d09f0475c1942ff739",
+   "tamanho": 931067,
+   "sha256": "44271df5ecab4ac767b348953677e3be4bb5bcbcb6f89b53156e46af25748595",
    "carregado_em": "2026-12-23T05:23:22-03:00"
   },
   {
    "tabela": "indicadores",
    "chave": "2018",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2018/siops_indicadores_2018.parquet",
-   "tamanho": 973655,
-   "sha256": "ed6683f5eac217da33388952e65aa289eb867c84965930c965ff566cd8176160",
+   "tamanho": 973507,
+   "sha256": "94564ca0b963762a5664fe2ae840077238b980a143e62b5c94a609ee095c05f4",
    "carregado_em": "2026-12-23T05:19:20-03:00"
   },
   {
    "tabela": "indicadores",
    "chave": "2019",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2019/siops_indicadores_2019.parquet",
-   "tamanho": 977512,
-   "sha256": "36edd88a8ae4f50144e8eaf046aae17314e76b5864521ddae0818b34db569196",
+   "tamanho": 977370,
+   "sha256": "d152ab9a971609433a6d8598d11900c25ae330ee330d6dbe3667ba5febdddb26",
    "carregado_em": "2026-12-23T05:15:03-03:00"
   },
   {
    "tabela": "indicadores",
    "chave": "2020",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2020/siops_indicadores_2020.parquet",
-   "tamanho": 981445,
-   "sha256": "d41dd251131afae746d2d5443186b08b6d3e64a57247575197e756d78c04ebe4",
+   "tamanho": 981282,
+   "sha256": "00937a35b7472f0b7ffc19934500cfb9f0ea06966848a5e24434e57c30b898e7",
    "carregado_em": "2026-12-23T05:10:58-03:00"
   },
   {
    "tabela": "indicadores",
    "chave": "2021",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2021/siops_indicadores_2021.parquet",
-   "tamanho": 972473,
-   "sha256": "2011f7f2be161b0bceecc4410e95c30d289f48143e1bc1679df9d57c7f707ca2",
+   "tamanho": 972325,
+   "sha256": "f6cdb869239f2f5a8fa0d63bb26c42bc7347de01c709390d3f485715056651dc",
    "carregado_em": "2026-12-23T05:04:53-03:00"
   },
   {
    "tabela": "indicadores",
    "chave": "2022",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2022/siops_indicadores_2022.parquet",
-   "tamanho": 973258,
-   "sha256": "6316e8e6721845bee9786679432fec6c2c9e4ab750c76e5b37a730187b7a9b05",
+   "tamanho": 973174,
+   "sha256": "c952a629ff313a5cc3517b55d74ff15c5ca6e8619a293b8bc01d13582ebe56c7",
    "carregado_em": "2026-12-23T04:58:45-03:00"
   },
   {
    "tabela": "indicadores",
    "chave": "2023",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2023/siops_indicadores_2023.parquet",
-   "tamanho": 977018,
-   "sha256": "fb6bc21d34c00137ec751802c1b03dbaa2690d44e6ecd038f084289011dcc1d6",
+   "tamanho": 976950,
+   "sha256": "b044eb1ed7619a690d27303bf9a097b4b1bf2bfc06a8a86c1b97539d6fc56c02",
    "carregado_em": "2026-12-23T04:52:43-03:00"
   },
   {
    "tabela": "indicadores",
    "chave": "2024",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2024/siops_indicadores_2024.parquet",
-   "tamanho": 1004506,
-   "sha256": "6cdf12e880fc402a4647fbf6c646bfa696e155708ae1395db1a10e0741f538a7",
+   "tamanho": 1004420,
+   "sha256": "f5d17341b06166158bf3555be51414bd60024f98e437ba9290b1ece310d5e953",
    "carregado_em": "2026-12-23T02:22:28-03:00"
   },
   {
    "tabela": "indicadores",
    "chave": "2025",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2025/siops_indicadores_2025.parquet",
-   "tamanho": 999234,
-   "sha256": "c832b9c7f09be97aa85053450ff0332f3767aa5136f873cc2965169aa97e4aea",
+   "tamanho": 999009,
+   "sha256": "9db14cb1cc853c8450f9236da63ed66ba75f0e0d7867a2d742b7ab7191cf8672",
    "carregado_em": "2026-12-23T04:46:36-03:00"
   },
   {
@@ -222,168 +225,168 @@
    "tabela": "receitas",
    "chave": "2018",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2018/siops_receitas_2018.parquet",
-   "tamanho": 28063451,
-   "sha256": "f616c779db3faee8d7f47658e4110786d2734e689c0cf233ce667ec04e91d2c1",
+   "tamanho": 27732482,
+   "sha256": "7be97d0c8ad99862aaf0ba1be271f30295b604bde40b43709c0bdf4ee56d7569",
    "carregado_em": "2026-12-23T22:24:31-03:00"
   },
   {
    "tabela": "receitas",
    "chave": "2019",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2019/siops_receitas_2019.parquet",
-   "tamanho": 28453874,
-   "sha256": "2fe9fef6c3e36beebcb3315602d18caf029f8f7abbe149d813e8562425b940ec",
+   "tamanho": 28132523,
+   "sha256": "2b2ddfae1c968faf4d7b4d691eba9d52e4d97a65e5c7e219ba7227ac3e5b77fb",
    "carregado_em": "2026-12-23T21:07:49-03:00"
   },
   {
    "tabela": "receitas",
    "chave": "2020",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2020/siops_receitas_2020.parquet",
-   "tamanho": 28682057,
-   "sha256": "daa3dff63fe127e7697e8f60c8a16649f7cd4abd0fcd0f13dcf9bdac5a55c7fd",
+   "tamanho": 28354554,
+   "sha256": "65200e53dbe453a942c533b1e2b8eb8674fff3c5059e51592f81eb91d735a343",
    "carregado_em": "2026-12-23T19:52:20-03:00"
   },
   {
    "tabela": "receitas",
    "chave": "2021",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2021/siops_receitas_2021.parquet",
-   "tamanho": 27684646,
-   "sha256": "b92d983c72a594b520499a02b4eb41d84fab63a7e25fa8cbf1b6732d27b02c21",
+   "tamanho": 27303369,
+   "sha256": "8d211f33d41024c76c035d4a45b6d28221004c627f1bd3dc3e84dbe6c65ea79b",
    "carregado_em": "2026-12-23T18:28:08-03:00"
   },
   {
    "tabela": "receitas",
    "chave": "2022",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2022/siops_receitas_2022.parquet",
-   "tamanho": 25852391,
-   "sha256": "e985b502f92b8ae1ca4eea048af5b37e172ebc06cd3d9f020bbb26724f57e62c",
+   "tamanho": 25789264,
+   "sha256": "4a6e5f302c6b869e10c2819dd2ee80ff9119e7b2d84708150afc33f9860d4bf9",
    "carregado_em": "2026-12-23T14:01:34-03:00"
   },
   {
    "tabela": "receitas",
    "chave": "2023",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2023/siops_receitas_2023.parquet",
-   "tamanho": 25910056,
-   "sha256": "ba0ed4c414205f4198ce791e4599562dd085123ed4f56f6167110edf6c2f755f",
+   "tamanho": 25755860,
+   "sha256": "86f766143373e1437a9273bad3647052d1a64a8275d58d37216e874073d6ad1b",
    "carregado_em": "2026-12-23T12:00:29-03:00"
   },
   {
    "tabela": "receitas",
    "chave": "2024",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2024/siops_receitas_2024.parquet",
-   "tamanho": 26937865,
-   "sha256": "4774e4f50ef48b2472b065c5589f8d0db1bacdbe7cbef45a016c24ccc82ce9c1",
+   "tamanho": 26573254,
+   "sha256": "e327737cf7a7c5f54736acd654f1749b4a70b796569cc76c446c43ec9991cf67",
    "carregado_em": "2026-12-23T04:34:51-03:00"
   },
   {
    "tabela": "receitas",
    "chave": "2025",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2025/siops_receitas_2025.parquet",
-   "tamanho": 27281874,
-   "sha256": "012e55a3976f9362cd240a1906e6a73d5baaa76bdc731400e37faec9620c004a",
+   "tamanho": 26907890,
+   "sha256": "21356192bf6c1cf812ba69959356f4d1fc9d4fefabe18ef38879f1eff20f7263",
    "carregado_em": "2026-12-23T10:02:03-03:00"
   },
   {
    "tabela": "rreo",
    "chave": "2013",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2013/siops_rreo_2013.parquet",
-   "tamanho": 5943382,
-   "sha256": "d53cddd671472b7a159bffe5f71f397f0f55997343c72ee4bfe9c91a7f25e1c2",
+   "tamanho": 5944264,
+   "sha256": "6dac8106d34f9f01e2e2288712f1cd3a6476c7a8920eee42e4a7ded2ca386122",
    "carregado_em": "2026-12-23T06:01:09-03:00"
   },
   {
    "tabela": "rreo",
    "chave": "2014",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2014/siops_rreo_2014.parquet",
-   "tamanho": 6183702,
-   "sha256": "caf0d8df082254d1417853c4dae5609910cdb9c1539e0e24c5586b00fff2fac0",
+   "tamanho": 6185081,
+   "sha256": "ca7e02a13ee5b20250be269ce6a4d5b0dc72f01eabe02c2fea4f85e9978f4f29",
    "carregado_em": "2026-12-23T05:51:20-03:00"
   },
   {
    "tabela": "rreo",
    "chave": "2015",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2015/siops_rreo_2015.parquet",
-   "tamanho": 6489870,
-   "sha256": "3a0ef6fc6e72b98b0a6f742fbb30fa034c7e230fd545aceccc6d842c4686897d",
+   "tamanho": 6491242,
+   "sha256": "c91fbf19564cf203d0b5b712661f11e8c47db37c63f5a4c099bbb1e3f42f67b1",
    "carregado_em": "2026-12-23T05:39:12-03:00"
   },
   {
    "tabela": "rreo",
    "chave": "2016",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2016/siops_rreo_2016.parquet",
-   "tamanho": 6365427,
-   "sha256": "5b02fe02473ba7d9bcfcbee110d29bc0851cd384c981391058bb90a502954340",
+   "tamanho": 6370097,
+   "sha256": "740a7c1e7759780421d43d7cc788712a4941431e1e80163d89894e8026e11834",
    "carregado_em": "2026-12-23T05:27:39-03:00"
   },
   {
    "tabela": "rreo",
    "chave": "2017",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2017/siops_rreo_2017.parquet",
-   "tamanho": 6681550,
-   "sha256": "a079c545ae4dfb985be57926553312fff44b2bfcb3e5600e1f8cd9295285105d",
+   "tamanho": 6689133,
+   "sha256": "b5a757ca05fa5fc5c7cc1a6b15115d1ab0a23a57afe2103998b019f510b274ac",
    "carregado_em": "2026-12-23T05:23:22-03:00"
   },
   {
    "tabela": "rreo",
    "chave": "2018",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2018/siops_rreo_2018.parquet",
-   "tamanho": 6948751,
-   "sha256": "cf36f3307606091d5a7a332cb461cf9d897217e8f3236abf21024ec91a2b4ad6",
+   "tamanho": 6953039,
+   "sha256": "c06c548520e73291b70d0c1a1920fc478fd7d73e133a286ab123df8d5cf4bb55",
    "carregado_em": "2026-12-23T05:19:20-03:00"
   },
   {
    "tabela": "rreo",
    "chave": "2019",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2019/siops_rreo_2019.parquet",
-   "tamanho": 6969810,
-   "sha256": "83329be66f0787006712e9ff66e29ae2c0418c1f3833ce90c091b71b6529dbba",
+   "tamanho": 6974173,
+   "sha256": "cb000f74c929b3bf6fae550282899972b9c0fffb97919fc0f14df55924eb76b6",
    "carregado_em": "2026-12-23T05:15:03-03:00"
   },
   {
    "tabela": "rreo",
    "chave": "2020",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2020/siops_rreo_2020.parquet",
-   "tamanho": 13053000,
-   "sha256": "6e8b12053b5fbcbde920a9e5e383f21c85e6e7dedbacc1cbd75d87fb8bd33458",
+   "tamanho": 13061531,
+   "sha256": "82748a5d2ee7e6a68a1e7a99ae2a74b04f9644e6f1466f721db65eab22534def",
    "carregado_em": "2026-12-23T05:10:58-03:00"
   },
   {
    "tabela": "rreo",
    "chave": "2021",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2021/siops_rreo_2021.parquet",
-   "tamanho": 13477448,
-   "sha256": "62cc4476015039a47abfbcbde4ea8165ebf85ee30e2eb708a46b415a0d03669e",
+   "tamanho": 13483017,
+   "sha256": "503c0ee2ed70eea81705856cc02c57ef7bf75ec274ae282bf4ecb969dc164ea7",
    "carregado_em": "2026-12-23T05:04:53-03:00"
   },
   {
    "tabela": "rreo",
    "chave": "2022",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2022/siops_rreo_2022.parquet",
-   "tamanho": 13280473,
-   "sha256": "ccaf002c1e7185b1abfaaf48a09b9841cd4db461e58cd00400fc37afde8369e5",
+   "tamanho": 13284377,
+   "sha256": "30ac9a63905c065ce8b0529bd4f58ff16bc417d1d93c4181dba6cb09839f6707",
    "carregado_em": "2026-12-23T04:58:45-03:00"
   },
   {
    "tabela": "rreo",
    "chave": "2023",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2023/siops_rreo_2023.parquet",
-   "tamanho": 13436398,
-   "sha256": "11e1aab7015d6847235ab5ccd7e0d6d5531f2ebc2ffac8c1f3e0c4ec02124937",
+   "tamanho": 13441985,
+   "sha256": "d97c70cabdb592eceb7bf9a1f98f1f5bb22f262bc2b9325facd27765859a15e9",
    "carregado_em": "2026-12-23T04:52:43-03:00"
   },
   {
    "tabela": "rreo",
    "chave": "2024",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2024/siops_rreo_2024.parquet",
-   "tamanho": 12589607,
-   "sha256": "61a465d39d90c5de13d2cb01d5766a2504fbeee36660f5bf5b7414cecbf8a39f",
+   "tamanho": 12594125,
+   "sha256": "e3687a07501d92b9e36e6f30f6d3c58ef72603c10b1cb0fae55359853166bce2",
    "carregado_em": "2026-12-23T02:22:28-03:00"
   },
   {
    "tabela": "rreo",
    "chave": "2025",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2025/siops_rreo_2025.parquet",
-   "tamanho": 12622842,
-   "sha256": "90215b77e21965722ec3f7de19f1c4e96dc32a0ba9b3b6ec2b8375aabfbde529",
+   "tamanho": 12634581,
+   "sha256": "2ecaa1b18035a02207b340f687cd25bdea0f1a9216325ca79337e4c4fb880563",
    "carregado_em": "2026-12-23T04:46:36-03:00"
   },
   {
@@ -432,6 +435,94 @@
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2025/siops_subfuncao_2025.parquet",
    "tamanho": 610581,
    "sha256": "240858a5461fa654662ae6c77f814c55477c5986de24768c0be4b6c0d8fd1e6e",
+   "carregado_em": "2026-12-23T04:46:36-03:00"
+  },
+  {
+   "tabela": "uniao",
+   "chave": "2015",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2015/siops_uniao_2015.parquet",
+   "tamanho": 2311,
+   "sha256": "c3157e87db3f1d0045e4d93cfdb54ccfac5d5192ac5c2156d765f5b34878f35d",
+   "carregado_em": "2026-12-23T05:39:12-03:00"
+  },
+  {
+   "tabela": "uniao",
+   "chave": "2016",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2016/siops_uniao_2016.parquet",
+   "tamanho": 2319,
+   "sha256": "a1ac2db230d8ce5d1068edd0f8505be3df91a915db8ea5fe4a43bebb866c931e",
+   "carregado_em": "2026-12-23T05:27:39-03:00"
+  },
+  {
+   "tabela": "uniao",
+   "chave": "2017",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2017/siops_uniao_2017.parquet",
+   "tamanho": 2328,
+   "sha256": "aa986387b9d8c52ebee3c6ddea9e176cfa41e0fc1bf67b85c7c12f1e7cd75640",
+   "carregado_em": "2026-12-23T05:23:22-03:00"
+  },
+  {
+   "tabela": "uniao",
+   "chave": "2018",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2018/siops_uniao_2018.parquet",
+   "tamanho": 2328,
+   "sha256": "f0e7d937cc17224b3072785504cecf624024573eb716bfa9dadd980fc55f297d",
+   "carregado_em": "2026-12-23T05:19:20-03:00"
+  },
+  {
+   "tabela": "uniao",
+   "chave": "2019",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2019/siops_uniao_2019.parquet",
+   "tamanho": 2328,
+   "sha256": "5d5a434c20d3144a65025d91e267c498153c93e0997d8507208ca5263d3867b7",
+   "carregado_em": "2026-12-23T05:15:03-03:00"
+  },
+  {
+   "tabela": "uniao",
+   "chave": "2020",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2020/siops_uniao_2020.parquet",
+   "tamanho": 2328,
+   "sha256": "575f88e6a8cdc57ae4006db354e0ab9d7aa6e1813f5c1978804a00d24214ea6e",
+   "carregado_em": "2026-12-23T05:10:58-03:00"
+  },
+  {
+   "tabela": "uniao",
+   "chave": "2021",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2021/siops_uniao_2021.parquet",
+   "tamanho": 2328,
+   "sha256": "be1f0ec6d40f344265c3961b7a904581e1cd73d93c0e904b0a2fbfc4fe35c328",
+   "carregado_em": "2026-12-23T05:04:53-03:00"
+  },
+  {
+   "tabela": "uniao",
+   "chave": "2022",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2022/siops_uniao_2022.parquet",
+   "tamanho": 2328,
+   "sha256": "98e6f26ede117ac16c87a13e6c2793521a5186dd56a8d52f0de21dbab5e25a85",
+   "carregado_em": "2026-12-23T04:58:45-03:00"
+  },
+  {
+   "tabela": "uniao",
+   "chave": "2023",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2023/siops_uniao_2023.parquet",
+   "tamanho": 2328,
+   "sha256": "ea6a6731537edd27eb781e6adc46793835e543ef514ec959b50a31a94049b7d8",
+   "carregado_em": "2026-12-23T04:52:43-03:00"
+  },
+  {
+   "tabela": "uniao",
+   "chave": "2024",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2024/siops_uniao_2024.parquet",
+   "tamanho": 2328,
+   "sha256": "989a7208ca98225bee1d95a096aaa12c64e308f476e0904cbe25c2e3be0321a3",
+   "carregado_em": "2026-12-23T02:22:28-03:00"
+  },
+  {
+   "tabela": "uniao",
+   "chave": "2025",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/siops-2025/siops_uniao_2025.parquet",
+   "tamanho": 2328,
+   "sha256": "9d4be8a55bb203eada4bd94be56e4fc9712c7be89903f34baf5c59c3b6ed00ed",
    "carregado_em": "2026-12-23T04:46:36-03:00"
   }
  ]
