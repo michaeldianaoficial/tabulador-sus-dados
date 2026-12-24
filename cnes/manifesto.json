@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "gerado_em": "2026-12-23T22:50:13-03:00",
+ "gerado_em": "2026-12-24T10:53:36-03:00",
  "fonte": {
   "acesso": "público",
   "descricao": "Dados do CNES (Cadastro Nacional de Estabelecimentos de Saúde): bases de dados completas mensais do FTP do DATASUS (desde 02/2017) e arquivos do CNES do TabWin antes delas, convertidos pelo Tabulador SUS (leitos, habilitações, equipamentos, serviços, estabelecimentos, equipes, profissionais e instalações).",
@@ -47,7 +47,7 @@
   },
   "equipes": {
    "nome": "equipes",
-   "versao": "2026-12-22.1",
+   "versao": "2026-12-24.1",
    "fatos": [
     "equipes",
     "equipes_profissionais"
@@ -55,7 +55,7 @@
   },
   "profissionais": {
    "nome": "profissionais",
-   "versao": "2026-12-22.1",
+   "versao": "2026-12-24.1",
    "fatos": [
     "profissionais"
    ]
@@ -6431,22 +6431,22 @@
    "conjunto": "equipes",
    "competencia": "201702",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|736553118ebb7889",
+   "assinatura": "2026-12-24.1|736553118ebb7889",
    "linhas": 51052,
    "medida": 50789,
-   "carregado_em": "2026-12-23T13:18:13-03:00",
+   "carregado_em": "2026-12-24T08:32:46-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2017/201702.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_201702.parquet",
-     "tamanho": 1308112,
-     "sha256": "116801df64e5f7f00a7e524cd4fff5b336557970e765c32562493933d0d06a65"
+     "tamanho": 1305301,
+     "sha256": "4cbacf51a8897ffa55d605b8ee651e0512a9efd313d0b3b908bb1563c7d99766"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2017/201702.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_profissionais_201702.parquet",
-     "tamanho": 8391300,
-     "sha256": "55c43ccc3795c6c26ddf6ac40bd1d5f3ba638729b2793335127550327962d0cb"
+     "tamanho": 8378185,
+     "sha256": "bd639f904b9a9ec569a0e5dbc42de5dd213aa5e5cbec3b59a2fb08216438248a"
     }
    ]
   },
@@ -6454,22 +6454,22 @@
    "conjunto": "equipes",
    "competencia": "201703",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|ec0a932416789f5f",
+   "assinatura": "2026-12-24.1|ec0a932416789f5f",
    "linhas": 51344,
    "medida": 51110,
-   "carregado_em": "2026-12-23T13:17:38-03:00",
+   "carregado_em": "2026-12-24T08:32:42-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2017/201703.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_201703.parquet",
-     "tamanho": 1313937,
-     "sha256": "998ad43c50f0d4f44ab977ce28f756f84b5dec908742aaf51fb885019d61ff69"
+     "tamanho": 1311232,
+     "sha256": "037f8ec1958143ddb10ac0c1fb5783926cde80df5afd45f07268aabe7fe8ef26"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2017/201703.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_profissionais_201703.parquet",
-     "tamanho": 8445959,
-     "sha256": "1f68f9550105cb57f79ba123b4ed4a9d23d001613022a1e32458f1c9a45081d2"
+     "tamanho": 8435952,
+     "sha256": "3205b90438af518c6473d38992135884014802d00055370e1a98602ba2a39dfb"
     }
    ]
   },
@@ -6477,22 +6477,22 @@
    "conjunto": "equipes",
    "competencia": "201704",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|079afa59691ba3aa",
+   "assinatura": "2026-12-24.1|079afa59691ba3aa",
    "linhas": 51393,
    "medida": 51095,
-   "carregado_em": "2026-12-23T13:15:40-03:00",
+   "carregado_em": "2026-12-24T08:32:38-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2017/201704.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_201704.parquet",
-     "tamanho": 1316424,
-     "sha256": "4b02235a859ecc74d7634531bea6baac7a25da926b09eaae0b458a947f21ba57"
+     "tamanho": 1313439,
+     "sha256": "b0b2ce99b29cea9c9ff6cf512df9986daebf61c0edef3aaa857c1c49e0e3dfad"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2017/201704.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_profissionais_201704.parquet",
-     "tamanho": 8459109,
-     "sha256": "7638e6746a17e79086f113f1f43e45a90786e68e97637644e511e5898fea608d"
+     "tamanho": 8453676,
+     "sha256": "184123ce7ed918e55ed4994fff21281168272fe4da67811a095e0a19193151b5"
     }
    ]
   },
@@ -6500,22 +6500,22 @@
    "conjunto": "equipes",
    "competencia": "201705",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|672140906f2ea2b0",
+   "assinatura": "2026-12-24.1|672140906f2ea2b0",
    "linhas": 51481,
    "medida": 51222,
-   "carregado_em": "2026-12-23T13:15:08-03:00",
+   "carregado_em": "2026-12-24T08:32:34-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2017/201705.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_201705.parquet",
-     "tamanho": 1319808,
-     "sha256": "aea7f94012fb07675afa23f39f167d219211c43181f9240bbafa8459c000cd2e"
+     "tamanho": 1317163,
+     "sha256": "dfebbf1f169c53c272276e3cfa7a0ed12290e13292c41bd4616c4b8558d5d13a"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2017/201705.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_profissionais_201705.parquet",
-     "tamanho": 8482922,
-     "sha256": "068b3bdf400aa2e9195d197a12e95ae39a04427fe95335d256ef860ca59e71be"
+     "tamanho": 8472587,
+     "sha256": "7052a38b77f44d32a04421b99318a1878b85f3e06ed4d92a4ab5c08fd195f738"
     }
    ]
   },
@@ -6523,22 +6523,22 @@
    "conjunto": "equipes",
    "competencia": "201706",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|7cd3189a4857695c",
+   "assinatura": "2026-12-24.1|7cd3189a4857695c",
    "linhas": 51549,
    "medida": 51287,
-   "carregado_em": "2026-12-23T13:14:29-03:00",
+   "carregado_em": "2026-12-24T08:32:30-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2017/201706.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_201706.parquet",
-     "tamanho": 1323800,
-     "sha256": "ac49778a57967e966130bf6e3327650e1aa44b207a41701f557198322b811164"
+     "tamanho": 1321109,
+     "sha256": "dce7cf97da51a04a4e6e5ac288dcbafab8c4e4204903541b77881e9c77dde9ed"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2017/201706.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_profissionais_201706.parquet",
-     "tamanho": 8508155,
-     "sha256": "40f801d2b711f5b1da2ee0c3059f6ba39decdcc9543005ba6c7a9c47a489a913"
+     "tamanho": 8502977,
+     "sha256": "d7964aec3c1c348abacb889f999b5d5b0549d3acfa61af4b0fb780d423000b95"
     }
    ]
   },
@@ -6546,22 +6546,22 @@
    "conjunto": "equipes",
    "competencia": "201707",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|c3036ee3a45cd407",
+   "assinatura": "2026-12-24.1|c3036ee3a45cd407",
    "linhas": 51748,
    "medida": 51529,
-   "carregado_em": "2026-12-23T13:13:51-03:00",
+   "carregado_em": "2026-12-24T08:32:26-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2017/201707.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_201707.parquet",
-     "tamanho": 1323583,
-     "sha256": "7d397884e245659b6eaf2c6fa094e730ba6a236a8cf22b736bc6878ea112af50"
+     "tamanho": 1320660,
+     "sha256": "39d8be981290312f9660fa9a48196b7a9fd2eeb1014077e64f7b6e7980a149e2"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2017/201707.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_profissionais_201707.parquet",
-     "tamanho": 8554040,
-     "sha256": "334e0f4c323d56d77b1ad106fe1aee3d6e6d35e8fbe44d0c8e3bbb37010123d6"
+     "tamanho": 8552342,
+     "sha256": "99e5f4ef59ca3bb099673c8f49697c7aef5f0e361ff7d69ffaf82cdf9694d194"
     }
    ]
   },
@@ -6569,22 +6569,22 @@
    "conjunto": "equipes",
    "competencia": "201708",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|4e5f66623b42e621",
+   "assinatura": "2026-12-24.1|4e5f66623b42e621",
    "linhas": 51975,
    "medida": 51731,
-   "carregado_em": "2026-12-23T13:06:43-03:00",
+   "carregado_em": "2026-12-24T08:32:22-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2017/201708.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_201708.parquet",
-     "tamanho": 1331503,
-     "sha256": "6c607cbae0fb9b440f445792694efb057202e05d8f259339b251d8832111b4bc"
+     "tamanho": 1327920,
+     "sha256": "01c0f8a23669203ec871260317605e3f1e1f175e34b4e114dae327d142cb5183"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2017/201708.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_profissionais_201708.parquet",
-     "tamanho": 8612012,
-     "sha256": "3789d79d9673e5b3fb777a57b6e51614202a0dbc789835b438f788c1983c160a"
+     "tamanho": 8606410,
+     "sha256": "f22689fd23a9ea7b82251de80e8423ed1022b3e89199a9a1ee900c2680cbf6e6"
     }
    ]
   },
@@ -6592,22 +6592,22 @@
    "conjunto": "equipes",
    "competencia": "201709",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|8614d3cc120fe8ac",
+   "assinatura": "2026-12-24.1|8614d3cc120fe8ac",
    "linhas": 52209,
    "medida": 51984,
-   "carregado_em": "2026-12-23T13:06:08-03:00",
+   "carregado_em": "2026-12-24T08:32:18-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2017/201709.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_201709.parquet",
-     "tamanho": 1338750,
-     "sha256": "d203872c002b710195e6681522ce5d1d96e69a8a76049e6c03c9c4145ed706d0"
+     "tamanho": 1335122,
+     "sha256": "46c14e7e23d847baeb15415b918c8842eaa744e3c3b26687f8eb11c6efbf88c0"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2017/201709.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_profissionais_201709.parquet",
-     "tamanho": 8631108,
-     "sha256": "7c91b7aeaec9faa991f9e73994a236c5938834786ac56ae75bae86914978b494"
+     "tamanho": 8622656,
+     "sha256": "f6c10c6f2700dbc3ff542d91316decd496495de240311f93b91e97bab834fe57"
     }
    ]
   },
@@ -6615,22 +6615,22 @@
    "conjunto": "equipes",
    "competencia": "201710",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|8050846005eab606",
+   "assinatura": "2026-12-24.1|8050846005eab606",
    "linhas": 52453,
    "medida": 52258,
-   "carregado_em": "2026-12-23T13:04:18-03:00",
+   "carregado_em": "2026-12-24T08:32:14-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2017/201710.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_201710.parquet",
-     "tamanho": 1341594,
-     "sha256": "018bb2f4b9140ba402113c983fdc4221cbbaa40516a61ec6fa48283e08e0a585"
+     "tamanho": 1337949,
+     "sha256": "e5fc9f492c9eee4290cab347a56308372e83a5020455949f10bdf35b1195c3f5"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2017/201710.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_profissionais_201710.parquet",
-     "tamanho": 8696595,
-     "sha256": "3d52e6f77a05078c76483f2b036ffec88818227ff283c9f74096d86e69170efa"
+     "tamanho": 8688940,
+     "sha256": "085ee7be735415a3b4ea401434611914cb91f25dc67b70a13cda34a7b239ae8d"
     }
    ]
   },
@@ -6638,22 +6638,22 @@
    "conjunto": "equipes",
    "competencia": "201711",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|992d28227f8d590e",
+   "assinatura": "2026-12-24.1|992d28227f8d590e",
    "linhas": 52603,
    "medida": 52391,
-   "carregado_em": "2026-12-23T13:03:39-03:00",
+   "carregado_em": "2026-12-24T08:32:10-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2017/201711.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_201711.parquet",
-     "tamanho": 1348209,
-     "sha256": "e7d2ea37be0be58f8d00295fa75f24022ae150a2fc472743bd43e4b1a2083156"
+     "tamanho": 1344616,
+     "sha256": "6d80340f2be7a79be7dc3db22ad0d4082409bf3b4489cbdb93271b5024112d06"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2017/201711.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_profissionais_201711.parquet",
-     "tamanho": 8717221,
-     "sha256": "3431e9ce5332bc51844d772ec5960febd8ae03dec05cb38b272a9b55760ee31f"
+     "tamanho": 8703748,
+     "sha256": "b28a39f5c052fb01f7aeaddd2baee48ff8b4a9f6c294bab5f289314986dfccbc"
     }
    ]
   },
@@ -6661,22 +6661,22 @@
    "conjunto": "equipes",
    "competencia": "201712",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|89d2c92367741cdb",
+   "assinatura": "2026-12-24.1|89d2c92367741cdb",
    "linhas": 52913,
    "medida": 52708,
-   "carregado_em": "2026-12-23T13:01:46-03:00",
+   "carregado_em": "2026-12-24T08:32:06-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2017/201712.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_201712.parquet",
-     "tamanho": 1354496,
-     "sha256": "a394f76ec3081894ad3ebcecd4f8dd86f8c8af82706bec00c995c61f706845f9"
+     "tamanho": 1350854,
+     "sha256": "bce783002bee68273b71570ea49a6e36fcab69ce8c9ca5476d46ea90a542f98a"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2017/201712.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2017/cnes_equipes_profissionais_201712.parquet",
-     "tamanho": 8729608,
-     "sha256": "760c6d11786861513b050866e1eb932bf17e0347782ed9a65960b9145012f58d"
+     "tamanho": 8722406,
+     "sha256": "b8c3993a7c85ccb499e4a4384e0f5cc9050e03189ffd002d30ecbc7c046872d0"
     }
    ]
   },
@@ -6684,22 +6684,22 @@
    "conjunto": "equipes",
    "competencia": "201801",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|ec0b44ddb3e66284",
+   "assinatura": "2026-12-24.1|ec0b44ddb3e66284",
    "linhas": 53865,
    "medida": 53711,
-   "carregado_em": "2026-12-23T13:01:08-03:00",
+   "carregado_em": "2026-12-24T08:32:02-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2018/201801.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_201801.parquet",
-     "tamanho": 1378033,
-     "sha256": "bb6cfd74c59245c34005c952e466e45c83683c8ab92ecc60e27aa874a97c6ef0"
+     "tamanho": 1374306,
+     "sha256": "c794409d565e0f6d496f0111bcbbebb124ac7bdbfcd76285dded77e17371cb5b"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2018/201801.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_profissionais_201801.parquet",
-     "tamanho": 8855456,
-     "sha256": "ef9cd9b3eb9008ca3ba38d2fd7c2fbeadc337565b49d953d8788234a3acc0ebf"
+     "tamanho": 8846871,
+     "sha256": "f4296be86d5a84b10c047b2d3c1dea3fa9429c820361e3ab30acb2851c0e3935"
     }
    ]
   },
@@ -6707,22 +6707,22 @@
    "conjunto": "equipes",
    "competencia": "201802",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|821b8622922f2969",
+   "assinatura": "2026-12-24.1|821b8622922f2969",
    "linhas": 54011,
    "medida": 53832,
-   "carregado_em": "2026-12-23T13:00:30-03:00",
+   "carregado_em": "2026-12-24T08:31:58-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2018/201802.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_201802.parquet",
-     "tamanho": 1386115,
-     "sha256": "1ffca74ea1da1186f229e4198a1bb474e65472c91d3f8c1b1f7b77f26d9a5760"
+     "tamanho": 1382278,
+     "sha256": "2d81f9a5e824b7b1b839e190009cf46d5ccd6e7128d2d003c013bd063ed1d2ba"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2018/201802.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_profissionais_201802.parquet",
-     "tamanho": 8869071,
-     "sha256": "135137eb58fb662ae92d24862beb841556dfd2e09c19ff2cb68fb1acaed6e80f"
+     "tamanho": 8858098,
+     "sha256": "0aae2e8ea555548811873e773354ebb55eaebf9cee8f3958c9b13c78335965fe"
     }
    ]
   },
@@ -6730,22 +6730,22 @@
    "conjunto": "equipes",
    "competencia": "201803",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|a1b8c57d95d8aa06",
+   "assinatura": "2026-12-24.1|a1b8c57d95d8aa06",
    "linhas": 54113,
    "medida": 53908,
-   "carregado_em": "2026-12-23T12:59:50-03:00",
+   "carregado_em": "2026-12-24T08:31:54-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2018/201803.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_201803.parquet",
-     "tamanho": 1388042,
-     "sha256": "6f221553e10a0423924c59e173d0a7e3a2561f56b121e9dc8dd932be9d65e6e1"
+     "tamanho": 1384337,
+     "sha256": "af17f5da95a865c70c515363e67db0d655bf83c934f493fec85ba1dcf8983539"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2018/201803.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_profissionais_201803.parquet",
-     "tamanho": 8884252,
-     "sha256": "7633ed37006b5ac72591421b051047ce57d7e4d7fa389664ef013e900a2a54f4"
+     "tamanho": 8870271,
+     "sha256": "861e67dc05e3625a5762d60e30d29c411119829e4795a0b78b4ebc98ab2d9fe9"
     }
    ]
   },
@@ -6753,22 +6753,22 @@
    "conjunto": "equipes",
    "competencia": "201804",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|6bcdfd98ddac8d1a",
+   "assinatura": "2026-12-24.1|6bcdfd98ddac8d1a",
    "linhas": 54246,
    "medida": 53979,
-   "carregado_em": "2026-12-23T12:52:39-03:00",
+   "carregado_em": "2026-12-24T08:30:44-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2018/201804.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_201804.parquet",
-     "tamanho": 1390896,
-     "sha256": "d451d39bd1dff70e05e536c4f972fb8c222bfb16944b6ef5d10b373f6db114e3"
+     "tamanho": 1387600,
+     "sha256": "6a611130e5719a642433f27966d5f2670b18f676d9487b4c9d1d10f1ae2cb53a"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2018/201804.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_profissionais_201804.parquet",
-     "tamanho": 8901257,
-     "sha256": "b6bc506cf2a2703ffd7213cf85650972c1509544a84ce14850fae637297acd8f"
+     "tamanho": 8890221,
+     "sha256": "3464bbc3f9e6d9055fe3c5c2332381c9bb78aba365b7c003c3af4307741605a1"
     }
    ]
   },
@@ -6776,22 +6776,22 @@
    "conjunto": "equipes",
    "competencia": "201805",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|3112538c0aad98f6",
+   "assinatura": "2026-12-24.1|3112538c0aad98f6",
    "linhas": 54258,
    "medida": 53970,
-   "carregado_em": "2026-12-23T12:47:34-03:00",
+   "carregado_em": "2026-12-24T08:29:33-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2018/201805.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_201805.parquet",
-     "tamanho": 1390354,
-     "sha256": "3fe57d657fed08a0a3da7757ce7e96ddb8bb5f97aab4896723713ddc2019e3b4"
+     "tamanho": 1386902,
+     "sha256": "b768ac8fb52e0cb1fb901c4ff818a4c6709eb32ae2d1613636f3f7523f97e570"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2018/201805.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_profissionais_201805.parquet",
-     "tamanho": 8907409,
-     "sha256": "578e6c8d0b90bfe52b99f2b7e1f3095b035752265ad8d9981fca33af125d5bc7"
+     "tamanho": 8892420,
+     "sha256": "2c25f5d0441388d0ba585b1b776fe34a699ab4473205eb34445dd2818335035a"
     }
    ]
   },
@@ -6799,22 +6799,22 @@
    "conjunto": "equipes",
    "competencia": "201806",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|79f5fa25260b0e6c",
+   "assinatura": "2026-12-24.1|79f5fa25260b0e6c",
    "linhas": 54321,
    "medida": 54030,
-   "carregado_em": "2026-12-23T12:47:00-03:00",
+   "carregado_em": "2026-12-24T08:28:22-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2018/201806.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_201806.parquet",
-     "tamanho": 1390325,
-     "sha256": "5a4f02ec4d4ca60d55df8781449d297fb7ab0a25ceecd78d555d1f7e30143d06"
+     "tamanho": 1386205,
+     "sha256": "8ba8bea1c6e14951e850743f3b8c83b3c11e73d98fa8dfd018736e21baabe7b1"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2018/201806.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_profissionais_201806.parquet",
-     "tamanho": 8901773,
-     "sha256": "956a1721544244b439bede0398a1e3c727dcc85ed51c55ec4a6a3ee04377bdcc"
+     "tamanho": 8901405,
+     "sha256": "5da1c1ffd6301b50185a3443c7f30ef369a1ee01d2f5503530a27377cc17a62a"
     }
    ]
   },
@@ -6822,22 +6822,22 @@
    "conjunto": "equipes",
    "competencia": "201807",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|2607e461eb7abf3b",
+   "assinatura": "2026-12-24.1|2607e461eb7abf3b",
    "linhas": 54473,
    "medida": 54231,
-   "carregado_em": "2026-12-23T12:46:27-03:00",
+   "carregado_em": "2026-12-24T08:27:10-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2018/201807.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_201807.parquet",
-     "tamanho": 1393314,
-     "sha256": "00eca90e19004e4cdbedae6f2783783321a6b1febbca2558f4e51acc58ca97d8"
+     "tamanho": 1389594,
+     "sha256": "25807bdc98fbb92e374b5d0dc69da7bf1747d05409b5e1f2e60a573b5fdfe528"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2018/201807.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_profissionais_201807.parquet",
-     "tamanho": 8941722,
-     "sha256": "6db20fa260860a2aef06d99daf15557dcde3afdd6fc0521e040068b14498672e"
+     "tamanho": 8937786,
+     "sha256": "1a249c5cc9dd2e7f7397a2c2bf1304fb81258210742dfe23b40e4f95a131c1da"
     }
    ]
   },
@@ -6845,22 +6845,22 @@
    "conjunto": "equipes",
    "competencia": "201808",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|c7a7f2645db08fa7",
+   "assinatura": "2026-12-24.1|c7a7f2645db08fa7",
    "linhas": 54568,
    "medida": 54330,
-   "carregado_em": "2026-12-23T12:44:38-03:00",
+   "carregado_em": "2026-12-24T08:25:49-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2018/201808.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_201808.parquet",
-     "tamanho": 1394880,
-     "sha256": "b7094bc4f5da2137cdc6e2ae73700a824de5964f37a4fc38063653bfd16f0d95"
+     "tamanho": 1391560,
+     "sha256": "edc33141a2b0ac2cb16b728b3fa632fdd89b9ae1a2a1174243b79ef95b7a5ca9"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2018/201808.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_profissionais_201808.parquet",
-     "tamanho": 8972968,
-     "sha256": "024f3dc20ff3a717b60306729eda7c37cab70f2038c53d7c801f335da3a8e6c7"
+     "tamanho": 8962890,
+     "sha256": "97c90803744a6fbff133f19dde5e63877870aadd5bf1dc1f7fde40b5d328eb28"
     }
    ]
   },
@@ -6868,22 +6868,22 @@
    "conjunto": "equipes",
    "competencia": "201809",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|ae548e912d010867",
+   "assinatura": "2026-12-24.1|ae548e912d010867",
    "linhas": 54710,
    "medida": 54451,
-   "carregado_em": "2026-12-23T12:42:47-03:00",
+   "carregado_em": "2026-12-24T08:24:35-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2018/201809.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_201809.parquet",
-     "tamanho": 1398691,
-     "sha256": "300301585d0a3204b797594ac1d9035fa7c40a7a0f7428f43fcdec3665f7bad0"
+     "tamanho": 1395183,
+     "sha256": "130b50ad89722ad448e04da1c2acaeec17a82433902ec6cb520481f1e982b118"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2018/201809.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_profissionais_201809.parquet",
-     "tamanho": 9001568,
-     "sha256": "3611c9823ed6d07b4f0d870c3d3e48484ed39637475bfce9a701d7b0b1241bc7"
+     "tamanho": 8989398,
+     "sha256": "4b66702710aef69cb9077f02197b71e16e8ca82f08fcd73e6c0b3d0a5f5cc6b7"
     }
    ]
   },
@@ -6891,22 +6891,22 @@
    "conjunto": "equipes",
    "competencia": "201810",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|ae35ef0f4100880c",
+   "assinatura": "2026-12-24.1|ae35ef0f4100880c",
    "linhas": 54835,
    "medida": 54628,
-   "carregado_em": "2026-12-23T12:42:11-03:00",
+   "carregado_em": "2026-12-24T08:23:21-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2018/201810.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_201810.parquet",
-     "tamanho": 1403034,
-     "sha256": "6751da76f95ce270b79b8c15f318db7afbf3dc785dad704eca4d16f4f9a6dfad"
+     "tamanho": 1399405,
+     "sha256": "575aca63e25014bebbfb287b2fa28734c8b70309d71e7b9ff45c40530f0c8b80"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2018/201810.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_profissionais_201810.parquet",
-     "tamanho": 9013355,
-     "sha256": "51416a936086e0f187a0ca38b41e622f254bde74968f76d3cfc8c2d1b31a732c"
+     "tamanho": 9001185,
+     "sha256": "33f2810d6ed00936021624ff5809b6e48348178f043308c9511ccfa25a17e168"
     }
    ]
   },
@@ -6914,22 +6914,22 @@
    "conjunto": "equipes",
    "competencia": "201811",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|5a402988eb5b3c6c",
+   "assinatura": "2026-12-24.1|5a402988eb5b3c6c",
    "linhas": 54799,
    "medida": 54585,
-   "carregado_em": "2026-12-23T12:40:22-03:00",
+   "carregado_em": "2026-12-24T08:22:09-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2018/201811.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_201811.parquet",
-     "tamanho": 1405024,
-     "sha256": "4bff2f8813d8470e5186b4240b45ade5ba52e05cfbcf918c8894f1e8250405c1"
+     "tamanho": 1401516,
+     "sha256": "2d8b4f006a1781273d7a5c70db8695435d0ef4357923f547d929302f3fa3ee70"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2018/201811.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_profissionais_201811.parquet",
-     "tamanho": 8977578,
-     "sha256": "4521d978518c2e8b4c844a5b7cca36d06eea661fc742e643f75d23ec29dcfa81"
+     "tamanho": 8967216,
+     "sha256": "fb040bb6ef879d6d802d55533e04a54e2324e4c94e8e264720e3a7b4779fab18"
     }
    ]
   },
@@ -6937,22 +6937,22 @@
    "conjunto": "equipes",
    "competencia": "201812",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|5bb6a750b9368e04",
+   "assinatura": "2026-12-24.1|5bb6a750b9368e04",
    "linhas": 54625,
    "medida": 54395,
-   "carregado_em": "2026-12-23T12:38:31-03:00",
+   "carregado_em": "2026-12-24T08:20:52-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2018/201812.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_201812.parquet",
-     "tamanho": 1403312,
-     "sha256": "e6c8c8341ffcf6887c062345f8081d4fd44e6798ea1b01b1a6995720ecac2fcb"
+     "tamanho": 1399577,
+     "sha256": "fcd1df9ac8ab0b832140f2f57e1295ccbd7c3719648b941e4dd7c973ac309dcc"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2018/201812.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_equipes_profissionais_201812.parquet",
-     "tamanho": 8959122,
-     "sha256": "f1e79489d8017cc796511cf7b5fd8b74dbf0303613dd2cdff34b2ced834a5d03"
+     "tamanho": 8946193,
+     "sha256": "03aa7ac40852b270ea068213be321154b1922f8ad737c79db6d293e6e43ab2fc"
     }
    ]
   },
@@ -6960,22 +6960,22 @@
    "conjunto": "equipes",
    "competencia": "201901",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|23a21000a5a0507c",
+   "assinatura": "2026-12-24.1|23a21000a5a0507c",
    "linhas": 54679,
    "medida": 54447,
-   "carregado_em": "2026-12-23T12:37:50-03:00",
+   "carregado_em": "2026-12-24T08:19:38-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2019/201901.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_201901.parquet",
-     "tamanho": 1403700,
-     "sha256": "db2e8a43da4382881315d906955a896d6710ca88637cf6b43e80bbfbca71e48f"
+     "tamanho": 1399931,
+     "sha256": "d9169533c5300f577e9a302dec7517fe4c6382ecbef9efe610162443ae182e1c"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2019/201901.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_profissionais_201901.parquet",
-     "tamanho": 8949492,
-     "sha256": "77bbcbefc56098655614d803cab96beb2a7e7e5258896fd7337e2126efc5c2c5"
+     "tamanho": 8932855,
+     "sha256": "3cf362d5ead572f15ebe37eb75126e1bef8c91ac62013781fa8e7c3bb2bedab7"
     }
    ]
   },
@@ -6983,22 +6983,22 @@
    "conjunto": "equipes",
    "competencia": "201902",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|421036a432717021",
+   "assinatura": "2026-12-24.1|421036a432717021",
    "linhas": 54758,
    "medida": 54487,
-   "carregado_em": "2026-12-23T12:34:27-03:00",
+   "carregado_em": "2026-12-24T08:18:24-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2019/201902.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_201902.parquet",
-     "tamanho": 1407533,
-     "sha256": "c0dcdd2b1d50719ed66fe0f580d4f1cb2ad5ac295fa1c1e1196b1ce8e57b7f20"
+     "tamanho": 1403978,
+     "sha256": "220946283e6b406862cc5e9234a41ab37f8bb0fc9dcab17298fa4138e6ad5860"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2019/201902.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_profissionais_201902.parquet",
-     "tamanho": 8964025,
-     "sha256": "df686fbb83e8b3f49432a4effe34f14ff0575d02fa7bca4af89a6b61bdd745ab"
+     "tamanho": 8957026,
+     "sha256": "31419438d4af3d131146f80655572ebc0537eb3e61a2131bbf96557697d0241d"
     }
    ]
   },
@@ -7006,22 +7006,22 @@
    "conjunto": "equipes",
    "competencia": "201903",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|08034767b258bc36",
+   "assinatura": "2026-12-24.1|08034767b258bc36",
    "linhas": 54816,
    "medida": 54418,
-   "carregado_em": "2026-12-23T12:32:37-03:00",
+   "carregado_em": "2026-12-24T08:17:08-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2019/201903.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_201903.parquet",
-     "tamanho": 1412590,
-     "sha256": "487d78deeeb1e679287258fe399deed851ef44e7351b8d711dd6a012c63b9820"
+     "tamanho": 1408903,
+     "sha256": "edbd2d47dee8dd94798177455310829100e195652a72efaa06b151e20890e775"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2019/201903.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_profissionais_201903.parquet",
-     "tamanho": 8955403,
-     "sha256": "1eb364047efe6ea6ac84fe25d57ab64ec4416317a822dc3d3fbf4f3b04387693"
+     "tamanho": 8950837,
+     "sha256": "cd25467b4362a180974fddcbdc1be73331e5ffb2e8a26a040c9ec73e162e28e8"
     }
    ]
   },
@@ -7029,22 +7029,22 @@
    "conjunto": "equipes",
    "competencia": "201904",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|01e2181442414f3c",
+   "assinatura": "2026-12-24.1|01e2181442414f3c",
    "linhas": 54937,
    "medida": 54412,
-   "carregado_em": "2026-12-23T12:23:12-03:00",
+   "carregado_em": "2026-12-24T08:15:50-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2019/201904.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_201904.parquet",
-     "tamanho": 1411389,
-     "sha256": "f5bebb991691a7a9040d66e2d8750ddf22e6e54d7ff511a6e7e1a153f90fc3a3"
+     "tamanho": 1407589,
+     "sha256": "1c19a7f64fe5abc953e872e4fe6195724348b7f625f64b40dc6ad6e2f062d59c"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2019/201904.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_profissionais_201904.parquet",
-     "tamanho": 8964843,
-     "sha256": "e08bc0c29507a07da1d33dd3872fe2e17eb829bb4cdfbbc964f28b37d2a63ee1"
+     "tamanho": 8956175,
+     "sha256": "ee0ea7a9207f7a738504828b86d2f006f61098e914ae8ff427ec65cf55b84809"
     }
    ]
   },
@@ -7052,22 +7052,22 @@
    "conjunto": "equipes",
    "competencia": "201905",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|28b9f326e5fcb552",
+   "assinatura": "2026-12-24.1|28b9f326e5fcb552",
    "linhas": 55047,
    "medida": 54551,
-   "carregado_em": "2026-12-23T12:18:07-03:00",
+   "carregado_em": "2026-12-24T08:14:15-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2019/201905.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_201905.parquet",
-     "tamanho": 1415181,
-     "sha256": "8e253ccb48399324f6cc49cbf2b6a2054deaaecf872f3e57eecb61c2d76877be"
+     "tamanho": 1411825,
+     "sha256": "9afd3d878d53ba84e4db2ff606beb26e94ebbf774fd855560bc5a97c3f6a90b9"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2019/201905.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_profissionais_201905.parquet",
-     "tamanho": 8989133,
-     "sha256": "ec0616dd6c5fb0c38d3a892587aa565e4a1135e6bff09c26269d0f2467ef9167"
+     "tamanho": 8982434,
+     "sha256": "f4952ff45da717c440ce7656b937179479132231d37e73da3e610637a06e4ff8"
     }
    ]
   },
@@ -7075,22 +7075,22 @@
    "conjunto": "equipes",
    "competencia": "201906",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|10713255555500d5",
+   "assinatura": "2026-12-24.1|10713255555500d5",
    "linhas": 54844,
    "medida": 54536,
-   "carregado_em": "2026-12-23T12:14:40-03:00",
+   "carregado_em": "2026-12-24T08:13:00-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2019/201906.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_201906.parquet",
-     "tamanho": 1411193,
-     "sha256": "4c515a1a0d018784f0e0aef11410024d0f43eb1896d7123cc29623fbfecaac28"
+     "tamanho": 1407531,
+     "sha256": "926b5bbbed22afdb53b3cef432f6119c211d0ba1acefa24f6701747e9c457e62"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2019/201906.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_profissionais_201906.parquet",
-     "tamanho": 8988969,
-     "sha256": "255992840d629945a098808b2ef839d00ff55df00d4dbdcc03bfbf670b47ace0"
+     "tamanho": 8999363,
+     "sha256": "371ee4c303b7bbb549be310768e2e46113fb1bc1fc894453cda855056fde8bed"
     }
    ]
   },
@@ -7098,22 +7098,22 @@
    "conjunto": "equipes",
    "competencia": "201907",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|c21c2416d1c649c9",
+   "assinatura": "2026-12-24.1|c21c2416d1c649c9",
    "linhas": 54991,
    "medida": 54736,
-   "carregado_em": "2026-12-23T12:14:00-03:00",
+   "carregado_em": "2026-12-24T08:11:44-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2019/201907.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_201907.parquet",
-     "tamanho": 1412977,
-     "sha256": "f5ab9a427455395b7ebfa083da72e98e8301460e98c0c4035ea023d522751fe2"
+     "tamanho": 1409260,
+     "sha256": "8c2703369bc9172ca03b736cebce3d6fe14c0c20ed918e2f730e6f6502644069"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2019/201907.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_profissionais_201907.parquet",
-     "tamanho": 9034716,
-     "sha256": "e530005714e5dd26d70d78563d455fbebc81165217426118a392ed0698fd00c9"
+     "tamanho": 9030097,
+     "sha256": "8da9697dee1ebbd4b76bd3db9480a9d1416886352ec58a85c320a2543fe33568"
     }
    ]
   },
@@ -7121,22 +7121,22 @@
    "conjunto": "equipes",
    "competencia": "201908",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|4f4bf775d8e20a57",
+   "assinatura": "2026-12-24.1|4f4bf775d8e20a57",
    "linhas": 55031,
    "medida": 54791,
-   "carregado_em": "2026-12-23T12:13:25-03:00",
+   "carregado_em": "2026-12-24T08:10:25-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2019/201908.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_201908.parquet",
-     "tamanho": 1413418,
-     "sha256": "07af835f03bac2def3e6f8d6225449e62232461cd0fd6af3c54ecfacdc754542"
+     "tamanho": 1409366,
+     "sha256": "2f2708f3b2f5634a6d195f5c721fb413f2effb1c3f846c16777fc3d861339bd9"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2019/201908.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_profissionais_201908.parquet",
-     "tamanho": 9040507,
-     "sha256": "298c0775730ba02b40145194928de5ccc68d5d5160406981d05ca4bae00d77b2"
+     "tamanho": 9038463,
+     "sha256": "ee2dcad4c4a9c0d175fb300368cbc0162a2fff6bdadc03364f90388248f52c14"
     }
    ]
   },
@@ -7144,22 +7144,22 @@
    "conjunto": "equipes",
    "competencia": "201909",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|8303a1b6586968c3",
+   "assinatura": "2026-12-24.1|8303a1b6586968c3",
    "linhas": 55190,
    "medida": 54931,
-   "carregado_em": "2026-12-23T12:11:36-03:00",
+   "carregado_em": "2026-12-24T08:09:09-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2019/201909.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_201909.parquet",
-     "tamanho": 1416700,
-     "sha256": "43608f77904ed0aa19e2fc8939a07178c313d33d0106a483b2de2d58a507da95"
+     "tamanho": 1413081,
+     "sha256": "e4f84721cd652e66a06c3513508e1c22cb819719e6fc878f0ede9cd4cb179962"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2019/201909.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_profissionais_201909.parquet",
-     "tamanho": 9058404,
-     "sha256": "b14f3d543c653cc64e88de4a59a3bf52ff1f1891978f9e659b5c06d1283aa3bd"
+     "tamanho": 9053167,
+     "sha256": "cde9be904840136b4606228753e9841be87ff37b39df541eccb026bea4f3821d"
     }
    ]
   },
@@ -7167,22 +7167,22 @@
    "conjunto": "equipes",
    "competencia": "201910",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|6ad28f1bf5d4a1ae",
+   "assinatura": "2026-12-24.1|6ad28f1bf5d4a1ae",
    "linhas": 55324,
    "medida": 55124,
-   "carregado_em": "2026-12-23T12:09:42-03:00",
+   "carregado_em": "2026-12-24T08:07:53-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2019/201910.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_201910.parquet",
-     "tamanho": 1421646,
-     "sha256": "562dd7e01ee7b5f9c7389a6b16ca9ec1b6800d9dc170a9d324c9d8891e1bfe13"
+     "tamanho": 1417990,
+     "sha256": "c9fabf2fc16572a728ca03be32c965458f51b4e9f803cd713a8c9181a6804ffc"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2019/201910.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_profissionais_201910.parquet",
-     "tamanho": 9129536,
-     "sha256": "0c9d6077a16590d30a98274b5a31c79d9a260147c1c5fce429108dbe90cdb2d5"
+     "tamanho": 9121009,
+     "sha256": "563f76faa612f8719c341c0267b17c6aa256f224d89c185a4ac8d99a0d4ca327"
     }
    ]
   },
@@ -7190,22 +7190,22 @@
    "conjunto": "equipes",
    "competencia": "201911",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|b8b186fa2e9108ce",
+   "assinatura": "2026-12-24.1|b8b186fa2e9108ce",
    "linhas": 55344,
    "medida": 55139,
-   "carregado_em": "2026-12-23T12:06:20-03:00",
+   "carregado_em": "2026-12-24T08:06:35-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2019/201911.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_201911.parquet",
-     "tamanho": 1424011,
-     "sha256": "faf464ba1e638c9f2b5d925a0c5527308a60d219111d48218840a9ccad266986"
+     "tamanho": 1420223,
+     "sha256": "b6573b74601a9be8e3d68d5ffbf5975300c5ea9af3da5257afd22c1a68b2724e"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2019/201911.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_profissionais_201911.parquet",
-     "tamanho": 9087163,
-     "sha256": "bf48982b58a855990f5740d79459d920bfaeb107ce9bf0ae88282ffd7556628a"
+     "tamanho": 9082095,
+     "sha256": "d5bb4f4b12b99fd51b757e11dc74217b56d0a6915a94c9c575332a3b4a93032f"
     }
    ]
   },
@@ -7213,22 +7213,22 @@
    "conjunto": "equipes",
    "competencia": "201912",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|3b7eda0f3ac4081b",
+   "assinatura": "2026-12-24.1|3b7eda0f3ac4081b",
    "linhas": 55441,
    "medida": 55214,
-   "carregado_em": "2026-12-23T12:04:23-03:00",
+   "carregado_em": "2026-12-24T08:05:14-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2019/201912.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_201912.parquet",
-     "tamanho": 1423761,
-     "sha256": "5e825dd845afa74402d58d874dfacf8bc5f36832c0182c06d9d693990e1c5fe2"
+     "tamanho": 1420288,
+     "sha256": "074f9f7794b913b20282abfa4543d06239e109e2762b4499ba9b37fef05024df"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2019/201912.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_equipes_profissionais_201912.parquet",
-     "tamanho": 9100242,
-     "sha256": "58c9ebecb0fb1344cb81b52f7c8c3f14bcba598f8a9eb96226b5c0c4cc647329"
+     "tamanho": 9099813,
+     "sha256": "ba1fe8647da9ca4324218f0e472c290d6f8b9b1cf5a603cbae23dc272afe9522"
     }
    ]
   },
@@ -7236,22 +7236,22 @@
    "conjunto": "equipes",
    "competencia": "202001",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|13fe7231a219e3a3",
+   "assinatura": "2026-12-24.1|13fe7231a219e3a3",
    "linhas": 56187,
    "medida": 55919,
-   "carregado_em": "2026-12-23T12:02:28-03:00",
+   "carregado_em": "2026-12-24T08:03:53-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2020/202001.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_202001.parquet",
-     "tamanho": 1444161,
-     "sha256": "bfcb34a93d54d919c51d5b3f7d3e4cea0dd94d6e840228147ba69a0c10687cd0"
+     "tamanho": 1440171,
+     "sha256": "62e7443097b1068cba6ed8acba38fd90487accad5945d0b2c287923bb396b556"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2020/202001.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_profissionais_202001.parquet",
-     "tamanho": 9190532,
-     "sha256": "1a6e05b5ac1d92486b135e173baea02143af28b02d63f630bc9601a352387f5e"
+     "tamanho": 9181590,
+     "sha256": "a15063bc775b7eb2eac7c1ea956ad5fe38a7efb7bb911c12493d91e8dbc04bcf"
     }
    ]
   },
@@ -7259,22 +7259,22 @@
    "conjunto": "equipes",
    "competencia": "202002",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|144d0ee35de813e6",
+   "assinatura": "2026-12-24.1|144d0ee35de813e6",
    "linhas": 56296,
    "medida": 56033,
-   "carregado_em": "2026-12-23T12:01:44-03:00",
+   "carregado_em": "2026-12-24T08:03:22-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2020/202002.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_202002.parquet",
-     "tamanho": 1448282,
-     "sha256": "c5d72630b518a4a957b0a1247f263044d9c9bb17b17210e61b3cb22cb9471a1d"
+     "tamanho": 1444362,
+     "sha256": "a8aab5ea3c76e25de47f635f728ca0aa922ce678435c35b6afce1933d47c61e8"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2020/202002.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_profissionais_202002.parquet",
-     "tamanho": 9234389,
-     "sha256": "fa6721a6f1199310a0e3a5d0449007aaaae88855ae8f66a8c4f9982c1f906a69"
+     "tamanho": 9231160,
+     "sha256": "bb192f132fc51d8e3d173c919e94ae73627171e45b355f77d0203e00678a812c"
     }
    ]
   },
@@ -7282,22 +7282,22 @@
    "conjunto": "equipes",
    "competencia": "202003",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|9235f65f73206b39",
+   "assinatura": "2026-12-24.1|9235f65f73206b39",
    "linhas": 56397,
    "medida": 56156,
-   "carregado_em": "2026-12-23T12:00:58-03:00",
+   "carregado_em": "2026-12-24T08:02:04-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2020/202003.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_202003.parquet",
-     "tamanho": 1458919,
-     "sha256": "8dae1411499bab850f64d6cc38c36bc3e164e96703ab93f252c34d08a677b673"
+     "tamanho": 1454587,
+     "sha256": "f53c3df59655ff0b1314a24da58fb3081b8ed3d32a38e2db056a65e1dddc43a1"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2020/202003.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_profissionais_202003.parquet",
-     "tamanho": 9273465,
-     "sha256": "6ca2835b29dc4209abda961815f9212008bb88655a5aeb3d44017429108e0aa3"
+     "tamanho": 9267079,
+     "sha256": "a8dd7f782da0b376842499d3b574b6580afd6e5942682a88acd6d0a7c0bef621"
     }
    ]
   },
@@ -7305,22 +7305,22 @@
    "conjunto": "equipes",
    "competencia": "202004",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|fa5aa79459ef915a",
+   "assinatura": "2026-12-24.1|fa5aa79459ef915a",
    "linhas": 56801,
    "medida": 56580,
-   "carregado_em": "2026-12-23T12:00:15-03:00",
+   "carregado_em": "2026-12-24T08:00:42-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2020/202004.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_202004.parquet",
-     "tamanho": 1475975,
-     "sha256": "01c4c3294d926d6df357ae5ba0a83c8cd9e2ec87bc4d28bb59bd4a5a9437a541"
+     "tamanho": 1471490,
+     "sha256": "10e37f2d3550935f03f32813d29b0654abef216094a06f7b9fc3e4c49370e733"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2020/202004.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_profissionais_202004.parquet",
-     "tamanho": 9378227,
-     "sha256": "1130529423846a5d5e4615717c6ad1a6a82e474e79ad4dfc4d8f4eb2a738f13c"
+     "tamanho": 9374783,
+     "sha256": "990dc138ea62028d64d2433923a853ed84a2d2a0ad9bd87ce9db3400864c4fab"
     }
    ]
   },
@@ -7328,22 +7328,22 @@
    "conjunto": "equipes",
    "competencia": "202005",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|aa9a48c08fd7fd29",
+   "assinatura": "2026-12-24.1|aa9a48c08fd7fd29",
    "linhas": 78714,
    "medida": 78526,
-   "carregado_em": "2026-12-23T11:59:31-03:00",
+   "carregado_em": "2026-12-24T07:59:23-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2020/202005.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_202005.parquet",
-     "tamanho": 1822971,
-     "sha256": "0bbd853c6dfe0764a119dc35fb0dc4c80234ef1d58f34ae294f2020d789c8d5e"
+     "tamanho": 1817693,
+     "sha256": "0803c9ca8cd5b8122889b3d331b390f3eae2a721f0bf1d71517d25193f9ba0d8"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2020/202005.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_profissionais_202005.parquet",
-     "tamanho": 9823910,
-     "sha256": "bc77f8282eba017cde769d124c27bc718cc244602f2b462372b1753995ed81e7"
+     "tamanho": 9821287,
+     "sha256": "4822d853e96daf829afcd74bb844b0c2197aee23eeb20a6a786bf01bd36f56da"
     }
    ]
   },
@@ -7351,22 +7351,22 @@
    "conjunto": "equipes",
    "competencia": "202006",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|c6482aa7e8de9fcb",
+   "assinatura": "2026-12-24.1|c6482aa7e8de9fcb",
    "linhas": 85785,
    "medida": 85581,
-   "carregado_em": "2026-12-23T11:55:58-03:00",
+   "carregado_em": "2026-12-24T07:58:03-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2020/202006.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_202006.parquet",
-     "tamanho": 1920602,
-     "sha256": "baf3cc4d33b8554f72c8ec3a50a146cf601dd7c6883024e083b699c52ee9ae0d"
+     "tamanho": 1915255,
+     "sha256": "d79afe52d4043b4865af50570313c22351395c7828b28b43dfb87fb0fab42ecf"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2020/202006.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_profissionais_202006.parquet",
-     "tamanho": 10131355,
-     "sha256": "50b99d9078516ec011610ec89eba51616534255ea4b3396594d8597fb59804a5"
+     "tamanho": 10124588,
+     "sha256": "ac1025bec7e3bc2bb7d16144e37cfe6e8e4452287758dce187dd55de52e8091d"
     }
    ]
   },
@@ -7374,22 +7374,22 @@
    "conjunto": "equipes",
    "competencia": "202007",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|c2f25722f211f2eb",
+   "assinatura": "2026-12-24.1|c2f25722f211f2eb",
    "linhas": 89165,
    "medida": 88898,
-   "carregado_em": "2026-12-23T11:54:45-03:00",
+   "carregado_em": "2026-12-24T07:56:38-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2020/202007.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_202007.parquet",
-     "tamanho": 1969856,
-     "sha256": "fe6fae2dfb66864841a168c83d1655564ea9e0d44c056e00a4c141f1a32fb826"
+     "tamanho": 1961375,
+     "sha256": "c5df8e237d6eb40549c168da1e1a9dfe1c555c89897d75931ad173979a4baa37"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2020/202007.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_profissionais_202007.parquet",
-     "tamanho": 10277124,
-     "sha256": "ebf825c0231d68410ae6bd2f04def224ff9da4b75af8a1ab80a8fd06fe3830fe"
+     "tamanho": 10271351,
+     "sha256": "1e90b7d951ab4f75d5ecaebc4ae4ddf8fbf9b765232a8717ae8490dd12f3f332"
     }
    ]
   },
@@ -7397,22 +7397,22 @@
    "conjunto": "equipes",
    "competencia": "202008",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|041ac614aa2d91d2",
+   "assinatura": "2026-12-24.1|041ac614aa2d91d2",
    "linhas": 91642,
    "medida": 91241,
-   "carregado_em": "2026-12-23T11:53:56-03:00",
+   "carregado_em": "2026-12-24T07:55:14-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2020/202008.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_202008.parquet",
-     "tamanho": 2055717,
-     "sha256": "a4c64f3eaa49f90329e7a31d748043c2aa188ae207bc87d837e25a91cc26ae96"
+     "tamanho": 2049645,
+     "sha256": "afccc3f757c068ea0d45aaae02634059261c532cce1aa70a62e437de107434f6"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2020/202008.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_profissionais_202008.parquet",
-     "tamanho": 10417124,
-     "sha256": "6cf1fab8b1945be59d4a50a078442e1d1fc472e8be32baccee51e27f3fc8bad9"
+     "tamanho": 10415817,
+     "sha256": "83f9297ce257ffb691616dfb535adae15735229264d9c18bf49d1c93578f0bd2"
     }
    ]
   },
@@ -7420,22 +7420,22 @@
    "conjunto": "equipes",
    "competencia": "202009",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|4d4a9674ab3ef73b",
+   "assinatura": "2026-12-24.1|4d4a9674ab3ef73b",
    "linhas": 92135,
    "medida": 91778,
-   "carregado_em": "2026-12-23T11:53:02-03:00",
+   "carregado_em": "2026-12-24T07:53:45-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2020/202009.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_202009.parquet",
-     "tamanho": 2065379,
-     "sha256": "a0cd4aa89582fd215e4b4d6347d882f37605b1b96d5c22c330925f95a420841f"
+     "tamanho": 2059018,
+     "sha256": "d9c81cacec680eb62c28d57428fa867e4f2c48e4c597e2d73c341731c74f595a"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2020/202009.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_profissionais_202009.parquet",
-     "tamanho": 10476089,
-     "sha256": "250d0d284dd821cf65215b594053e9d5e36b82f04192c545f44e76041f6270e1"
+     "tamanho": 10473171,
+     "sha256": "bebbbdb416b7cc8095efcff655f7038e199f5bc5630f9091ac2fddbf7e21c515"
     }
    ]
   },
@@ -7443,22 +7443,22 @@
    "conjunto": "equipes",
    "competencia": "202010",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|018abcfed2242125",
+   "assinatura": "2026-12-24.1|018abcfed2242125",
    "linhas": 92636,
    "medida": 92364,
-   "carregado_em": "2026-12-23T11:49:13-03:00",
+   "carregado_em": "2026-12-24T07:52:05-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2020/202010.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_202010.parquet",
-     "tamanho": 2081230,
-     "sha256": "794fe150c75d1ccaabe2395e0b03569d47b46dccb0674da378b94e0c491f0a46"
+     "tamanho": 2074375,
+     "sha256": "85441d94b47c605fddf92a95a175e40939b96767b0f2065b8c38222aee400b74"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2020/202010.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_profissionais_202010.parquet",
-     "tamanho": 10542400,
-     "sha256": "f46e9a372049e0ae2bf110ebdc6806ac35ebae1ea730ecf4fcabc1b43e658633"
+     "tamanho": 10541476,
+     "sha256": "50be90f2d41b733dd5079ffbe89180ae454da548245d55459353f9cdcb01fd6d"
     }
    ]
   },
@@ -7466,22 +7466,22 @@
    "conjunto": "equipes",
    "competencia": "202011",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|2f76cc47b09550c4",
+   "assinatura": "2026-12-24.1|2f76cc47b09550c4",
    "linhas": 93122,
    "medida": 92950,
-   "carregado_em": "2026-12-23T11:46:55-03:00",
+   "carregado_em": "2026-12-24T07:50:26-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2020/202011.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_202011.parquet",
-     "tamanho": 2093118,
-     "sha256": "ad69c2414ac9b6a443b6d57dd2310308fb3a25f86bf3649af14aeffa623c6cc6"
+     "tamanho": 2086329,
+     "sha256": "d00214bf62afd2bdf81e70a19695afdce70dc9e1daddb9a5b531a7e7ee981e78"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2020/202011.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_profissionais_202011.parquet",
-     "tamanho": 10604807,
-     "sha256": "4efaa9b553510479035aa72ae2cb0edbbb7664404c1276074617fd5e6e50755f"
+     "tamanho": 10596643,
+     "sha256": "09b72c95a4dd33bde2efa16c1f6dd550d444c59171f85d38d26a81720dbd86a0"
     }
    ]
   },
@@ -7489,22 +7489,22 @@
    "conjunto": "equipes",
    "competencia": "202012",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|d427ff541820ea48",
+   "assinatura": "2026-12-24.1|d427ff541820ea48",
    "linhas": 93387,
    "medida": 93239,
-   "carregado_em": "2026-12-23T11:46:04-03:00",
+   "carregado_em": "2026-12-24T07:48:51-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2020/202012.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_202012.parquet",
-     "tamanho": 2102049,
-     "sha256": "825271265af9ebca33a1207be9b442a300db08162194025bbf16622c61d78d77"
+     "tamanho": 2095271,
+     "sha256": "e9e18d26e8f523c48f4fa4cf4596c95f34ffd403adcbcb67a5f7956fb427cc70"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2020/202012.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_equipes_profissionais_202012.parquet",
-     "tamanho": 10575647,
-     "sha256": "88d71a173f4073fee022bebdcd987791485bc19743f18edcf1840082b50c8e7d"
+     "tamanho": 10571597,
+     "sha256": "6337c4bcbf83c9b775225d32d8b5d9b7a545aac16a17c73972b57909fdc183e0"
     }
    ]
   },
@@ -7512,22 +7512,22 @@
    "conjunto": "equipes",
    "competencia": "202101",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|f161a6a79906ff95",
+   "assinatura": "2026-12-24.1|f161a6a79906ff95",
    "linhas": 94128,
    "medida": 93929,
-   "carregado_em": "2026-12-23T11:45:07-03:00",
+   "carregado_em": "2026-12-24T07:47:03-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2021/202101.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_202101.parquet",
-     "tamanho": 2115777,
-     "sha256": "58bb98fb4a97b8e4d6aba7e679242a929c3d346f8a03d1b76346b17501649bf2"
+     "tamanho": 2109067,
+     "sha256": "49f1dd16f7e248c2f028452d97a47566636b40b918980d1dc5e7b61adb9d4c8d"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2021/202101.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_profissionais_202101.parquet",
-     "tamanho": 10561944,
-     "sha256": "7091a91b0082d7f8f49e2368cf4439a4c1897e614c11ae10de9f5bbdc93d3737"
+     "tamanho": 10558165,
+     "sha256": "273335b6d3c3316e3becbb612bc390b6372f996c58392ac271003004901d2d06"
     }
    ]
   },
@@ -7535,22 +7535,22 @@
    "conjunto": "equipes",
    "competencia": "202102",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|43c28431ab53a258",
+   "assinatura": "2026-12-24.1|43c28431ab53a258",
    "linhas": 94622,
    "medida": 94393,
-   "carregado_em": "2026-12-23T11:41:35-03:00",
+   "carregado_em": "2026-12-24T07:45:14-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2021/202102.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_202102.parquet",
-     "tamanho": 2128114,
-     "sha256": "b071e3857a4aa21fd884ed6e149e9dad2051c32a58e0746f969742e1eb6d1325"
+     "tamanho": 2121335,
+     "sha256": "713d3fdce09580c0050d7594f183bc4c0c094dfc607fb71bdd5dd2d4105616ad"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2021/202102.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_profissionais_202102.parquet",
-     "tamanho": 10626763,
-     "sha256": "fc5578be45159154586512119e92ba3ae2d7a3292c459732ae1b3ed1b988e60b"
+     "tamanho": 10624735,
+     "sha256": "7fdf0a869c1f4d98cdd726d4f036c40782a6dbec9e1355627e6a0b922a02a633"
     }
    ]
   },
@@ -7558,22 +7558,22 @@
    "conjunto": "equipes",
    "competencia": "202103",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|0d76bc2b8f1cb09a",
+   "assinatura": "2026-12-24.1|0d76bc2b8f1cb09a",
    "linhas": 94981,
    "medida": 94668,
-   "carregado_em": "2026-12-23T11:37:44-03:00",
+   "carregado_em": "2026-12-24T07:43:27-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2021/202103.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_202103.parquet",
-     "tamanho": 2135905,
-     "sha256": "7671596cf1a0ab494f3e992faacdadf194f1891515a34233652ec75f290bd939"
+     "tamanho": 2128869,
+     "sha256": "f8c5dc6e586f2e919854e3f87ab21c2904753fb9f98eb7a5c37fd2c6f3472c97"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2021/202103.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_profissionais_202103.parquet",
-     "tamanho": 10656793,
-     "sha256": "af01804ceef42508f33df4e71d1efb24e735e8e74c4753a74dcac32403d88821"
+     "tamanho": 10652420,
+     "sha256": "c9a4300408d7df7841e5d1075122c21167f1c2ba3ba8246c1f73a6e62c34517b"
     }
    ]
   },
@@ -7581,22 +7581,22 @@
    "conjunto": "equipes",
    "competencia": "202104",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|31da5cd69691cdab",
+   "assinatura": "2026-12-24.1|31da5cd69691cdab",
    "linhas": 95274,
    "medida": 94981,
-   "carregado_em": "2026-12-23T11:36:22-03:00",
+   "carregado_em": "2026-12-24T07:41:41-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2021/202104.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_202104.parquet",
-     "tamanho": 2141873,
-     "sha256": "5815917cde1c993aefd4a12b8c8d198d380d185042db31d97bf57a23237c55f4"
+     "tamanho": 2134951,
+     "sha256": "e0688ea46ccddaf3bfde9513883cad96a7765e543b54ea1c65b67dbaf6574a2e"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2021/202104.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_profissionais_202104.parquet",
-     "tamanho": 10708289,
-     "sha256": "2c18959ffb9a82065874019c2de96d817594da6af36c6e5a0415b7e336bc0004"
+     "tamanho": 10703039,
+     "sha256": "44000df1e4649552135972f47f6c92ae295b69f2ac9f15b969780e170740405a"
     }
    ]
   },
@@ -7604,22 +7604,22 @@
    "conjunto": "equipes",
    "competencia": "202105",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|f5042f7e3f687e85",
+   "assinatura": "2026-12-24.1|f5042f7e3f687e85",
    "linhas": 95513,
    "medida": 95269,
-   "carregado_em": "2026-12-23T11:34:52-03:00",
+   "carregado_em": "2026-12-24T07:39:47-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2021/202105.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_202105.parquet",
-     "tamanho": 2146187,
-     "sha256": "68f83d1319217b5e08e9614ef53f80602178144bc33199095925bf67b45fa57b"
+     "tamanho": 2140789,
+     "sha256": "95ea1d8d82ccaacb4cf1ef0472ee7ab7b2e549e648fedde31cc08b6a5d17c981"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2021/202105.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_profissionais_202105.parquet",
-     "tamanho": 10795204,
-     "sha256": "fec0c972d8b46dbe1f996c7df861e1d590d9c3967c66f7458d6f8b8cf53a7dd2"
+     "tamanho": 10788036,
+     "sha256": "631d3f768162fdf68396323723449adc4993c340ae5641ebacb956bc8e292ee4"
     }
    ]
   },
@@ -7627,22 +7627,22 @@
    "conjunto": "equipes",
    "competencia": "202106",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|55ae25ef014a2f78",
+   "assinatura": "2026-12-24.1|55ae25ef014a2f78",
    "linhas": 95723,
    "medida": 95502,
-   "carregado_em": "2026-12-23T11:33:57-03:00",
+   "carregado_em": "2026-12-24T07:37:56-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2021/202106.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_202106.parquet",
-     "tamanho": 2159993,
-     "sha256": "71e56ef1100ac2d9a0d1668561f8282e1797a2af8354c8d6a1fcee4a45fd3b68"
+     "tamanho": 2154320,
+     "sha256": "3246d6f404e78f18d8716ea22f21f8aae0d9c8746f64fbf1f72d05361b445360"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2021/202106.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_profissionais_202106.parquet",
-     "tamanho": 10829467,
-     "sha256": "ab3d37a1d1500739cca2235258d596332ab574bd27eec17d11e88c5f2e0d3ff3"
+     "tamanho": 10822389,
+     "sha256": "a3501356240a8ee2f7e871e10c242b0e7fc78fb40e35eaceb14a905a597056c4"
     }
    ]
   },
@@ -7650,22 +7650,22 @@
    "conjunto": "equipes",
    "competencia": "202107",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|1045d6ab7724dba1",
+   "assinatura": "2026-12-24.1|1045d6ab7724dba1",
    "linhas": 96278,
    "medida": 96063,
-   "carregado_em": "2026-12-23T11:32:43-03:00",
+   "carregado_em": "2026-12-24T07:36:20-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2021/202107.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_202107.parquet",
-     "tamanho": 2174100,
-     "sha256": "399af22171c4c2fcbeab53cb3a34464c411d17f3d96c0c7114b1573108479e6b"
+     "tamanho": 2159083,
+     "sha256": "3c67210fbaba56d78fe344fb13982d8664b3dc427ca368956db8dca4eb7e502f"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2021/202107.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_profissionais_202107.parquet",
-     "tamanho": 10907517,
-     "sha256": "6a7acacf259d109556a5c6fec69c05edfdc7587d63a15004aa1e0d8051736879"
+     "tamanho": 10902236,
+     "sha256": "0cc81b54256ca438a246752dd87ca1eec4facb29111a96741c76dba8a309194e"
     }
    ]
   },
@@ -7673,22 +7673,22 @@
    "conjunto": "equipes",
    "competencia": "202108",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|8f934b29ac961ca9",
+   "assinatura": "2026-12-24.1|8f934b29ac961ca9",
    "linhas": 96996,
    "medida": 96711,
-   "carregado_em": "2026-12-23T11:31:25-03:00",
+   "carregado_em": "2026-12-24T07:34:39-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2021/202108.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_202108.parquet",
-     "tamanho": 2189422,
-     "sha256": "b8c3b2cb256e3fc1b50e463d4cb0cdf6890efbd0c1a6728b3f3d468a5434877e"
+     "tamanho": 2181518,
+     "sha256": "2f6afa4779ef2cfecaecc21a9cc55fc35c39760050f49a1b1a26eef20f1a630e"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2021/202108.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_profissionais_202108.parquet",
-     "tamanho": 10976586,
-     "sha256": "5750e5853c453909e7d62461f0ef6c7baba47fb63cb8e339e1a91e254ce8f3c5"
+     "tamanho": 10976709,
+     "sha256": "0133f077531c40067b8a697e56c6a31a34a6517f1ece6df561770bc703779331"
     }
    ]
   },
@@ -7696,22 +7696,22 @@
    "conjunto": "equipes",
    "competencia": "202109",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|0b78f6507a7bc087",
+   "assinatura": "2026-12-24.1|0b78f6507a7bc087",
    "linhas": 97539,
    "medida": 97221,
-   "carregado_em": "2026-12-23T11:30:14-03:00",
+   "carregado_em": "2026-12-24T07:33:01-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2021/202109.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_202109.parquet",
-     "tamanho": 2194493,
-     "sha256": "57098e2d3481f6374234952307f7539e7741fd454efe9a51d20dff565be91a67"
+     "tamanho": 2186048,
+     "sha256": "d946319ab913631e31c519999170a23a55fa3f7b2417850f02bab2c6a72b1c41"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2021/202109.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_profissionais_202109.parquet",
-     "tamanho": 11061876,
-     "sha256": "620b6b4a1d1278a260528908a67e0eadd89cbe93fb0c9e9f678cd1209a1b3a93"
+     "tamanho": 11048451,
+     "sha256": "91bcaf0aa8fd45caae85b8242f17154f0dd7a431c1f33b400a0c999c4b1b8503"
     }
    ]
   },
@@ -7719,22 +7719,22 @@
    "conjunto": "equipes",
    "competencia": "202110",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|af3335ecc518c1b2",
+   "assinatura": "2026-12-24.1|af3335ecc518c1b2",
    "linhas": 97989,
    "medida": 97640,
-   "carregado_em": "2026-12-23T11:26:00-03:00",
+   "carregado_em": "2026-12-24T07:32:56-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2021/202110.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_202110.parquet",
-     "tamanho": 2205833,
-     "sha256": "8e37fca35652855d4a7ed720afa1ff979ea954ae13c7b2748091a02c02bc21e2"
+     "tamanho": 2196956,
+     "sha256": "72919e7b4c262ce4911807e671f8316e810a75abf7064a3de3caf9868764e8ca"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2021/202110.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_profissionais_202110.parquet",
-     "tamanho": 11132561,
-     "sha256": "dd8ce8a7ba3065ef1c82ce6b7412cc096cde6f153971209171c14a49f6ac2baa"
+     "tamanho": 11114158,
+     "sha256": "b50c0e8105b6ba2a79bbefcb8577ba8529d541032d937f499b93b3b9d83da33d"
     }
    ]
   },
@@ -7742,22 +7742,22 @@
    "conjunto": "equipes",
    "competencia": "202111",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|6d0f9d5c53fb3743",
+   "assinatura": "2026-12-24.1|6d0f9d5c53fb3743",
    "linhas": 98525,
    "medida": 98192,
-   "carregado_em": "2026-12-23T11:18:22-03:00",
+   "carregado_em": "2026-12-24T07:32:50-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2021/202111.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_202111.parquet",
-     "tamanho": 2214758,
-     "sha256": "a20d13c3b4b8948631efe1f8931d80beaecf0d35ec40d4a2d2a500a8d72c88fe"
+     "tamanho": 2205851,
+     "sha256": "f230966a2a97dcaefbd52d309f4543c25452db1ce526ad0650fb3ba944ee9729"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2021/202111.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_profissionais_202111.parquet",
-     "tamanho": 11195801,
-     "sha256": "4e2660c27a2ed705ff975919428e751305622a104550cf79027435d41f3f9a12"
+     "tamanho": 11186829,
+     "sha256": "342c2c1b18fdd981584b598607d6b8e5e2c3cd4c98b99805157fa78f58439df0"
     }
    ]
   },
@@ -7765,22 +7765,22 @@
    "conjunto": "equipes",
    "competencia": "202112",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|e44d05bfca3f7128",
+   "assinatura": "2026-12-24.1|e44d05bfca3f7128",
    "linhas": 98862,
    "medida": 98589,
-   "carregado_em": "2026-12-23T11:16:04-03:00",
+   "carregado_em": "2026-12-24T07:32:45-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2021/202112.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_202112.parquet",
-     "tamanho": 2232494,
-     "sha256": "927d8f9d7fcf865df8d91ba976f05441641f119d49c2bde567296ac393310eee"
+     "tamanho": 2223525,
+     "sha256": "58d9bd43a94da9dd3c4564fe169feef8d56fe6a5f99be52eea7864d6a4b9443c"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2021/202112.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_equipes_profissionais_202112.parquet",
-     "tamanho": 11250713,
-     "sha256": "c31c70ff2a31c20537efabf7e2544a0034ff03dda7c194523f17fee28ec82112"
+     "tamanho": 11239272,
+     "sha256": "4e9c69d06a91b95d1a42d63be2930452e6a50b25d48d9790dc8eedcaac20b122"
     }
    ]
   },
@@ -7788,22 +7788,22 @@
    "conjunto": "equipes",
    "competencia": "202201",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|93f31657e54416cc",
+   "assinatura": "2026-12-24.1|93f31657e54416cc",
    "linhas": 99190,
    "medida": 98958,
-   "carregado_em": "2026-12-23T11:14:32-03:00",
+   "carregado_em": "2026-12-24T07:32:39-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2022/202201.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_202201.parquet",
-     "tamanho": 2243435,
-     "sha256": "b03b44ed39e0c6a19eb5c2b4145d7f7c44ca27f9f3eeb4e8814f0c824f5a4f46"
+     "tamanho": 2234453,
+     "sha256": "ab57af3a41d2db51584bbbe03ebb8a5734933cf404f3590943dd2aa9840c3179"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2022/202201.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_profissionais_202201.parquet",
-     "tamanho": 11315716,
-     "sha256": "1c825d84e9a95ff3ba5d2c1fbd3a363cdf69a0b4ee01a11a051bd2c8b72f8d76"
+     "tamanho": 11304069,
+     "sha256": "46df746fa09dd43b68d1b03a3e8721d63e094c394b7580ebec3d737feeac4c9f"
     }
    ]
   },
@@ -7811,22 +7811,22 @@
    "conjunto": "equipes",
    "competencia": "202202",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|dbd55ff4c92f430b",
+   "assinatura": "2026-12-24.1|dbd55ff4c92f430b",
    "linhas": 99386,
    "medida": 99181,
-   "carregado_em": "2026-12-23T11:10:41-03:00",
+   "carregado_em": "2026-12-24T07:32:34-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2022/202202.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_202202.parquet",
-     "tamanho": 2252803,
-     "sha256": "c747c171d6b2ad084ff31dd491c40ed8d44898651a91d20de6c7bb74c8f3cce1"
+     "tamanho": 2243792,
+     "sha256": "062f5f5b1c9a6f88718e7b5b333c7beebb39dcc72220cf15f9f044a7371cc11d"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2022/202202.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_profissionais_202202.parquet",
-     "tamanho": 11365569,
-     "sha256": "0d287d07a47c97a8151c2dddff1871dc00ab21d0f2866f0e8f0e8d10666f55e3"
+     "tamanho": 11354641,
+     "sha256": "382d33ff5e328fed02d28a04cef062d82a62a74cd637678c2c8ffaa06f1ed33f"
     }
    ]
   },
@@ -7834,22 +7834,22 @@
    "conjunto": "equipes",
    "competencia": "202203",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|1c6f76d605fcd435",
+   "assinatura": "2026-12-24.1|1c6f76d605fcd435",
    "linhas": 99649,
    "medida": 99426,
-   "carregado_em": "2026-12-23T11:07:07-03:00",
+   "carregado_em": "2026-12-24T07:32:28-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2022/202203.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_202203.parquet",
-     "tamanho": 2260793,
-     "sha256": "d2576a4eee31fb0b9d27c1d5851bdbd229c2d6013c65a1cdb196105c1ace23c3"
+     "tamanho": 2251782,
+     "sha256": "cb58ffd6fce5a4ecc62f578c2ad36f76ce9589bde391c4655d20839399f51650"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2022/202203.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_profissionais_202203.parquet",
-     "tamanho": 11412003,
-     "sha256": "a558727f581702d8e8433b1d2e4eacb9bac402808d4f61a44fbbfcb347a0face"
+     "tamanho": 11395238,
+     "sha256": "9c78ef965db46c69d2388666e10ffa11611fe3139c753f8809f0c98ab3607a83"
     }
    ]
   },
@@ -7857,22 +7857,22 @@
    "conjunto": "equipes",
    "competencia": "202204",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|9dbd25c90fceaa3a",
+   "assinatura": "2026-12-24.1|9dbd25c90fceaa3a",
    "linhas": 99845,
    "medida": 99619,
-   "carregado_em": "2026-12-23T11:05:51-03:00",
+   "carregado_em": "2026-12-24T07:32:23-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2022/202204.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_202204.parquet",
-     "tamanho": 2251622,
-     "sha256": "632ae3ef4eff4af58460f423704328add607ebd9bbd858dae08da275fcc954bc"
+     "tamanho": 2242447,
+     "sha256": "1202eb10bda023f633f8a4aff2d92d84665cc650e9918753fbce1e6768e278eb"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2022/202204.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_profissionais_202204.parquet",
-     "tamanho": 11458674,
-     "sha256": "d2e644a428edfedbcd2422db31a83968708fe56a2c6676b5f1fc332a05d30bcf"
+     "tamanho": 11442630,
+     "sha256": "a41658a196279a7fff38fe993bbe9c607a50f729b007a70fa01b2466919b88db"
     }
    ]
   },
@@ -7880,22 +7880,22 @@
    "conjunto": "equipes",
    "competencia": "202205",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|74d2cfe83f5eafb5",
+   "assinatura": "2026-12-24.1|74d2cfe83f5eafb5",
    "linhas": 100238,
    "medida": 100007,
-   "carregado_em": "2026-12-23T11:04:06-03:00",
+   "carregado_em": "2026-12-24T07:32:17-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2022/202205.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_202205.parquet",
-     "tamanho": 2267633,
-     "sha256": "d4f21c83d55eecd2a82ff18b7838ebb4abacc7f67fea2de568979db9e739e2bb"
+     "tamanho": 2258138,
+     "sha256": "417ea4e5654461ead9c643c79b9131b062b8ab4653bc5f6d835f15c2dfcefab6"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2022/202205.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_profissionais_202205.parquet",
-     "tamanho": 11517064,
-     "sha256": "33ecf7e1290aaba5585077b91454ade3fd668439d3b3988a801ba5d9157b3609"
+     "tamanho": 11499777,
+     "sha256": "6f603694209c9fb7ed43ba85edae6261be928779949fd26709edb7e9e90ff382"
     }
    ]
   },
@@ -7903,22 +7903,22 @@
    "conjunto": "equipes",
    "competencia": "202206",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|80e8e89f25ff03eb",
+   "assinatura": "2026-12-24.1|80e8e89f25ff03eb",
    "linhas": 100517,
    "medida": 100269,
-   "carregado_em": "2026-12-23T10:59:35-03:00",
+   "carregado_em": "2026-12-24T07:32:12-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2022/202206.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_202206.parquet",
-     "tamanho": 2280406,
-     "sha256": "b18c3811f9c7fcdc5b70ff45ea018d2acab4f4cb4edd2d7af25c11e244ae407e"
+     "tamanho": 2270722,
+     "sha256": "3d11cfc6c2c29b0363a5bf1f6a829383bd7bb368eda40021fce3e9a624b36603"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2022/202206.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_profissionais_202206.parquet",
-     "tamanho": 11581000,
-     "sha256": "2e2cec01e04d340e0a9b0f796f27bb8a405bf8c481c23c60ad5985ee7e63effa"
+     "tamanho": 11563737,
+     "sha256": "7757c8b06e1496d7d560c89c0989517729ac11fe8e8a1e50a62948f0ffc1b1c9"
     }
    ]
   },
@@ -7926,22 +7926,22 @@
    "conjunto": "equipes",
    "competencia": "202207",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|f0f77a156a6cdb6a",
+   "assinatura": "2026-12-24.1|f0f77a156a6cdb6a",
    "linhas": 100739,
    "medida": 100483,
-   "carregado_em": "2026-12-23T10:57:54-03:00",
+   "carregado_em": "2026-12-24T07:32:06-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2022/202207.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_202207.parquet",
-     "tamanho": 2293334,
-     "sha256": "15d5ca0c83bf7040292c3083770c1cc242ebbea8e2bc346b4286af4982421327"
+     "tamanho": 2283581,
+     "sha256": "1eedc11be707d17aee8ccb95e25459f265bab8009c9ca477454e02600e7bee27"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2022/202207.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_profissionais_202207.parquet",
-     "tamanho": 11633783,
-     "sha256": "13eb23a034b8aa57f4022920432fa8e485f9dc7eb75895fbf8aa4e1ce5592380"
+     "tamanho": 11620077,
+     "sha256": "d61304b7dc06a33ed1b87980c905be251d574849488f713d22e9f9a1535ff0ba"
     }
    ]
   },
@@ -7949,22 +7949,22 @@
    "conjunto": "equipes",
    "competencia": "202208",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|b4deee62720963bf",
+   "assinatura": "2026-12-24.2|b4deee62720963bf",
    "linhas": 101087,
    "medida": 100815,
-   "carregado_em": "2026-12-23T10:55:28-03:00",
+   "carregado_em": "2026-12-24T09:27:55-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2022/202208.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_202208.parquet",
-     "tamanho": 2298000,
-     "sha256": "9f38e43d5dc1a3684e107c0ea63c969cbaacc35c71594cf0c9a03cc4814758f9"
+     "tamanho": 2288085,
+     "sha256": "48160fa35298f47f6ab4dec36eb419d1d72c9e3ec8a011928f15662f9b610f05"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2022/202208.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_profissionais_202208.parquet",
-     "tamanho": 11708271,
-     "sha256": "69d268f810fba75c9d247c6d3244580f27505541de316e98e36ba2de459bdeee"
+     "tamanho": 11692952,
+     "sha256": "7a07c99334bed878c995b0e8e9113532cf296e706880dda813babd350420e0ac"
     }
    ]
   },
@@ -7972,22 +7972,22 @@
    "conjunto": "equipes",
    "competencia": "202209",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|d2ae846aeb1b44c5",
+   "assinatura": "2026-12-24.2|d2ae846aeb1b44c5",
    "linhas": 101365,
    "medida": 101106,
-   "carregado_em": "2026-12-23T10:54:21-03:00",
+   "carregado_em": "2026-12-24T09:27:50-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2022/202209.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_202209.parquet",
-     "tamanho": 2305853,
-     "sha256": "34cd98c4ab36340834b6c2f9fa9ce04a16bba69db117be1d91f338cb171eab50"
+     "tamanho": 2295662,
+     "sha256": "85bc0a9b0c9646c7b79f34fc4d442f567eb424bbf6f7eaa190472c08db4c9eca"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2022/202209.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_profissionais_202209.parquet",
-     "tamanho": 11796337,
-     "sha256": "f74bc52d3bd7e0f11f6c194c0b7a3faadce76524a19811c78b99f84a0e8f7a2d"
+     "tamanho": 11779262,
+     "sha256": "40b49b0631ce4db0bb02934163df77f438d1b2521832c1ad9d6c101d26cbf468"
     }
    ]
   },
@@ -7995,22 +7995,22 @@
    "conjunto": "equipes",
    "competencia": "202210",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|9ab5e5dac9ea15fa",
+   "assinatura": "2026-12-24.2|9ab5e5dac9ea15fa",
    "linhas": 101629,
    "medida": 101433,
-   "carregado_em": "2026-12-23T10:53:18-03:00",
+   "carregado_em": "2026-12-24T09:27:44-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2022/202210.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_202210.parquet",
-     "tamanho": 2313989,
-     "sha256": "fa77d6e45c48a9e7a933fa7ab3996651bd1a5391119e002ad2df54afc917cacc"
+     "tamanho": 2303730,
+     "sha256": "c40c8cc3236ce268f785b41ce3e0b6ece58e858461ab0a89b9b2cd86c7316ae2"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2022/202210.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_profissionais_202210.parquet",
-     "tamanho": 11854072,
-     "sha256": "7ce4251bfa6b4d1bf249b15f8e36dc88e63442ece8731d9a6b2bfcbb0cb30cb4"
+     "tamanho": 11837708,
+     "sha256": "5283774d3b9f1b3905ca2ddb38499b35574e1d87974d4f40ff201dd7b1575614"
     }
    ]
   },
@@ -8018,22 +8018,22 @@
    "conjunto": "equipes",
    "competencia": "202211",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|354bdea0199be0b9",
+   "assinatura": "2026-12-24.2|354bdea0199be0b9",
    "linhas": 101862,
    "medida": 101673,
-   "carregado_em": "2026-12-23T10:52:14-03:00",
+   "carregado_em": "2026-12-24T09:27:39-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2022/202211.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_202211.parquet",
-     "tamanho": 2314524,
-     "sha256": "0eee70f582d9a2d694fb8e30cd432541154ade25e17be9941aed6ee3de477cb4"
+     "tamanho": 2304079,
+     "sha256": "e4c0f3c982c5fb605693ff4152af7f42c9f678dc1ab364ea18f708b94e858880"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2022/202211.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_profissionais_202211.parquet",
-     "tamanho": 11887440,
-     "sha256": "e52578cf6c0539139fc78e2fc8f93706674b8a94eb4ace622b880369d260c72c"
+     "tamanho": 11865482,
+     "sha256": "19d0086563def5d017f904a5edead7c794c24124f541699e72b414c7a638ea7b"
     }
    ]
   },
@@ -8041,22 +8041,22 @@
    "conjunto": "equipes",
    "competencia": "202212",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|a4b8bbccdfba5b49",
+   "assinatura": "2026-12-24.2|a4b8bbccdfba5b49",
    "linhas": 102049,
    "medida": 101893,
-   "carregado_em": "2026-12-23T10:50:56-03:00",
+   "carregado_em": "2026-12-24T09:27:33-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2022/202212.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_202212.parquet",
-     "tamanho": 2319523,
-     "sha256": "282ae0e67c6a3c9e6e87580ce394795d7dd3fde665d53589099542bee9ee80e2"
+     "tamanho": 2309126,
+     "sha256": "e1d7ca794d46f83a7dcaf059a9ac352038f6d5fa31a5b460c7134b8b067b8841"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2022/202212.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2022/cnes_equipes_profissionais_202212.parquet",
-     "tamanho": 11912429,
-     "sha256": "c2e7f5d1bb4a50dd57cc7d037f9d917631e059f2129771c088f9852b05050aeb"
+     "tamanho": 11900459,
+     "sha256": "2edcd571a514bd36dc4b46eb63ac45c424ca54a6e6c7873221fc79ece644918e"
     }
    ]
   },
@@ -8064,22 +8064,22 @@
    "conjunto": "equipes",
    "competencia": "202301",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|5cbe67febe3c8e21",
+   "assinatura": "2026-12-24.2|5cbe67febe3c8e21",
    "linhas": 102413,
    "medida": 102255,
-   "carregado_em": "2026-12-23T10:49:58-03:00",
+   "carregado_em": "2026-12-24T09:27:28-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2023/202301.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_202301.parquet",
-     "tamanho": 2324914,
-     "sha256": "9027f87327f8af5c0aa88a367ef589a2b3da0777cd44aa34e78cdd2a2842ae7b"
+     "tamanho": 2314382,
+     "sha256": "614882f6b99e7fb2a81bc51886510a55ece4b5a87f0dbf0288cbe8a177a14471"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2023/202301.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_profissionais_202301.parquet",
-     "tamanho": 11947931,
-     "sha256": "d27d08c6fb8cd5a32db6cdbdd10fc3d43602e9c1ea0cc40adb77d089f4ea9e2c"
+     "tamanho": 11933850,
+     "sha256": "f4ccde0d03adc5db5c866b9ec4a78d9e8e60ca641a4a65508f2541b9ff77671b"
     }
    ]
   },
@@ -8087,22 +8087,22 @@
    "conjunto": "equipes",
    "competencia": "202302",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|98120edb035ca1f9",
+   "assinatura": "2026-12-24.2|98120edb035ca1f9",
    "linhas": 102513,
    "medida": 102365,
-   "carregado_em": "2026-12-23T10:49:17-03:00",
+   "carregado_em": "2026-12-24T09:27:22-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2023/202302.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_202302.parquet",
-     "tamanho": 2336782,
-     "sha256": "23ff200d8beb1cae392894829f8b1d176ca3cbe424fdebfd8b7dd6ae0b396617"
+     "tamanho": 2326284,
+     "sha256": "e141926b1c27968fc419eb9f7aa9185671fd01f00f9f8cb7fab530e9786f0133"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2023/202302.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_profissionais_202302.parquet",
-     "tamanho": 11979113,
-     "sha256": "591a9f2350cb7c8e5b7160013620c8ac06eff0ef52ad238bbd6dc855358a2c99"
+     "tamanho": 11958244,
+     "sha256": "d418e286b0df93dec245a0a9b700ffe7dd95ef35d60a0e45d390bd74a4f45b07"
     }
    ]
   },
@@ -8110,22 +8110,22 @@
    "conjunto": "equipes",
    "competencia": "202303",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|c461cf4b7686be27",
+   "assinatura": "2026-12-24.2|c461cf4b7686be27",
    "linhas": 102758,
    "medida": 102570,
-   "carregado_em": "2026-12-23T10:48:18-03:00",
+   "carregado_em": "2026-12-24T09:27:16-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2023/202303.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_202303.parquet",
-     "tamanho": 2370535,
-     "sha256": "5cbdd779364ba69a1514350d7f83c864f1adbcfd229c5d8b7039a59b44b8e7e7"
+     "tamanho": 2360132,
+     "sha256": "e215f86a225bccc032b24024e6faf60c638f6068ddbb74e951bd8f6e6d16a2f1"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2023/202303.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_profissionais_202303.parquet",
-     "tamanho": 12016311,
-     "sha256": "606bb2508bc0152f1d25abc8f94194a97c20819d68a1d2c8bc06eaf6a667690e"
+     "tamanho": 11996693,
+     "sha256": "993eed9a5e8ff3e996e28f4420efaee37313e50ca537d41cb095f66a6e0508ae"
     }
    ]
   },
@@ -8133,22 +8133,22 @@
    "conjunto": "equipes",
    "competencia": "202304",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|dc87e5abee7e13c1",
+   "assinatura": "2026-12-24.2|dc87e5abee7e13c1",
    "linhas": 103344,
    "medida": 103121,
-   "carregado_em": "2026-12-23T10:44:21-03:00",
+   "carregado_em": "2026-12-24T09:27:11-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2023/202304.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_202304.parquet",
-     "tamanho": 2398773,
-     "sha256": "c6a55b7275bcfc97a9c2bfd5124d514bc06a627127d7774ddd26d591a6907e78"
+     "tamanho": 2387718,
+     "sha256": "193933962f27830859d830c09683b6f0c0558db0562d1198efa79ef1db108185"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2023/202304.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_profissionais_202304.parquet",
-     "tamanho": 12068421,
-     "sha256": "3ea1356ca2c7214b6355d44afddf87b92f84db520a2b6ec39a9ce4d94aaca100"
+     "tamanho": 12047936,
+     "sha256": "8c7496d3fcbe9327e63a910f52e3af07730fab48c25f4308b914b03cc7ceda92"
     }
    ]
   },
@@ -8156,22 +8156,22 @@
    "conjunto": "equipes",
    "competencia": "202305",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|32ecfc94d59f073e",
+   "assinatura": "2026-12-24.2|32ecfc94d59f073e",
    "linhas": 104296,
    "medida": 104019,
-   "carregado_em": "2026-12-23T10:39:21-03:00",
+   "carregado_em": "2026-12-24T09:27:05-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2023/202305.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_202305.parquet",
-     "tamanho": 2418547,
-     "sha256": "a4a75a0f6a42635d1d7c31448300bf6648e6bbd5f6b515d5137eec47defcb1a3"
+     "tamanho": 2407455,
+     "sha256": "6287fd446a4d5a31d664e5bc1a21f692f3c0ada45b34a5f68c51819e8da17562"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2023/202305.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_profissionais_202305.parquet",
-     "tamanho": 12194906,
-     "sha256": "a029affabb029221882458189427730fb48398d955665d200c5971f9dca91158"
+     "tamanho": 12172985,
+     "sha256": "c6d295b16924e9ee3062dde1a6b9caa0dc4e67a949c0ac82ce0d1f5b469577ea"
     }
    ]
   },
@@ -8179,22 +8179,22 @@
    "conjunto": "equipes",
    "competencia": "202306",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|be96cc2b9ecc8fba",
+   "assinatura": "2026-12-24.2|be96cc2b9ecc8fba",
    "linhas": 107175,
    "medida": 106749,
-   "carregado_em": "2026-12-23T10:37:37-03:00",
+   "carregado_em": "2026-12-24T09:26:59-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2023/202306.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_202306.parquet",
-     "tamanho": 2489369,
-     "sha256": "4635193adb99a67caabc329a3314905a8734ecab6d23833b7d6d7bae177d8048"
+     "tamanho": 2478254,
+     "sha256": "54841f6ad70d1475a4637f19c97c6dc4911d09049024c8e646c4d6cec47f6e9c"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2023/202306.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_profissionais_202306.parquet",
-     "tamanho": 12479109,
-     "sha256": "e18869285e2e0671588f81aae06d97783f3a8fc61982afb22c0346ebe7c432ad"
+     "tamanho": 12462920,
+     "sha256": "6653f90dd9108bc58d57c866e2b055b2f8e0538c95948e16f1166bc2db34d529"
     }
    ]
   },
@@ -8202,22 +8202,22 @@
    "conjunto": "equipes",
    "competencia": "202307",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|dd777c77c4b3aa6d",
+   "assinatura": "2026-12-24.2|dd777c77c4b3aa6d",
    "linhas": 107925,
    "medida": 107443,
-   "carregado_em": "2026-12-23T10:36:10-03:00",
+   "carregado_em": "2026-12-24T09:26:53-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2023/202307.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_202307.parquet",
-     "tamanho": 2507773,
-     "sha256": "040ae5b62b99f1daebb36f35c928e4da52b345583ef275e8b0431f47fa559a02"
+     "tamanho": 2496286,
+     "sha256": "bcbf562fafb48de86db959fb4a3ab28e6c0761fd6118f4179c6a8a2af766a5ef"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2023/202307.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_profissionais_202307.parquet",
-     "tamanho": 12577611,
-     "sha256": "f72f85011b3e0fcf37e4958b1cef3bb658cf5abd0de087494cedf7bebae3f03b"
+     "tamanho": 12561902,
+     "sha256": "a97a0273afbcd4250367cd231b423fb04723546364e8896fdeccf2eb9ad03110"
     }
    ]
   },
@@ -8225,22 +8225,22 @@
    "conjunto": "equipes",
    "competencia": "202308",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|c15e7c2d12341b69",
+   "assinatura": "2026-12-24.2|c15e7c2d12341b69",
    "linhas": 108457,
    "medida": 107960,
-   "carregado_em": "2026-12-23T10:30:50-03:00",
+   "carregado_em": "2026-12-24T09:26:46-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2023/202308.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_202308.parquet",
-     "tamanho": 2512123,
-     "sha256": "36e4565b968d25a914c04a5a7e5f457559eae415e2568c73e217578a46794539"
+     "tamanho": 2500640,
+     "sha256": "2bd685b831a9ecbfc9532e93fe4d7bbb990fb5bd00cc9753850dce8cc4fc111e"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2023/202308.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_profissionais_202308.parquet",
-     "tamanho": 12612094,
-     "sha256": "014a88e6d3750842e7a2bda4dc9d5c154211f05603b543ea8054547337f36122"
+     "tamanho": 12595135,
+     "sha256": "6621b6636eff9ab7f6a745262b26599aeb89f699152ab9b3cb97c37419550717"
     }
    ]
   },
@@ -8248,22 +8248,22 @@
    "conjunto": "equipes",
    "competencia": "202309",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|6638a44edfafa5c1",
+   "assinatura": "2026-12-24.2|6638a44edfafa5c1",
    "linhas": 109062,
    "medida": 108747,
-   "carregado_em": "2026-12-23T10:28:34-03:00",
+   "carregado_em": "2026-12-24T09:26:40-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2023/202309.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_202309.parquet",
-     "tamanho": 2526813,
-     "sha256": "dd877811e2b45e51ca08f28fa5173bcbae8d5a4ab23cfca781debb89de323d5b"
+     "tamanho": 2515318,
+     "sha256": "8af9c0747d5026557b749b6285ea2df2a75e203f46fa76c0a7fcd70eb010f1c2"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2023/202309.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_profissionais_202309.parquet",
-     "tamanho": 12696398,
-     "sha256": "3e858f5c0fe7966225f9d6628483a85952856c338fce4fd4ce7f30c0dd87e957"
+     "tamanho": 12684530,
+     "sha256": "9dbc0ddfcbaf0e287b54d56655d706c67e8c4179b42353964c3f35430e4035d2"
     }
    ]
   },
@@ -8271,22 +8271,22 @@
    "conjunto": "equipes",
    "competencia": "202310",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|34af07eae45c3174",
+   "assinatura": "2026-12-24.2|34af07eae45c3174",
    "linhas": 109498,
    "medida": 109220,
-   "carregado_em": "2026-12-23T10:23:01-03:00",
+   "carregado_em": "2026-12-24T09:26:34-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2023/202310.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_202310.parquet",
-     "tamanho": 2539522,
-     "sha256": "9e5186b50c9aa57268872d25d26e5808f472e195cb5e402cef5ae0952230833f"
+     "tamanho": 2527844,
+     "sha256": "9bd9bd906c9794b4371e25e7f9bb764478dae1105374fbe3056ea3c9f1363aa5"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2023/202310.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_profissionais_202310.parquet",
-     "tamanho": 12731653,
-     "sha256": "e203f28be5b1cd187102da25e5294a8d20d495b96b47b5f739ed0a3bf7e89e61"
+     "tamanho": 12718272,
+     "sha256": "3946208a47df9930b2cbe9345e5a12e88b1edf42947d4cd622ecdaab94bb158b"
     }
    ]
   },
@@ -8294,22 +8294,22 @@
    "conjunto": "equipes",
    "competencia": "202311",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|ccb1b477421a454b",
+   "assinatura": "2026-12-24.2|ccb1b477421a454b",
    "linhas": 109970,
    "medida": 109650,
-   "carregado_em": "2026-12-23T10:19:01-03:00",
+   "carregado_em": "2026-12-24T09:26:28-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2023/202311.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_202311.parquet",
-     "tamanho": 2547029,
-     "sha256": "5d1269feb727a696d672fa0b32142b414dbf480df08b6ec7d8acb7cbba20f119"
+     "tamanho": 2535042,
+     "sha256": "76f1107b5ce65ceb8fb2f4c58ebc9eaacdfa2d5393ef968f68635418bce12cca"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2023/202311.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_profissionais_202311.parquet",
-     "tamanho": 12774210,
-     "sha256": "0c7ce58504e7d29eab820cc0429f48d26ffdd899a370b74eb2d1b17cfe24cfd1"
+     "tamanho": 12754767,
+     "sha256": "bc29a6a0e9c40cabd59f375c3bb507b56ee5ce658504fccc3885c3a01ec91c22"
     }
    ]
   },
@@ -8317,22 +8317,22 @@
    "conjunto": "equipes",
    "competencia": "202312",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|66654e8d98098dc8",
+   "assinatura": "2026-12-24.2|66654e8d98098dc8",
    "linhas": 110650,
    "medida": 110372,
-   "carregado_em": "2026-12-23T10:14:31-03:00",
+   "carregado_em": "2026-12-24T09:26:21-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2023/202312.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_202312.parquet",
-     "tamanho": 2565529,
-     "sha256": "84a34e23a5e189a5c8c82e7df449a7354424b30aea3950e4dc5dabc1a7c90667"
+     "tamanho": 2553608,
+     "sha256": "a2a0b5500828c9c3e33f9068dcabcaa7765bc33a1263911ad6902ae7e34d626f"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2023/202312.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2023/cnes_equipes_profissionais_202312.parquet",
-     "tamanho": 12874888,
-     "sha256": "b890754d9272700ffeaf6790d04521062880d7ea1997f97c4da9caf998e4889c"
+     "tamanho": 12850589,
+     "sha256": "6474d2767ca09e1b2d4d5165394243b80bb7edbfd9069a427fd59ea5de866438"
     }
    ]
   },
@@ -8340,22 +8340,22 @@
    "conjunto": "equipes",
    "competencia": "202401",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|732db1f19cd5d62d",
+   "assinatura": "2026-12-24.2|732db1f19cd5d62d",
    "linhas": 111155,
    "medida": 110897,
-   "carregado_em": "2026-12-23T10:13:08-03:00",
+   "carregado_em": "2026-12-24T09:26:15-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2024/202401.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_202401.parquet",
-     "tamanho": 2573683,
-     "sha256": "f6809ff9adcc45b1ac2ffe2fa366bffadbbb907d648cec3ae7aff1f00497e12c"
+     "tamanho": 2561586,
+     "sha256": "2ca0c385ea7d7ef78f51595db079411696372f51f64ccb65966377483f2e7deb"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2024/202401.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_profissionais_202401.parquet",
-     "tamanho": 12954156,
-     "sha256": "576e2289696a6fbca5643feb1e804087b673dca9fc3dac230d759d96fe76e44f"
+     "tamanho": 12932642,
+     "sha256": "6035472d9ef1a873db68820b19b57e6659e6fe77415a4fe7809ead5c4fc478ee"
     }
    ]
   },
@@ -8363,22 +8363,22 @@
    "conjunto": "equipes",
    "competencia": "202402",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|79ab8c291feecee6",
+   "assinatura": "2026-12-24.2|79ab8c291feecee6",
    "linhas": 111565,
    "medida": 111298,
-   "carregado_em": "2026-12-23T10:11:56-03:00",
+   "carregado_em": "2026-12-24T09:26:09-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2024/202402.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_202402.parquet",
-     "tamanho": 2592815,
-     "sha256": "acf3e4f2268ec40a79c4046c8add78d03a32ff0524258b48b847a2bb1bd5247e"
+     "tamanho": 2580747,
+     "sha256": "51ffab13aa598cb4b0867ae9291655d88147de8c2ba4f6aa0cd0804bd50f8a85"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2024/202402.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_profissionais_202402.parquet",
-     "tamanho": 13012742,
-     "sha256": "a08bfb910d90e78325376dd4ce75da300b956116968ce3fa37243bd6e12fd372"
+     "tamanho": 12989780,
+     "sha256": "1875cc067f51779be2f2e09e76493691bcbac3d29b8d6045c9f0a259978d78f3"
     }
    ]
   },
@@ -8386,22 +8386,22 @@
    "conjunto": "equipes",
    "competencia": "202403",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|a4f7590a1d956304",
+   "assinatura": "2026-12-24.2|a4f7590a1d956304",
    "linhas": 112050,
    "medida": 111766,
-   "carregado_em": "2026-12-23T10:10:48-03:00",
+   "carregado_em": "2026-12-24T09:26:03-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2024/202403.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_202403.parquet",
-     "tamanho": 2604878,
-     "sha256": "e188e91f8736712e14af6c750d5d180a9bb3b46ca3c6e636ae79a33ff90eb212"
+     "tamanho": 2592731,
+     "sha256": "2fcba07d7b32f708a7af492bd0d3b45ed061a4775bc4e79394aa3179e5289ce4"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2024/202403.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_profissionais_202403.parquet",
-     "tamanho": 13087024,
-     "sha256": "39592f4e24230d197dc67f3d826e67c367ab4fab6e27885422ba5aa2b73495b3"
+     "tamanho": 13068354,
+     "sha256": "b817bfae6c380fb05db8a42cc860ae2b6d024b457089f18f85a917c058262b06"
     }
    ]
   },
@@ -8409,22 +8409,22 @@
    "conjunto": "equipes",
    "competencia": "202404",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|e3b3c19eec674ec1",
+   "assinatura": "2026-12-24.2|e3b3c19eec674ec1",
    "linhas": 112803,
    "medida": 112562,
-   "carregado_em": "2026-12-23T10:09:29-03:00",
+   "carregado_em": "2026-12-24T09:25:56-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2024/202404.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_202404.parquet",
-     "tamanho": 2612387,
-     "sha256": "3edf5c73114ef18c0333c8797bd8b6e8f42821d3dfec6aa46fa9d52743b044c0"
+     "tamanho": 2599956,
+     "sha256": "f3ed2666ddc84cbe0aa3d445e800f40b335f6f2f8b35c2a6875f98a0e4af4d50"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2024/202404.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_profissionais_202404.parquet",
-     "tamanho": 13224854,
-     "sha256": "fe29653a0d8de6e3de9bf6dbdafb9283c975fcfbb8806aa2c755c7f572c47192"
+     "tamanho": 13208409,
+     "sha256": "48d5733be1fdb9b4952b7989c5ade293898b32ae42b36c1ca5b7ccd440d8538c"
     }
    ]
   },
@@ -8432,22 +8432,22 @@
    "conjunto": "equipes",
    "competencia": "202405",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|88cd7026eb6cb71d",
+   "assinatura": "2026-12-24.2|88cd7026eb6cb71d",
    "linhas": 113152,
    "medida": 112934,
-   "carregado_em": "2026-12-23T10:07:08-03:00",
+   "carregado_em": "2026-12-24T09:25:50-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2024/202405.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_202405.parquet",
-     "tamanho": 2621251,
-     "sha256": "9d7f5f648a02b9caa4dc4bd7101c61df6fea4d49a64491f26291feffb7fc1295"
+     "tamanho": 2608583,
+     "sha256": "8c57c8cf416e5134e387bc0af3e38e8bac02449c439150984cb21444ec5ddb6c"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2024/202405.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_profissionais_202405.parquet",
-     "tamanho": 13285407,
-     "sha256": "2a8c512b2164df4558f9ae833546d7a701dfeba227b0a414624a75541235134b"
+     "tamanho": 13255777,
+     "sha256": "b2959310b924eb9bd351a495196178f28876b5b87ce1a0f1583343ac9ad7d795"
     }
    ]
   },
@@ -8455,22 +8455,22 @@
    "conjunto": "equipes",
    "competencia": "202406",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|cd83b3f52b77b7d8",
+   "assinatura": "2026-12-24.2|cd83b3f52b77b7d8",
    "linhas": 113685,
    "medida": 113424,
-   "carregado_em": "2026-12-23T10:04:35-03:00",
+   "carregado_em": "2026-12-24T09:25:43-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2024/202406.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_202406.parquet",
-     "tamanho": 2634538,
-     "sha256": "a3a00dc84c97f745eeeb4ab9de64200d48667e0951e47328a22929895f8454e9"
+     "tamanho": 2621420,
+     "sha256": "df58bf9d3bc325a8e9a412ace125400c9d5d6b13541df73fc7ac94d5c5b6cc10"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2024/202406.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_profissionais_202406.parquet",
-     "tamanho": 13343158,
-     "sha256": "f562c58900d6d6934405b77852114359e4f9c6a4f8ccd78c25a4c7bd1f535bb9"
+     "tamanho": 13326027,
+     "sha256": "aa09450547405afd76e8b837a820017604b64ab02cf613ca86fac52283fd5370"
     }
    ]
   },
@@ -8478,22 +8478,22 @@
    "conjunto": "equipes",
    "competencia": "202407",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|532d1c66afcc5fdc",
+   "assinatura": "2026-12-24.2|532d1c66afcc5fdc",
    "linhas": 114439,
    "medida": 114151,
-   "carregado_em": "2026-12-23T10:03:24-03:00",
+   "carregado_em": "2026-12-24T09:25:36-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2024/202407.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_202407.parquet",
-     "tamanho": 2650716,
-     "sha256": "5a68e5eea728fec2e8b9ca541bc3dbaf8b4092b709697cd1529cbc0cf0f56181"
+     "tamanho": 2637211,
+     "sha256": "f491b5eea738d655b8340cfcc1dcba103a52dfa0677f518e5e9dcb558f4e4d16"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2024/202407.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_profissionais_202407.parquet",
-     "tamanho": 13432306,
-     "sha256": "f58472cde8f8940e64b8e281845ce3d2f1ea24251a9855cdb3cfbe5a34dc2930"
+     "tamanho": 13408229,
+     "sha256": "4ca40778e006983b59d6364cec671359c12cb165bf99cc82c610a43555f2e51f"
     }
    ]
   },
@@ -8501,22 +8501,22 @@
    "conjunto": "equipes",
    "competencia": "202408",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|a814b1c8c691312f",
+   "assinatura": "2026-12-24.2|a814b1c8c691312f",
    "linhas": 115046,
    "medida": 114674,
-   "carregado_em": "2026-12-23T10:00:50-03:00",
+   "carregado_em": "2026-12-24T09:25:30-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2024/202408.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_202408.parquet",
-     "tamanho": 2666405,
-     "sha256": "279dda77e802a4d2b8e00d8046fa2fb861a46be880cf9f2c5b117b4abc8c9d31"
+     "tamanho": 2651488,
+     "sha256": "0d26ddfd68d7b6dccfca9166891ad735e6c96a469a33d8b333ffabfedb807ebb"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2024/202408.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_profissionais_202408.parquet",
-     "tamanho": 13501250,
-     "sha256": "c8a3f76077b297716e8d6cfe7973ecc84c38e078f055280f1df92a8d2fd43a32"
+     "tamanho": 13475255,
+     "sha256": "3b73b13df99cf22eda89a6daa161a3a839dfb0e8639f9acbeebb5b62202f85d2"
     }
    ]
   },
@@ -8524,22 +8524,22 @@
    "conjunto": "equipes",
    "competencia": "202409",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|ca4ed28bcec23cf1",
+   "assinatura": "2026-12-24.2|ca4ed28bcec23cf1",
    "linhas": 115413,
    "medida": 115069,
-   "carregado_em": "2026-12-23T09:54:26-03:00",
+   "carregado_em": "2026-12-24T09:25:22-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2024/202409.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_202409.parquet",
-     "tamanho": 2676368,
-     "sha256": "7014ad7f6e077690c168b6af9f8e5fbea2d797d3f84c3894addf5cdbf8539d81"
+     "tamanho": 2660165,
+     "sha256": "8db60eb0d9d99f6733f938c51cb34766936b37e53a000cd196a1ec0a1794b8ed"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2024/202409.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_profissionais_202409.parquet",
-     "tamanho": 13561803,
-     "sha256": "5365756cedd63eae8ab023d021bfbd2d556be4e852098e223adb23c324a7398e"
+     "tamanho": 13538003,
+     "sha256": "c2410712ec4cc0586b1c39ac30c78271fffab24b90a38b487117e9afe03a674a"
     }
    ]
   },
@@ -8547,22 +8547,22 @@
    "conjunto": "equipes",
    "competencia": "202410",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|1eab277fa2848d22",
+   "assinatura": "2026-12-24.2|1eab277fa2848d22",
    "linhas": 115552,
    "medida": 115250,
-   "carregado_em": "2026-12-23T09:53:21-03:00",
+   "carregado_em": "2026-12-24T09:25:15-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2024/202410.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_202410.parquet",
-     "tamanho": 2689178,
-     "sha256": "e0d5c04b9f836738da4cf86c946630d07b98efda22e4c0b36536b6df0727c3c4"
+     "tamanho": 2672210,
+     "sha256": "976324bf7b42ef0eee70d3c08d576627343bcd9eacaa876b3e8beda8852cb6d7"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2024/202410.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_profissionais_202410.parquet",
-     "tamanho": 13562900,
-     "sha256": "fe05abb1a50d8e7f4e49f37869d3f0612fd4d5fe19cd411993e824da05ead743"
+     "tamanho": 13537743,
+     "sha256": "f9723b187397f3ad9cbdf1c35056ecdc034306f7a519de48634edeccc84fc66f"
     }
    ]
   },
@@ -8570,22 +8570,22 @@
    "conjunto": "equipes",
    "competencia": "202411",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|9b34e44d0f252347",
+   "assinatura": "2026-12-24.2|9b34e44d0f252347",
    "linhas": 115814,
    "medida": 115570,
-   "carregado_em": "2026-12-23T09:52:11-03:00",
+   "carregado_em": "2026-12-24T09:25:09-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2024/202411.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_202411.parquet",
-     "tamanho": 2696675,
-     "sha256": "46d8331bfe1f7b7921d5a6668bb00f79ae645662ad4120a7fc4250ee70c6d7de"
+     "tamanho": 2677798,
+     "sha256": "cfbbcc523af6c2015448888bb5732c6a4567e36f79b18642359ba762aa6f5dee"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2024/202411.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_profissionais_202411.parquet",
-     "tamanho": 13565916,
-     "sha256": "46df109a2839be6fd55b63be0c27a3653b56516e5e9c88fa6173dba2ec5e084c"
+     "tamanho": 13537114,
+     "sha256": "76196fda16c653be186da1831d8e25490262c79e625206fd125135ff42812f13"
     }
    ]
   },
@@ -8593,22 +8593,22 @@
    "conjunto": "equipes",
    "competencia": "202412",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|f520df5ccf972b90",
+   "assinatura": "2026-12-24.2|f520df5ccf972b90",
    "linhas": 116115,
    "medida": 115887,
-   "carregado_em": "2026-12-23T09:47:31-03:00",
+   "carregado_em": "2026-12-24T09:25:02-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2024/202412.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_202412.parquet",
-     "tamanho": 2698389,
-     "sha256": "f8a8e067a7f21cc8141e096a25557206472e5ad3d0e5ff72bb0efcf06eb8afef"
+     "tamanho": 2679918,
+     "sha256": "73cc987273380f10f540af74b91f87a33a780e566957b4113cabda874c319869"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2024/202412.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2024/cnes_equipes_profissionais_202412.parquet",
-     "tamanho": 13573160,
-     "sha256": "ea25e829092f5c9e864161fa33b87157246ae49c2392efcb130cb5fb748f9622"
+     "tamanho": 13545480,
+     "sha256": "e44b5e2c0ff74df6d2e03df35536d9c99908443c82621e44b791da0bbe5432e2"
     }
    ]
   },
@@ -8616,22 +8616,22 @@
    "conjunto": "equipes",
    "competencia": "202501",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|859cb11ad47d63fb",
+   "assinatura": "2026-12-24.2|859cb11ad47d63fb",
    "linhas": 116605,
    "medida": 116345,
-   "carregado_em": "2026-12-23T09:45:37-03:00",
+   "carregado_em": "2026-12-24T09:24:55-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2025/202501.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_202501.parquet",
-     "tamanho": 2707525,
-     "sha256": "725f9ea8f4c8bd55d1fd382d9048c354060c894639a4af1b0fea195bb5dda7f2"
+     "tamanho": 2689881,
+     "sha256": "7382071297379d63a0081c1852786a0da3b7bd9c92eb2f062dce058e24360ac2"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2025/202501.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_profissionais_202501.parquet",
-     "tamanho": 13538266,
-     "sha256": "950033a378ef5d05b37404f9765b294c08c5bee22cb7895560a920405cb87168"
+     "tamanho": 13514455,
+     "sha256": "57356bed3f2002de578ef6be50e30520688afe663d0e6a1c6a264a7dea9ec8ca"
     }
    ]
   },
@@ -8639,22 +8639,22 @@
    "conjunto": "equipes",
    "competencia": "202502",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|2de91f3739181795",
+   "assinatura": "2026-12-24.2|2de91f3739181795",
    "linhas": 116822,
    "medida": 116559,
-   "carregado_em": "2026-12-23T09:42:40-03:00",
+   "carregado_em": "2026-12-24T09:24:49-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2025/202502.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_202502.parquet",
-     "tamanho": 2715344,
-     "sha256": "05f821e81f08eada6831c17dc56a26b6205f9ac015eb8171d67783a910b5af0d"
+     "tamanho": 2697943,
+     "sha256": "f6ff40e003fed2243f5b90fd2c81df713ec32f56fc8c882990571eb1e3093f0b"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2025/202502.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_profissionais_202502.parquet",
-     "tamanho": 13577320,
-     "sha256": "9bc181ee9a54a4c28a1a2780187196503ed593ee0d236a9282e47a2de0f38369"
+     "tamanho": 13547966,
+     "sha256": "8a65c09c8b6f83ec7d6057932385d38e15aa01696513e7db7d66e44b9ed067c3"
     }
    ]
   },
@@ -8662,22 +8662,22 @@
    "conjunto": "equipes",
    "competencia": "202503",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|90a76bc607e6f67f",
+   "assinatura": "2026-12-24.2|90a76bc607e6f67f",
    "linhas": 117066,
    "medida": 116800,
-   "carregado_em": "2026-12-23T09:37:59-03:00",
+   "carregado_em": "2026-12-24T09:24:42-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2025/202503.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_202503.parquet",
-     "tamanho": 2719475,
-     "sha256": "e6445a8fc21cdb518ddecc1e2c7bfd7aebdb54c5acecbd6ff87a83db8990111b"
+     "tamanho": 2700981,
+     "sha256": "ba0034c59208801f656ccf6375ab6c772b05ec3792efec72ef0259b13e273a2d"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2025/202503.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_profissionais_202503.parquet",
-     "tamanho": 13659512,
-     "sha256": "1dbb58e60acfbdf5c401cf8234cf210dcf8e2ca6405a7b64c140df228607e037"
+     "tamanho": 13634279,
+     "sha256": "91070dab9eec1916f145068cdee0144d8472dd9250869cbd94bb55894bfb78cb"
     }
    ]
   },
@@ -8685,22 +8685,22 @@
    "conjunto": "equipes",
    "competencia": "202504",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|7fcd4c9d746ec617",
+   "assinatura": "2026-12-24.2|7fcd4c9d746ec617",
    "linhas": 117242,
    "medida": 116975,
-   "carregado_em": "2026-12-23T09:35:14-03:00",
+   "carregado_em": "2026-12-24T09:24:36-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2025/202504.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_202504.parquet",
-     "tamanho": 2735353,
-     "sha256": "94d210252855b992ac15692b656e9ce493fcf8e3162a0e91d13197b913ee4f47"
+     "tamanho": 2713893,
+     "sha256": "bec8e6cd68d8a57738f117709b32c90044fe1c0c5443b047fbb96b033a9c51a8"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2025/202504.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_profissionais_202504.parquet",
-     "tamanho": 13715067,
-     "sha256": "a84012152d67239d74105df8dd2192da6aad7dc4084d43bae1a5b17bf13ceb9a"
+     "tamanho": 13682434,
+     "sha256": "5cb69f0e8de7be6effb0294df11b5381bf10a6c44cd07b15a7f8dc650d61e5b3"
     }
    ]
   },
@@ -8708,22 +8708,22 @@
    "conjunto": "equipes",
    "competencia": "202505",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|d5e1cd24878b3e06",
+   "assinatura": "2026-12-24.2|d5e1cd24878b3e06",
    "linhas": 117518,
    "medida": 117312,
-   "carregado_em": "2026-12-23T09:32:33-03:00",
+   "carregado_em": "2026-12-24T09:24:29-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2025/202505.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_202505.parquet",
-     "tamanho": 2734212,
-     "sha256": "0b97e8e9d10b41f5162818f8b54552f38eea2f2108e2b3baf1dbbb7dc451a09e"
+     "tamanho": 2713888,
+     "sha256": "b7fccfd5ada0030509ded9ab11480c0ee0f5cbc4c202c39ed9fc71a09ae05b5c"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2025/202505.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_profissionais_202505.parquet",
-     "tamanho": 13755895,
-     "sha256": "f0b0fd3aa10dc2d31034063a6b0932aabf0212f17872443be1b1723cca58ade2"
+     "tamanho": 13724952,
+     "sha256": "008ca61d3e2560f54141f64abe252ccd3496eb2cd61214c78adc0c8bd2b71557"
     }
    ]
   },
@@ -8731,22 +8731,22 @@
    "conjunto": "equipes",
    "competencia": "202506",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|10f4c236471e54ea",
+   "assinatura": "2026-12-24.2|10f4c236471e54ea",
    "linhas": 117835,
    "medida": 117587,
-   "carregado_em": "2026-12-23T09:28:28-03:00",
+   "carregado_em": "2026-12-24T09:24:22-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2025/202506.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_202506.parquet",
-     "tamanho": 2750376,
-     "sha256": "94a92274c4f1e547c332fdb7d764a5f6ae374a855de2ce241b76d3f1123061a1"
+     "tamanho": 2730030,
+     "sha256": "37e642e4367300f8fd576e65cbcd1bd7ac86719e70423c287367f03873c06439"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2025/202506.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_profissionais_202506.parquet",
-     "tamanho": 13833538,
-     "sha256": "704c70a98120f90eba26fdcb76dbcc1576ab3e4cc2e17959f75b5a4436166013"
+     "tamanho": 13790494,
+     "sha256": "b66d2805c641f928fa49c168319a9ef915406215c3d97ffa46cb345f75c881dc"
     }
    ]
   },
@@ -8754,22 +8754,22 @@
    "conjunto": "equipes",
    "competencia": "202507",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|a40fedb56d2119de",
+   "assinatura": "2026-12-24.2|a40fedb56d2119de",
    "linhas": 118086,
    "medida": 117805,
-   "carregado_em": "2026-12-23T09:24:16-03:00",
+   "carregado_em": "2026-12-24T09:24:15-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2025/202507.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_202507.parquet",
-     "tamanho": 2750698,
-     "sha256": "9b48b84e00a0e16ecfd85d2ad0fd55af657c95aced97d9d30e23b68f7dbf4bb8"
+     "tamanho": 2728911,
+     "sha256": "64276aa83662d1a02b6f3510cedeec60aac419672c0ab251ebacd840f1ba9841"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2025/202507.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_profissionais_202507.parquet",
-     "tamanho": 13887125,
-     "sha256": "2317f5df574d9662272851ae84ba459e408a8c7337cc702beb34fc3db097ea33"
+     "tamanho": 13857247,
+     "sha256": "9b69778dc33bea36e707f6d31ee5b51eb8a270538e3b762cb34bc0d653c8904c"
     }
    ]
   },
@@ -8777,22 +8777,22 @@
    "conjunto": "equipes",
    "competencia": "202508",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|e5883c3fb47c7ca2",
+   "assinatura": "2026-12-24.2|e5883c3fb47c7ca2",
    "linhas": 118414,
    "medida": 118122,
-   "carregado_em": "2026-12-23T09:22:09-03:00",
+   "carregado_em": "2026-12-24T09:24:08-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2025/202508.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_202508.parquet",
-     "tamanho": 2755465,
-     "sha256": "10701476adcd3cf4747a0392eaa6b08410aef6d89bf3baccaffb02bf2045de87"
+     "tamanho": 2733305,
+     "sha256": "2043360cefced145f7811211fa1361fdd15b587c3befef18c09565fbd1bd544e"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2025/202508.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_profissionais_202508.parquet",
-     "tamanho": 13931083,
-     "sha256": "ca6a8e9edf3bf4ad49f6556f0e36872547682f68a303569cfc6c6a253d58c6c0"
+     "tamanho": 13900640,
+     "sha256": "065c97817f01e450409004c62aec7cdbf29df091c62f525469a25687e293a6ae"
     }
    ]
   },
@@ -8800,22 +8800,22 @@
    "conjunto": "equipes",
    "competencia": "202509",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|6dc15d6e18f1e2d4",
+   "assinatura": "2026-12-24.2|6dc15d6e18f1e2d4",
    "linhas": 118807,
    "medida": 118491,
-   "carregado_em": "2026-12-23T09:15:42-03:00",
+   "carregado_em": "2026-12-24T09:24:00-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2025/202509.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_202509.parquet",
-     "tamanho": 2775612,
-     "sha256": "9aa1ebd0f964ec459a8348979ea3b24c9711f81c012000c4500f2d25560190de"
+     "tamanho": 2751946,
+     "sha256": "d2aae5839dccd59dd187d7a9b1cf65c1d55862ac2ca0780f8d163faec86a9d88"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2025/202509.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_profissionais_202509.parquet",
-     "tamanho": 14050712,
-     "sha256": "8a88c8d9bab4712d868e6ebe1e63eec4bec199a7344593d1d24e62370855119f"
+     "tamanho": 14019820,
+     "sha256": "e2e3ca68503f79e89efed5e17929239dc81b863f61748a992d05914d9627160e"
     }
    ]
   },
@@ -8823,22 +8823,22 @@
    "conjunto": "equipes",
    "competencia": "202510",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|10e8cfdada5c66b5",
+   "assinatura": "2026-12-24.2|10e8cfdada5c66b5",
    "linhas": 119062,
    "medida": 118737,
-   "carregado_em": "2026-12-23T09:12:28-03:00",
+   "carregado_em": "2026-12-24T09:23:53-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2025/202510.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_202510.parquet",
-     "tamanho": 2779537,
-     "sha256": "b79a2f18a68c2e1c600dc0a47a651c79b1f0afa2f01706c3d31c5e86534aa5fe"
+     "tamanho": 2757304,
+     "sha256": "906debf41cdbcc25f31311f2773c9d93ac803ac654d071c3019184d9379ecbd9"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2025/202510.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_profissionais_202510.parquet",
-     "tamanho": 14079367,
-     "sha256": "1b9fa679e512fc625e002327c756190a031c2638fb29a9c65173d2f67c3dd61d"
+     "tamanho": 14046714,
+     "sha256": "c0011365e509183ca578dda95bd6e5ddd45516e09716053b9aaa33fd430d3cf4"
     }
    ]
   },
@@ -8846,22 +8846,22 @@
    "conjunto": "equipes",
    "competencia": "202511",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|adb2e5c1799b51ad",
+   "assinatura": "2026-12-24.2|adb2e5c1799b51ad",
    "linhas": 119295,
    "medida": 119003,
-   "carregado_em": "2026-12-23T09:08:49-03:00",
+   "carregado_em": "2026-12-24T09:23:46-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2025/202511.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_202511.parquet",
-     "tamanho": 2780867,
-     "sha256": "d2e4094ae3e8f93252e8cd22d883656172cc2ec614819ed4ef2c59465adae053"
+     "tamanho": 2758225,
+     "sha256": "8a9b7ce21750961b4785779bd6ca96c109ffc2709a0b02cc773b06688928af01"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2025/202511.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_profissionais_202511.parquet",
-     "tamanho": 14122002,
-     "sha256": "7e82968bbf1ca67d61a16cc7b97c00995aeb145f14d79de11e2bb8b15f249b30"
+     "tamanho": 14081859,
+     "sha256": "7d229ab4d7a20cf5b31f97193f60c109d1bc35b7d54c40b47855c5e3077411a9"
     }
    ]
   },
@@ -8869,22 +8869,22 @@
    "conjunto": "equipes",
    "competencia": "202512",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|1c10a7a6f4995794",
+   "assinatura": "2026-12-24.2|1c10a7a6f4995794",
    "linhas": 119361,
    "medida": 119123,
-   "carregado_em": "2026-12-23T09:06:46-03:00",
+   "carregado_em": "2026-12-24T09:23:39-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2025/202512.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_202512.parquet",
-     "tamanho": 2789020,
-     "sha256": "5f82bab08c88b33bd476e6b8e212d4ec2d123cfce83966f4c791cb73270fb10c"
+     "tamanho": 2766041,
+     "sha256": "604ae3a4fe669d27d35ca3f9863a1731724c3187ef5245a996b1444257d29ac4"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2025/202512.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2025/cnes_equipes_profissionais_202512.parquet",
-     "tamanho": 14173152,
-     "sha256": "25abac93a157aec6112de084fd4993d6cf1d9540434710e928286d9c2ae8d7a5"
+     "tamanho": 14125534,
+     "sha256": "6eb924b9102709850cfd838bb8b60bdbbba369ffd42a413d65706752a1eee134"
     }
    ]
   },
@@ -8892,22 +8892,22 @@
    "conjunto": "equipes",
    "competencia": "202601",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|c691b4f2cab30ead",
+   "assinatura": "2026-12-24.2|c691b4f2cab30ead",
    "linhas": 119507,
    "medida": 119329,
-   "carregado_em": "2026-12-23T09:04:46-03:00",
+   "carregado_em": "2026-12-24T09:23:32-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2026/202601.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_202601.parquet",
-     "tamanho": 2791526,
-     "sha256": "184da23192337b2f9ef1753f5c558ec919e4eab8e57c17b4784ccd811290cc71"
+     "tamanho": 2768183,
+     "sha256": "2d4ad25bcc44be232356a19551b0453c37b971c089032d198a3bc061709c76c4"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2026/202601.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_profissionais_202601.parquet",
-     "tamanho": 14175918,
-     "sha256": "e3352a48f8786eb3f2f8884fa87518d3bca62a9ec40b1c4f1085b0ba549c8b7b"
+     "tamanho": 14134575,
+     "sha256": "b9be4de4583f7a235ab14dee2c22725198451963175bde5019243e28bea438d7"
     }
    ]
   },
@@ -8915,22 +8915,22 @@
    "conjunto": "equipes",
    "competencia": "202602",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|6608afa4897bef60",
+   "assinatura": "2026-12-24.2|6608afa4897bef60",
    "linhas": 119634,
    "medida": 119442,
-   "carregado_em": "2026-12-23T08:58:22-03:00",
+   "carregado_em": "2026-12-24T09:23:25-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2026/202602.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_202602.parquet",
-     "tamanho": 2801118,
-     "sha256": "04960091c1c4fbd0a2bf91e68a4a537b34ae363cf07b3e17efd7f42c907d2d7d"
+     "tamanho": 2777305,
+     "sha256": "28bc57249be061fe307c2bd4b69058e3746a19755fac26a2d8bf128d0e64c326"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2026/202602.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_profissionais_202602.parquet",
-     "tamanho": 14220730,
-     "sha256": "cbadef76e7e078c551f7edccbf2ce0d7245638201285e9bedfbaea9630ca28b1"
+     "tamanho": 14174682,
+     "sha256": "6a7321d6f79167f6facaf06e004cdd9ec0e861ed65e9115397570f64b8d462f6"
     }
    ]
   },
@@ -8938,22 +8938,22 @@
    "conjunto": "equipes",
    "competencia": "202603",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|6b66af1d2c298676",
+   "assinatura": "2026-12-24.2|6b66af1d2c298676",
    "linhas": 119871,
    "medida": 119651,
-   "carregado_em": "2026-12-23T08:52:05-03:00",
+   "carregado_em": "2026-12-24T09:23:18-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2026/202603.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_202603.parquet",
-     "tamanho": 2813685,
-     "sha256": "b8e143f30d605f6c2dfcd294869d6a65749910d92bae9c6bab7437c63e3b1874"
+     "tamanho": 2789688,
+     "sha256": "6eb872fe143f097ed6322b9c86cd7605b9dc5bf69a7b32a8a7ffb22bba4bbfd9"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2026/202603.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_profissionais_202603.parquet",
-     "tamanho": 14317569,
-     "sha256": "8f50d61e80c8ce26befda53516402956c383bf7739f1299944f8168e12aea419"
+     "tamanho": 14268676,
+     "sha256": "ec100fc34d799cd41532a66ecef475f2d714de681fa9b59613a42e6cc821d979"
     }
    ]
   },
@@ -8961,22 +8961,22 @@
    "conjunto": "equipes",
    "competencia": "202604",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|8f337ae83f888845",
+   "assinatura": "2026-12-24.2|8f337ae83f888845",
    "linhas": 120047,
    "medida": 119785,
-   "carregado_em": "2026-12-23T08:49:51-03:00",
+   "carregado_em": "2026-12-24T09:23:11-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2026/202604.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_202604.parquet",
-     "tamanho": 2828488,
-     "sha256": "ef32964cef4363e3c999cc16c95eb22b9b96719f810671782437f3e72e9827f5"
+     "tamanho": 2801786,
+     "sha256": "27954145961339376b8c4d3cb02467478f03368ce6ecdb256547acca2807eead"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2026/202604.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_profissionais_202604.parquet",
-     "tamanho": 14396744,
-     "sha256": "efe57dda3e94ebf792badea7629e084d0a525df85d55a268b07f34d8b39cd7ef"
+     "tamanho": 14343875,
+     "sha256": "950551a0439986dec3758cf6de74888ab776f4c1330a5ad82b30227b3417ae38"
     }
    ]
   },
@@ -8984,22 +8984,22 @@
    "conjunto": "equipes",
    "competencia": "202605",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|430d3616eb7c1d81",
+   "assinatura": "2026-12-24.2|430d3616eb7c1d81",
    "linhas": 120229,
    "medida": 119950,
-   "carregado_em": "2026-12-23T08:45:20-03:00",
+   "carregado_em": "2026-12-24T09:23:04-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2026/202605.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_202605.parquet",
-     "tamanho": 2839025,
-     "sha256": "ee31b7a09ecb5b5faf23915cf82f3245f78b55b7698b2b1fdc7c4ff53968a0c7"
+     "tamanho": 2811721,
+     "sha256": "9fdd37dfd2beec06a6cc2043c3e4bfecaa31c9f5030b94109572fd08298abdbc"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2026/202605.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_profissionais_202605.parquet",
-     "tamanho": 14468870,
-     "sha256": "e5f04809a6a1574ad9a2934bd48eee340b75389672205e4db7020e09e272b2d8"
+     "tamanho": 14420468,
+     "sha256": "63e7cf2ba6dda4a4ce579d6ccf7f1f273eb3cd923404292634add06bee48260d"
     }
    ]
   },
@@ -9007,22 +9007,22 @@
    "conjunto": "equipes",
    "competencia": "202606",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|4e8381bc41ecf7a5",
+   "assinatura": "2026-12-24.2|4e8381bc41ecf7a5",
    "linhas": 120408,
    "medida": 120154,
-   "carregado_em": "2026-12-23T08:43:25-03:00",
+   "carregado_em": "2026-12-24T09:22:57-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2026/202606.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_202606.parquet",
-     "tamanho": 2840985,
-     "sha256": "b5d3d325c5bb7841e0cfd1fe250fc376498649cdb12ef927111542cf6c96db15"
+     "tamanho": 2813401,
+     "sha256": "aa601898d4cd78d5b98dd0c6be3e6af881ca88dfe2f752b3f345e0d41793ee5e"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2026/202606.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_profissionais_202606.parquet",
-     "tamanho": 14525359,
-     "sha256": "092de2f77acc36e463714014ee41602e7580f280f154dd613b709c6e9b6f2bb7"
+     "tamanho": 14479639,
+     "sha256": "a6576a87c5a8a1f0fa9bb683af5a6d16282e74019904bd9811b7cb958cceaadb"
     }
    ]
   },
@@ -9030,22 +9030,22 @@
    "conjunto": "equipes",
    "competencia": "202607",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|24ca3990b79b6f8b",
+   "assinatura": "2026-12-24.2|24ca3990b79b6f8b",
    "linhas": 120543,
    "medida": 120313,
-   "carregado_em": "2026-12-23T08:38:23-03:00",
+   "carregado_em": "2026-12-24T09:22:49-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2026/202607.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_202607.parquet",
-     "tamanho": 2848460,
-     "sha256": "bafdb672cb7e1236f18ff0faa8674fb59ce5aec2ad2ae6bd9282b7913250e364"
+     "tamanho": 2820143,
+     "sha256": "a25860cf92b3e8495b175e79fc768cf46c9297b2a64d42fdd35eb51c5d55916a"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2026/202607.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_profissionais_202607.parquet",
-     "tamanho": 14543205,
-     "sha256": "c867fb6d041d83349e86cd2d49e36875aa4b23434fda19fd7b487b2d3e053c12"
+     "tamanho": 14485633,
+     "sha256": "489ce32b4c66d910329211a9790728e2a470546e190fd708df408ac9167d92f2"
     }
    ]
   },
@@ -9053,22 +9053,22 @@
    "conjunto": "equipes",
    "competencia": "202608",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|7d7dbcd51baf2f00",
+   "assinatura": "2026-12-24.2|7d7dbcd51baf2f00",
    "linhas": 120795,
    "medida": 120582,
-   "carregado_em": "2026-12-23T08:34:23-03:00",
+   "carregado_em": "2026-12-24T09:22:42-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2026/202608.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_202608.parquet",
-     "tamanho": 2843271,
-     "sha256": "31262af81584044a79009ffa4c44aeb1c1d9d6bf7ede125da6bab276d0a9c923"
+     "tamanho": 2816578,
+     "sha256": "ad33337c1112bcba223396326ea45898d98ec7c95f0235859806ec14b011395c"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2026/202608.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_profissionais_202608.parquet",
-     "tamanho": 14552041,
-     "sha256": "1ee9f932c7e10b0529bc8529e5eee91e848756dd4515755d9f7ff9de45f46418"
+     "tamanho": 14506101,
+     "sha256": "88793b17c98f09b240ec8dc674b0dbe44f1eaf575ff2baec1f5d073a3813538c"
     }
    ]
   },
@@ -9076,22 +9076,22 @@
    "conjunto": "equipes",
    "competencia": "202609",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|ddd0b4273e402e54",
+   "assinatura": "2026-12-24.2|ddd0b4273e402e54",
    "linhas": 121115,
    "medida": 120869,
-   "carregado_em": "2026-12-23T08:33:06-03:00",
+   "carregado_em": "2026-12-24T09:22:35-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2026/202609.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_202609.parquet",
-     "tamanho": 2856459,
-     "sha256": "a9b010875ecd00209f8f60c0d13c6ed153151ff10f23471ee6c179e821a67b87"
+     "tamanho": 2829764,
+     "sha256": "1434b5bf3c1350f8175599cb279ca1b87992dc79674d824db9b111b20ee684e8"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2026/202609.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_profissionais_202609.parquet",
-     "tamanho": 14621622,
-     "sha256": "42f547ab2ae67b76ab60ca3eb18081b4aecf9919d48eac7e6f5d3b9b3ec93163"
+     "tamanho": 14577508,
+     "sha256": "8c81047a78f6189b534acf74b94d0111956614818db9861e5cf05c1aa7dd1c9b"
     }
    ]
   },
@@ -9099,22 +9099,22 @@
    "conjunto": "equipes",
    "competencia": "202610",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|0d30065a0240b14b",
+   "assinatura": "2026-12-24.2|0d30065a0240b14b",
    "linhas": 121247,
    "medida": 121041,
-   "carregado_em": "2026-12-23T08:31:47-03:00",
+   "carregado_em": "2026-12-24T09:22:27-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2026/202610.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_202610.parquet",
-     "tamanho": 2872468,
-     "sha256": "c5468da9aa43ee6e8c67bfae9511d63ee3a3715c6e27fda044b3838b05793a9c"
+     "tamanho": 2846535,
+     "sha256": "7857a56ce63a1eaa394c23d88d0288d207008b2e07cbc591b13c9e038bf14517"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2026/202610.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_profissionais_202610.parquet",
-     "tamanho": 14657378,
-     "sha256": "117c612e8ebbd1ce13fa3e46d5804f84f1844300f833ca9094b1a494bc5719d7"
+     "tamanho": 14601334,
+     "sha256": "5e027e7d437ffecc6c8c6621fee5f3f6764ae46adb9a594305e1fad381dca9f5"
     }
    ]
   },
@@ -9122,22 +9122,22 @@
    "conjunto": "equipes",
    "competencia": "202611",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|914ef5d26aa3fbd5",
+   "assinatura": "2026-12-24.2|914ef5d26aa3fbd5",
    "linhas": 121236,
    "medida": 121047,
-   "carregado_em": "2026-12-23T08:29:41-03:00",
+   "carregado_em": "2026-12-24T09:22:19-03:00",
    "arquivos": [
     {
      "caminho": "fatos/equipes/ano_arquivo=2026/202611.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_202611.parquet",
-     "tamanho": 2867848,
-     "sha256": "fdae149da7772097eed564d2960664887d1854ab3e5a30c17d683678083aa187"
+     "tamanho": 2841152,
+     "sha256": "63aca7628918649d7687352946139f12ce6d71a6a093e2c94585d481b83c4fee"
     },
     {
      "caminho": "fatos/equipes_profissionais/ano_arquivo=2026/202611.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2026/cnes_equipes_profissionais_202611.parquet",
-     "tamanho": 14680853,
-     "sha256": "e089c7658ae72f863ab6b005ebd29300d071c4e80062ed94fe6f9cfdf966f692"
+     "tamanho": 14622793,
+     "sha256": "09ae9643e9e662e5321e2e9b0512c3e1444f5659e7cdb8668973df231d9b2315"
     }
    ]
   },
@@ -26417,16 +26417,16 @@
    "conjunto": "profissionais",
    "competencia": "201803",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|a1b8c57d95d8aa06",
+   "assinatura": "2026-12-24.1|a1b8c57d95d8aa06",
    "linhas": 3812087,
-   "medida": 64611234,
-   "carregado_em": "2026-12-23T14:59:12-03:00",
+   "medida": 106779068,
+   "carregado_em": "2026-12-24T09:12:15-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2018/201803.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_profissionais_201803.parquet",
-     "tamanho": 35422940,
-     "sha256": "4ac838c2bbd6c5c0c1d618fdc0b274b8d38a2fec8ba8c94183a8990a4d11b7de"
+     "tamanho": 37410194,
+     "sha256": "ac593e9387563b5812b85296a742154ac9c9e09a976d2702049a62fa08d30472"
     }
    ]
   },
@@ -26434,16 +26434,16 @@
    "conjunto": "profissionais",
    "competencia": "201804",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|6bcdfd98ddac8d1a",
+   "assinatura": "2026-12-24.1|6bcdfd98ddac8d1a",
    "linhas": 3830237,
-   "medida": 64876636,
-   "carregado_em": "2026-12-23T14:58:58-03:00",
+   "medida": 107355435,
+   "carregado_em": "2026-12-24T09:11:27-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2018/201804.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_profissionais_201804.parquet",
-     "tamanho": 35598720,
-     "sha256": "bfbfbf5ef1ee099c9a2917f4293b19e3e64a89c6412043e6a030f9bb5c44613f"
+     "tamanho": 37594619,
+     "sha256": "dc08cc0d510d68834e8cb8f8263055269b429890dfa22b2018590ffb868b6d62"
     }
    ]
   },
@@ -26451,16 +26451,16 @@
    "conjunto": "profissionais",
    "competencia": "201805",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|3112538c0aad98f6",
+   "assinatura": "2026-12-24.1|3112538c0aad98f6",
    "linhas": 3856815,
-   "medida": 65069471,
-   "carregado_em": "2026-12-23T14:58:45-03:00",
+   "medida": 108111270,
+   "carregado_em": "2026-12-24T09:10:39-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2018/201805.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_profissionais_201805.parquet",
-     "tamanho": 35950970,
-     "sha256": "f414fad552477e8ccde49c4cd663e4acc2235ca68e48fe65fec4e1dda3596f9f"
+     "tamanho": 37939276,
+     "sha256": "bf2741e584053a54fe878e2a832a52c01f7fb4515105c4bbeee3b6492edb169a"
     }
    ]
   },
@@ -26468,16 +26468,16 @@
    "conjunto": "profissionais",
    "competencia": "201806",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|79f5fa25260b0e6c",
+   "assinatura": "2026-12-24.1|79f5fa25260b0e6c",
    "linhas": 3885208,
-   "medida": 65222893,
-   "carregado_em": "2026-12-23T14:58:30-03:00",
+   "medida": 109039403,
+   "carregado_em": "2026-12-24T09:09:49-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2018/201806.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_profissionais_201806.parquet",
-     "tamanho": 36263135,
-     "sha256": "a31d26e38795063d52fb833ad7de7f634f681561e86bb6be9dd454ee3c49846f"
+     "tamanho": 38324400,
+     "sha256": "a323a979cf37761d7a1e65890ef52b369f29f4d2af4637e5c7092914df259516"
     }
    ]
   },
@@ -26485,16 +26485,16 @@
    "conjunto": "profissionais",
    "competencia": "201807",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|2607e461eb7abf3b",
+   "assinatura": "2026-12-24.1|2607e461eb7abf3b",
    "linhas": 3915903,
-   "medida": 65479572,
-   "carregado_em": "2026-12-23T14:58:17-03:00",
+   "medida": 109979603,
+   "carregado_em": "2026-12-24T09:09:00-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2018/201807.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_profissionais_201807.parquet",
-     "tamanho": 36613581,
-     "sha256": "f6ae26fdbcee8f2e69cd59e690b0235a2302b9fef14747eaeff571e3f322a39b"
+     "tamanho": 38693235,
+     "sha256": "aa8f2ba88f269a0d95ef489973d697c4b860f48dcc915ad447e7e3fc1fb1ba8f"
     }
    ]
   },
@@ -26502,16 +26502,16 @@
    "conjunto": "profissionais",
    "competencia": "201808",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|c7a7f2645db08fa7",
+   "assinatura": "2026-12-24.1|c7a7f2645db08fa7",
    "linhas": 3938527,
-   "medida": 65672512,
-   "carregado_em": "2026-12-23T14:58:01-03:00",
+   "medida": 110709788,
+   "carregado_em": "2026-12-24T09:08:09-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2018/201808.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_profissionais_201808.parquet",
-     "tamanho": 36709249,
-     "sha256": "1a2c98068c91a8e93de653630f91004337e3d51cb9d254635a2fe49ac0a13036"
+     "tamanho": 38774862,
+     "sha256": "0064fd4fa5b78f165310c75db93a9d9158a8b58f9a9928674815991c39f8363d"
     }
    ]
   },
@@ -26519,16 +26519,16 @@
    "conjunto": "profissionais",
    "competencia": "201809",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|ae548e912d010867",
+   "assinatura": "2026-12-24.1|ae548e912d010867",
    "linhas": 3958756,
-   "medida": 65834549,
-   "carregado_em": "2026-12-23T14:57:45-03:00",
+   "medida": 111264159,
+   "carregado_em": "2026-12-24T09:07:20-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2018/201809.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_profissionais_201809.parquet",
-     "tamanho": 36873066,
-     "sha256": "7d7df9bb2829b720376247fbb43a905aa30b06ad21bb9144417dee818085a4e6"
+     "tamanho": 38965021,
+     "sha256": "089181e79a3cf363726f16855ff2d4f46b4ebee7e561328015ae8ba34de8efb7"
     }
    ]
   },
@@ -26536,16 +26536,16 @@
    "conjunto": "profissionais",
    "competencia": "201810",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|ae35ef0f4100880c",
+   "assinatura": "2026-12-24.1|ae35ef0f4100880c",
    "linhas": 3968265,
-   "medida": 66004727,
-   "carregado_em": "2026-12-23T14:57:27-03:00",
+   "medida": 111594903,
+   "carregado_em": "2026-12-24T09:06:29-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2018/201810.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_profissionais_201810.parquet",
-     "tamanho": 37025461,
-     "sha256": "324331bd49961f664fefe7505876aeda1ca17fc9e5d99e9632e01f6b84a26b64"
+     "tamanho": 39149178,
+     "sha256": "3e2f9d2cb75c966c8067386df7111b7b4292bff5d489e3e0b390aee7a94be1ad"
     }
    ]
   },
@@ -26553,16 +26553,16 @@
    "conjunto": "profissionais",
    "competencia": "201811",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|5a402988eb5b3c6c",
+   "assinatura": "2026-12-24.1|5a402988eb5b3c6c",
    "linhas": 3987855,
-   "medida": 66104392,
-   "carregado_em": "2026-12-23T14:57:11-03:00",
+   "medida": 112117852,
+   "carregado_em": "2026-12-24T09:05:39-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2018/201811.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_profissionais_201811.parquet",
-     "tamanho": 37173241,
-     "sha256": "6b537ef7b4e605110d6c6d02e211168212bfb529db05fb08adfd39b2d04c0adb"
+     "tamanho": 39308217,
+     "sha256": "33d01b7d6485ab520316e16cf03b0237b0e1ef728055cc8cf9ab50fd80ec914f"
     }
    ]
   },
@@ -26570,16 +26570,16 @@
    "conjunto": "profissionais",
    "competencia": "201812",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|5bb6a750b9368e04",
+   "assinatura": "2026-12-24.1|5bb6a750b9368e04",
    "linhas": 3999299,
-   "medida": 66113040,
-   "carregado_em": "2026-12-23T14:56:54-03:00",
+   "medida": 112189553,
+   "carregado_em": "2026-12-24T09:04:48-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2018/201812.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2018/cnes_profissionais_201812.parquet",
-     "tamanho": 37436397,
-     "sha256": "7b1bb78ebd08a0b29860adc373806f5795c21917804e97bacb1a270e62606df3"
+     "tamanho": 39548640,
+     "sha256": "766475ea96127b5ce81d7ab1ddb7ae393f1db782086c71b4bfe2afa8fd8708d9"
     }
    ]
   },
@@ -26587,16 +26587,16 @@
    "conjunto": "profissionais",
    "competencia": "201901",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|23a21000a5a0507c",
+   "assinatura": "2026-12-24.1|23a21000a5a0507c",
    "linhas": 4020856,
-   "medida": 66318401,
-   "carregado_em": "2026-12-23T14:56:37-03:00",
+   "medida": 112701195,
+   "carregado_em": "2026-12-24T09:03:56-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2019/201901.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_profissionais_201901.parquet",
-     "tamanho": 37654042,
-     "sha256": "fafeb66df0df921034a03255c31c43adb00d7898dcb0d7cddb63830456bba2d8"
+     "tamanho": 39762622,
+     "sha256": "77b442b557e13bb62816219d37ea27b83821109aeccca5fe32a15a8bdff66289"
     }
    ]
   },
@@ -26604,16 +26604,16 @@
    "conjunto": "profissionais",
    "competencia": "201902",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|421036a432717021",
+   "assinatura": "2026-12-24.1|421036a432717021",
    "linhas": 4030519,
-   "medida": 66471787,
-   "carregado_em": "2026-12-23T14:56:20-03:00",
+   "medida": 113019315,
+   "carregado_em": "2026-12-24T09:03:05-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2019/201902.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_profissionais_201902.parquet",
-     "tamanho": 37764097,
-     "sha256": "1375bcd38f66c5364f481055034bdd6b9d31ebbec1e6ffd43e7a40b2ef6a650d"
+     "tamanho": 39861789,
+     "sha256": "2782d8ed7bcb61cf5d90543dbb05bca3b74622118f933a2f400f761c58d86090"
     }
    ]
   },
@@ -26621,16 +26621,16 @@
    "conjunto": "profissionais",
    "competencia": "201903",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|08034767b258bc36",
+   "assinatura": "2026-12-24.1|08034767b258bc36",
    "linhas": 4051417,
-   "medida": 66628046,
-   "carregado_em": "2026-12-23T14:56:03-03:00",
+   "medida": 113608586,
+   "carregado_em": "2026-12-24T09:02:13-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2019/201903.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_profissionais_201903.parquet",
-     "tamanho": 37951369,
-     "sha256": "f8f883e34bbeab4e6ac2bc8bd2b887cb14feb3304d686854809026032713e437"
+     "tamanho": 40102421,
+     "sha256": "044e7e768f5e9350f2a483dc5a58c5d37add6dc057e1b981a1318cc17c616821"
     }
    ]
   },
@@ -26638,16 +26638,16 @@
    "conjunto": "profissionais",
    "competencia": "201904",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|01e2181442414f3c",
+   "assinatura": "2026-12-24.1|01e2181442414f3c",
    "linhas": 4077887,
-   "medida": 66847827,
-   "carregado_em": "2026-12-23T14:55:45-03:00",
+   "medida": 114209304,
+   "carregado_em": "2026-12-24T09:01:21-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2019/201904.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_profissionais_201904.parquet",
-     "tamanho": 38041792,
-     "sha256": "ffbd228f9f22eee1d64acfba468bb1f0d23a0a876a0988fc8b575978b2d49074"
+     "tamanho": 40218155,
+     "sha256": "293b9b7c0cecd12be637b417f2099cfca042f74ea55f69ee168e2f74279de945"
     }
    ]
   },
@@ -26655,16 +26655,16 @@
    "conjunto": "profissionais",
    "competencia": "201905",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|28b9f326e5fcb552",
+   "assinatura": "2026-12-24.1|28b9f326e5fcb552",
    "linhas": 4101861,
-   "medida": 67105322,
-   "carregado_em": "2026-12-23T14:55:27-03:00",
+   "medida": 114910296,
+   "carregado_em": "2026-12-24T09:00:27-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2019/201905.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_profissionais_201905.parquet",
-     "tamanho": 38286524,
-     "sha256": "e87422ada67cc381d5fe6eb8df541836064d8965cfbe6daa0f596bec4b9b9ab7"
+     "tamanho": 40483277,
+     "sha256": "690e5a611f97ec7de7ff51b73e74f82731054423af3b74993b7936ba4a2a3f0f"
     }
    ]
   },
@@ -26672,16 +26672,16 @@
    "conjunto": "profissionais",
    "competencia": "201906",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|10713255555500d5",
+   "assinatura": "2026-12-24.1|10713255555500d5",
    "linhas": 4112536,
-   "medida": 67217870,
-   "carregado_em": "2026-12-23T14:55:11-03:00",
+   "medida": 115285013,
+   "carregado_em": "2026-12-24T08:59:34-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2019/201906.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_profissionais_201906.parquet",
-     "tamanho": 38336365,
-     "sha256": "e0a9d2fcca948f344f94be94b96b4da77052c27ae35a35b939dd6d0f56707d48"
+     "tamanho": 40554627,
+     "sha256": "4e06c897bf1fe33ba2f5a6019f6eec9cd45091a6e779b3159c394db0b22fc382"
     }
    ]
   },
@@ -26689,16 +26689,16 @@
    "conjunto": "profissionais",
    "competencia": "201907",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|c21c2416d1c649c9",
+   "assinatura": "2026-12-24.1|c21c2416d1c649c9",
    "linhas": 4127952,
-   "medida": 67442968,
-   "carregado_em": "2026-12-23T14:54:55-03:00",
+   "medida": 115743400,
+   "carregado_em": "2026-12-24T08:58:41-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2019/201907.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_profissionais_201907.parquet",
-     "tamanho": 38552256,
-     "sha256": "05306e5bc6582ed9ca00c82e25d417c57fc8d16aa4c5721a99c93fa4a8fde58e"
+     "tamanho": 40736319,
+     "sha256": "47f0bade301a5cb448b4d54836b4177d7cec4e372ec6928aaab1c67550543b0e"
     }
    ]
   },
@@ -26706,16 +26706,16 @@
    "conjunto": "profissionais",
    "competencia": "201908",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|4f4bf775d8e20a57",
+   "assinatura": "2026-12-24.1|4f4bf775d8e20a57",
    "linhas": 4147844,
-   "medida": 67641887,
-   "carregado_em": "2026-12-23T14:54:38-03:00",
+   "medida": 116343726,
+   "carregado_em": "2026-12-24T08:57:46-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2019/201908.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_profissionais_201908.parquet",
-     "tamanho": 38829792,
-     "sha256": "593d22048c780271a8fb1f29213444ae7914cb1b29a21463228ef143385b1d48"
+     "tamanho": 41045547,
+     "sha256": "5be7e39ee4ff1029413818d8dd7055ec9aaabc6306dbcdb03faa62755563c381"
     }
    ]
   },
@@ -26723,16 +26723,16 @@
    "conjunto": "profissionais",
    "competencia": "201909",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|8303a1b6586968c3",
+   "assinatura": "2026-12-24.1|8303a1b6586968c3",
    "linhas": 4175433,
-   "medida": 67950573,
-   "carregado_em": "2026-12-23T14:54:16-03:00",
+   "medida": 117111688,
+   "carregado_em": "2026-12-24T08:56:52-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2019/201909.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_profissionais_201909.parquet",
-     "tamanho": 39049333,
-     "sha256": "855c8073dcbbffa1c837cfd7da5618e474faa6adb708e781b0c96696b8ece44f"
+     "tamanho": 41329214,
+     "sha256": "f574be7bffeb7f72384b8fe0a896f4ed71a428257c42daa7a8e5efa5a2508e15"
     }
    ]
   },
@@ -26740,16 +26740,16 @@
    "conjunto": "profissionais",
    "competencia": "201910",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|6ad28f1bf5d4a1ae",
+   "assinatura": "2026-12-24.1|6ad28f1bf5d4a1ae",
    "linhas": 4193898,
-   "medida": 68184738,
-   "carregado_em": "2026-12-23T14:53:58-03:00",
+   "medida": 117653458,
+   "carregado_em": "2026-12-24T08:55:57-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2019/201910.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_profissionais_201910.parquet",
-     "tamanho": 39164222,
-     "sha256": "c9f2a78d725689dc9105424c39b8bf420f58e02f4cf85b8c906672af2e04f0cb"
+     "tamanho": 41419112,
+     "sha256": "368ad24719ce8aa74fa687e3b214bf57c931ebe28ebaa127157151b092961bf9"
     }
    ]
   },
@@ -26757,16 +26757,16 @@
    "conjunto": "profissionais",
    "competencia": "201911",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|b8b186fa2e9108ce",
+   "assinatura": "2026-12-24.1|b8b186fa2e9108ce",
    "linhas": 4213782,
-   "medida": 68400936,
-   "carregado_em": "2026-12-23T14:53:41-03:00",
+   "medida": 118230380,
+   "carregado_em": "2026-12-24T08:55:02-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2019/201911.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_profissionais_201911.parquet",
-     "tamanho": 39339233,
-     "sha256": "991993a247f18d9b5a54fa161b6840a1ef599dce747e73bb87eb4ceaebac77a7"
+     "tamanho": 41634846,
+     "sha256": "09dded2abb4673b5335ea48ba8f90e098afb94f9cd1dbc9010a4cd761a000d0d"
     }
    ]
   },
@@ -26774,16 +26774,16 @@
    "conjunto": "profissionais",
    "competencia": "201912",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|3b7eda0f3ac4081b",
+   "assinatura": "2026-12-24.1|3b7eda0f3ac4081b",
    "linhas": 4216099,
-   "medida": 68403206,
-   "carregado_em": "2026-12-23T14:53:22-03:00",
+   "medida": 118316207,
+   "carregado_em": "2026-12-24T08:54:07-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2019/201912.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2019/cnes_profissionais_201912.parquet",
-     "tamanho": 39344986,
-     "sha256": "109e54f324b1c896be197e58dd4438f2b0fe73f4ec5ffc2a48a265b54ef97dde"
+     "tamanho": 41604496,
+     "sha256": "73aa0b74b1115e9f4e684b134b447b42285eb0f6d64ca109ce6ddc0fad79ace9"
     }
    ]
   },
@@ -26791,16 +26791,16 @@
    "conjunto": "profissionais",
    "competencia": "202001",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|13fe7231a219e3a3",
+   "assinatura": "2026-12-24.1|13fe7231a219e3a3",
    "linhas": 4194088,
-   "medida": 68147921,
-   "carregado_em": "2026-12-23T14:53:02-03:00",
+   "medida": 117996562,
+   "carregado_em": "2026-12-24T08:53:12-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2020/202001.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_profissionais_202001.parquet",
-     "tamanho": 39092149,
-     "sha256": "0160b390ad0b93ff33fd6432b1d9dfecb5a9e2f1e05705899d5a50a11211f4a6"
+     "tamanho": 41343685,
+     "sha256": "203864f39b331f886c2adc3c591deb9a6513ead636dbdd924d2eee3c0206537c"
     }
    ]
   },
@@ -26808,16 +26808,16 @@
    "conjunto": "profissionais",
    "competencia": "202002",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|144d0ee35de813e6",
+   "assinatura": "2026-12-24.1|144d0ee35de813e6",
    "linhas": 4210846,
-   "medida": 68147744,
-   "carregado_em": "2026-12-23T14:52:41-03:00",
+   "medida": 118622217,
+   "carregado_em": "2026-12-24T08:52:17-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2020/202002.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_profissionais_202002.parquet",
-     "tamanho": 39053090,
-     "sha256": "35b56a4977c22265d02e0d2d8157007294b9eb94e8330302271de3a5773e594d"
+     "tamanho": 41343492,
+     "sha256": "8269c92be0751572683fca4bb28546f6aeaac25629c2f5a0a65e0870f923495e"
     }
    ]
   },
@@ -26825,16 +26825,16 @@
    "conjunto": "profissionais",
    "competencia": "202003",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|9235f65f73206b39",
+   "assinatura": "2026-12-24.1|9235f65f73206b39",
    "linhas": 4227801,
-   "medida": 68280897,
-   "carregado_em": "2026-12-23T14:52:22-03:00",
+   "medida": 119293592,
+   "carregado_em": "2026-12-24T08:51:22-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2020/202003.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_profissionais_202003.parquet",
-     "tamanho": 39249889,
-     "sha256": "940eb8cf59806806993bb4a1ff5e1f817713661f368ebc31d068d6df853471a1"
+     "tamanho": 41579471,
+     "sha256": "f351936e6f88ac291432c011be5bd6c11eb9f4afff683ed6881b25cd9d77214f"
     }
    ]
   },
@@ -26842,16 +26842,16 @@
    "conjunto": "profissionais",
    "competencia": "202004",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|fa5aa79459ef915a",
+   "assinatura": "2026-12-24.1|fa5aa79459ef915a",
    "linhas": 4277042,
-   "medida": 68905327,
-   "carregado_em": "2026-12-23T14:52:04-03:00",
+   "medida": 120769091,
+   "carregado_em": "2026-12-24T08:50:26-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2020/202004.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_profissionais_202004.parquet",
-     "tamanho": 39660343,
-     "sha256": "4900f30ba8b930dfda061029b9c0b68161b06358f6805209e7737132f8b6c255"
+     "tamanho": 42014743,
+     "sha256": "0d4a712632ed1b7a97d75db774fcfa7815a26e99c1b77415c27b901dcb8c26c2"
     }
    ]
   },
@@ -26859,16 +26859,16 @@
    "conjunto": "profissionais",
    "competencia": "202005",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|aa9a48c08fd7fd29",
+   "assinatura": "2026-12-24.1|aa9a48c08fd7fd29",
    "linhas": 4326327,
-   "medida": 69440399,
-   "carregado_em": "2026-12-23T14:51:45-03:00",
+   "medida": 122010706,
+   "carregado_em": "2026-12-24T08:49:30-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2020/202005.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_profissionais_202005.parquet",
-     "tamanho": 40085468,
-     "sha256": "c273a0c0add535c55b5bed0bb41effa97c0c97c733d0fd6ef76d97941a42ad81"
+     "tamanho": 42446387,
+     "sha256": "51803f52b471a54160f5683b5344c8a457ad6dfe5b220fdac96e5909f9f6e840"
     }
    ]
   },
@@ -26876,16 +26876,16 @@
    "conjunto": "profissionais",
    "competencia": "202006",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|c6482aa7e8de9fcb",
+   "assinatura": "2026-12-24.1|c6482aa7e8de9fcb",
    "linhas": 4354080,
-   "medida": 69697487,
-   "carregado_em": "2026-12-23T14:51:26-03:00",
+   "medida": 122936584,
+   "carregado_em": "2026-12-24T08:48:33-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2020/202006.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_profissionais_202006.parquet",
-     "tamanho": 40258346,
-     "sha256": "3b53c87ec0afbdcea3a034e8d6613c2c9d9ce2aa9417529fd6054b772b0ba619"
+     "tamanho": 42668048,
+     "sha256": "c93d99dbe7f08794be2f0bfc4c335a78fc2bb8d4f5f220d4e4b1e8b6f7775f59"
     }
    ]
   },
@@ -26893,16 +26893,16 @@
    "conjunto": "profissionais",
    "competencia": "202007",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|c2f25722f211f2eb",
+   "assinatura": "2026-12-24.1|c2f25722f211f2eb",
    "linhas": 4408892,
-   "medida": 70380477,
-   "carregado_em": "2026-12-23T14:51:07-03:00",
+   "medida": 124469552,
+   "carregado_em": "2026-12-24T08:47:35-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2020/202007.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_profissionais_202007.parquet",
-     "tamanho": 40801039,
-     "sha256": "a1f61e358f76ea7ab8d4214b0515d44c259398518b9c8ad9760a23788e4c52b2"
+     "tamanho": 43228252,
+     "sha256": "013c54fe3b1458b6315737d70d4fcd0d28a4b6ee7c095c818d9df1aa887d8c41"
     }
    ]
   },
@@ -26910,16 +26910,16 @@
    "conjunto": "profissionais",
    "competencia": "202008",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|041ac614aa2d91d2",
+   "assinatura": "2026-12-24.1|041ac614aa2d91d2",
    "linhas": 4451001,
-   "medida": 70972274,
-   "carregado_em": "2026-12-23T14:50:47-03:00",
+   "medida": 125702596,
+   "carregado_em": "2026-12-24T08:46:38-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2020/202008.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_profissionais_202008.parquet",
-     "tamanho": 41230921,
-     "sha256": "406d2d8a9bfe7e182fd7514edd8447a037bc0c87a43876edbcfd98b2394c9208"
+     "tamanho": 43720675,
+     "sha256": "3e72ed5239b0b4644bff5ea6c4d55812ba9faa4d0477e8501c9aa5d6c5c789e4"
     }
    ]
   },
@@ -26927,16 +26927,16 @@
    "conjunto": "profissionais",
    "competencia": "202009",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|4d4a9674ab3ef73b",
+   "assinatura": "2026-12-24.1|4d4a9674ab3ef73b",
    "linhas": 4481822,
-   "medida": 71374271,
-   "carregado_em": "2026-12-23T14:50:28-03:00",
+   "medida": 126590997,
+   "carregado_em": "2026-12-24T08:45:40-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2020/202009.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_profissionais_202009.parquet",
-     "tamanho": 41436109,
-     "sha256": "f935602874f97f27c1ea43cb7d97482e7a7620f73f7caf328626272dca6e9e68"
+     "tamanho": 43910895,
+     "sha256": "e722a7a054e3712cd4a6714bad34aec2078c7ad57f8c0a6383c85e713f80a79b"
     }
    ]
   },
@@ -26944,16 +26944,16 @@
    "conjunto": "profissionais",
    "competencia": "202010",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|018abcfed2242125",
+   "assinatura": "2026-12-24.1|018abcfed2242125",
    "linhas": 4506134,
-   "medida": 71757052,
-   "carregado_em": "2026-12-23T14:50:10-03:00",
+   "medida": 127388564,
+   "carregado_em": "2026-12-24T08:44:41-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2020/202010.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_profissionais_202010.parquet",
-     "tamanho": 41741469,
-     "sha256": "66234dbc5e07c314614fbed3b1f306fb27d0df6e1555a4ba484c706f35c586b7"
+     "tamanho": 44254155,
+     "sha256": "0635ae367c1cdbf3d4c5a569a00983cb6bff5390cc4ece922b6ba3b425ef8098"
     }
    ]
   },
@@ -26961,16 +26961,16 @@
    "conjunto": "profissionais",
    "competencia": "202011",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|2f76cc47b09550c4",
+   "assinatura": "2026-12-24.1|2f76cc47b09550c4",
    "linhas": 4527566,
-   "medida": 72007550,
-   "carregado_em": "2026-12-23T14:49:48-03:00",
+   "medida": 127843188,
+   "carregado_em": "2026-12-24T08:43:41-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2020/202011.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_profissionais_202011.parquet",
-     "tamanho": 41949296,
-     "sha256": "d71c22c1593caa7fdbef1eb11310cfa43b7621f2a4679195b613f971cd4ca111"
+     "tamanho": 44478890,
+     "sha256": "ea8b3af40152561401e725d7a580d3d9b43d4df7a858928e723fed9a8f545b47"
     }
    ]
   },
@@ -26978,16 +26978,16 @@
    "conjunto": "profissionais",
    "competencia": "202012",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|d427ff541820ea48",
+   "assinatura": "2026-12-24.1|d427ff541820ea48",
    "linhas": 4548566,
-   "medida": 72173057,
-   "carregado_em": "2026-12-23T14:49:24-03:00",
+   "medida": 128449597,
+   "carregado_em": "2026-12-24T08:42:42-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2020/202012.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2020/cnes_profissionais_202012.parquet",
-     "tamanho": 41957271,
-     "sha256": "279d5d81738b0b2bf526a1548ecb0b62d457425d8da93b7586e6dba749e3e0a8"
+     "tamanho": 44514855,
+     "sha256": "03a9e6ce03f9788801cf2afa0ddf9aa887cae37f09de34bfabc91902d98aa884"
     }
    ]
   },
@@ -26995,16 +26995,16 @@
    "conjunto": "profissionais",
    "competencia": "202101",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|f161a6a79906ff95",
+   "assinatura": "2026-12-24.1|f161a6a79906ff95",
    "linhas": 4619533,
-   "medida": 72531352,
-   "carregado_em": "2026-12-23T14:49:02-03:00",
+   "medida": 130908165,
+   "carregado_em": "2026-12-24T08:41:42-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2021/202101.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_profissionais_202101.parquet",
-     "tamanho": 42729770,
-     "sha256": "81c273dffd8bea3a1884a197c4b722537fbbe25615e406ad33c68c27f9a1e48a"
+     "tamanho": 45369553,
+     "sha256": "a806e84e1b0394633f2c88853ab80045bc4312e2885bf7418f212444ffc2fc2d"
     }
    ]
   },
@@ -27012,16 +27012,16 @@
    "conjunto": "profissionais",
    "competencia": "202102",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|43c28431ab53a258",
+   "assinatura": "2026-12-24.1|43c28431ab53a258",
    "linhas": 4687179,
-   "medida": 73088122,
-   "carregado_em": "2026-12-23T14:48:40-03:00",
+   "medida": 133206016,
+   "carregado_em": "2026-12-24T08:40:42-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2021/202102.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_profissionais_202102.parquet",
-     "tamanho": 43373083,
-     "sha256": "e4c37792e699cecfa855d30f653a2a91ee09df9c9cc6d0f459a7105c3e54c124"
+     "tamanho": 46067848,
+     "sha256": "866b77d7bb86ef6d9e731e65e799319627b997eb69a7d2c5e58d17a1b1f9c195"
     }
    ]
   },
@@ -27029,16 +27029,16 @@
    "conjunto": "profissionais",
    "competencia": "202103",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|0d76bc2b8f1cb09a",
+   "assinatura": "2026-12-24.1|0d76bc2b8f1cb09a",
    "linhas": 4756841,
-   "medida": 73670428,
-   "carregado_em": "2026-12-23T14:48:15-03:00",
+   "medida": 135436589,
+   "carregado_em": "2026-12-24T08:39:41-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2021/202103.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_profissionais_202103.parquet",
-     "tamanho": 44001950,
-     "sha256": "6e617104da7db99652f354a693594256a65108f27838645727bb78cd5b7fef8a"
+     "tamanho": 46771360,
+     "sha256": "da2e264fa83ac16435c6a27c1780dcd1229b507f640ecc6ab1922ded785e3a8d"
     }
    ]
   },
@@ -27046,16 +27046,16 @@
    "conjunto": "profissionais",
    "competencia": "202104",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|31da5cd69691cdab",
+   "assinatura": "2026-12-24.1|31da5cd69691cdab",
    "linhas": 4827197,
-   "medida": 74406106,
-   "carregado_em": "2026-12-23T14:47:54-03:00",
+   "medida": 137696556,
+   "carregado_em": "2026-12-24T08:38:38-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2021/202104.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_profissionais_202104.parquet",
-     "tamanho": 44602081,
-     "sha256": "14a33bd4f81bff3aab2fb028137a635d188172aa39b49fe1ad7940bd31a44d7e"
+     "tamanho": 47397103,
+     "sha256": "d7ed17a1a1314c0d9b2427bb1aac1ab60ef79dd64b9382d03d5fdb80bfe5799c"
     }
    ]
   },
@@ -27063,16 +27063,16 @@
    "conjunto": "profissionais",
    "competencia": "202105",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|f5042f7e3f687e85",
+   "assinatura": "2026-12-24.1|f5042f7e3f687e85",
    "linhas": 4878055,
-   "medida": 74968237,
-   "carregado_em": "2026-12-23T14:47:28-03:00",
+   "medida": 139231661,
+   "carregado_em": "2026-12-24T08:37:34-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2021/202105.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_profissionais_202105.parquet",
-     "tamanho": 44988569,
-     "sha256": "5019644bc4a7e040ff7499b76e9042b69650c6f65183e7a99907dd787e0a9f66"
+     "tamanho": 47840949,
+     "sha256": "6ff61af89b27eb2d3032b92e9a1e0476b9a0984551bb0c2cb0709df44dbe02d8"
     }
    ]
   },
@@ -27080,16 +27080,16 @@
    "conjunto": "profissionais",
    "competencia": "202106",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|55ae25ef014a2f78",
+   "assinatura": "2026-12-24.1|55ae25ef014a2f78",
    "linhas": 4914927,
-   "medida": 75332582,
-   "carregado_em": "2026-12-23T14:47:06-03:00",
+   "medida": 140467079,
+   "carregado_em": "2026-12-24T08:36:30-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2021/202106.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_profissionais_202106.parquet",
-     "tamanho": 45547976,
-     "sha256": "855588264cfcffdec158761e9ffcb00372ba0db2b1819346791b8c23b0861d55"
+     "tamanho": 48412911,
+     "sha256": "cb1798a0ad80fcf85a0f2f5fd3b8bb52921d63df53d177f1a2b8952bddc54f8c"
     }
    ]
   },
@@ -27097,16 +27097,16 @@
    "conjunto": "profissionais",
    "competencia": "202107",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|1045d6ab7724dba1",
+   "assinatura": "2026-12-24.1|1045d6ab7724dba1",
    "linhas": 4963128,
-   "medida": 75897163,
-   "carregado_em": "2026-12-23T14:46:43-03:00",
+   "medida": 141890096,
+   "carregado_em": "2026-12-24T08:35:26-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2021/202107.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_profissionais_202107.parquet",
-     "tamanho": 46016950,
-     "sha256": "9c40971aea6843ff7182a6433ead3619623098e569caaaef6e3dc88d1857f9c6"
+     "tamanho": 48904253,
+     "sha256": "ffbbb8b161b1a34efeabb00b6e09a23805ea23fe400efd5fea5ee6da11c22dc2"
     }
    ]
   },
@@ -27114,16 +27114,16 @@
    "conjunto": "profissionais",
    "competencia": "202108",
    "fonte": "base",
-   "assinatura": "2026-12-22.1|8f934b29ac961ca9",
+   "assinatura": "2026-12-24.1|8f934b29ac961ca9",
    "linhas": 4994031,
-   "medida": 76246369,
-   "carregado_em": "2026-12-23T14:46:21-03:00",
+   "medida": 142808349,
+   "carregado_em": "2026-12-24T08:34:22-03:00",
    "arquivos": [
     {
      "caminho": "fatos/profissionais/ano_arquivo=2021/202108.parquet",
      "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-2021/cnes_profissionais_202108.parquet",
-     "tamanho": 46292994,
-     "sha256": "a32193ae1bf8f5c1c9cbbac0f5daf17c0f694077d22d8a866f1a4c87e87ac538"
+     "tamanho": 49200159,
+     "sha256": "d04840e5f80ee88c54ba74e45baf37b487fc715c6062ab632e41107acc5ad411"
     }
    ]
   },
@@ -32323,29 +32323,29 @@
    "conjunto": "equipes",
    "caminho": "equipes/egestor_equipes.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_equipes__egestor_equipes.parquet",
-   "tamanho": 2181069,
-   "sha256": "b7aae65a1fdb509f9494b7b446b7a93b3baaf9ba2c360dd9688d65308e7a3698"
+   "tamanho": 3815936,
+   "sha256": "10f555fce3be3cea2f29071e806255f68ebd2620a9be271e75abe06802eada59"
   },
   {
    "conjunto": "equipes",
    "caminho": "equipes/egestor_profissionais.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_equipes__egestor_profissionais.parquet",
-   "tamanho": 29433938,
-   "sha256": "dac64f35d2287ee36ab7b371df3854f6ed82591bf2cac3e67460848b2141853a"
+   "tamanho": 43017120,
+   "sha256": "a310e8f1f1878ee0514f39008c6b46046319843d5e0473a16df9eab0ebe5f6f6"
   },
   {
    "conjunto": "equipes",
    "caminho": "equipes/egestor_situacoes.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_equipes__egestor_situacoes.parquet",
-   "tamanho": 709,
-   "sha256": "5363134f06d01b661566b4f6511b0ad6d26c50dba6af80d164db3af4a0b8ff39"
+   "tamanho": 715,
+   "sha256": "b8e47b7efeb6da9435ede73b25c62140001d7226786afdf84cf389651b3fdb52"
   },
   {
    "conjunto": "equipes",
    "caminho": "equipes/entradas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_equipes__entradas.parquet",
-   "tamanho": 972740,
-   "sha256": "c73ad9be7b21b22a00dda19b46128227f335413957da2e1d948e874b0d233129"
+   "tamanho": 973234,
+   "sha256": "e32369d520191e11a887d369a3f8e654493e124ab52acdf0a76126793f40c05b"
   },
   {
    "conjunto": "equipes",
@@ -32372,8 +32372,8 @@
    "conjunto": "equipes",
    "caminho": "equipes/saidas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_equipes__saidas.parquet",
-   "tamanho": 2001299,
-   "sha256": "f0820641fd14d4c65d2d832923659bd5a01073a08c96f75debbd098102d459a5"
+   "tamanho": 1998669,
+   "sha256": "d3aef3b5b91c02bd3bdc0e6c947033fa96ffff2c0f60bcadd589de9023916e93"
   },
   {
    "conjunto": "equipes",
@@ -32398,6 +32398,13 @@
   },
   {
    "conjunto": "equipes",
+   "caminho": "equipes/unidades_fluviais.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_equipes__unidades_fluviais.parquet",
+   "tamanho": 5990,
+   "sha256": "72f6c93cb70ad97fe62f2635fb07d964adeab57d62b597d778b62982f6918ecf"
+  },
+  {
+   "conjunto": "equipes",
    "caminho": "equipes/vinculos_base/202611.csv",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_equipes__vinculos_base__202611.csv",
    "tamanho": 246,
@@ -32409,6 +32416,20 @@
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_cnes_profissionais__nomes.parquet",
    "tamanho": 195974887,
    "sha256": "5070162375df883582aecd897870dced952ec055c90f1cce45131a78af18daf5"
+  },
+  {
+   "conjunto": "profissionais",
+   "caminho": "profissionais/cbo94_cbo2002.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_profissionais__cbo94_cbo2002.parquet",
+   "tamanho": 3192,
+   "sha256": "ae3fb2c9fb570286e3b50cf23561a62e57bfd0086cd217903dade094b130acc1"
+  },
+  {
+   "conjunto": "profissionais",
+   "caminho": "profissionais/cbo94_descricoes.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_profissionais__cbo94_descricoes.parquet",
+   "tamanho": 3095,
+   "sha256": "79bb002005b5ea073d2c10c10c4068981356585c1719c80c15ef8f32f09073c8"
   },
   {
    "conjunto": "profissionais",
@@ -33387,8 +33408,8 @@
    "conjunto": "profissionais",
    "caminho": "profissionais/pessoas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_profissionais__pessoas.parquet",
-   "tamanho": 124128367,
-   "sha256": "7527b3842782c5e21633189e30e1bcca342c74f63f6529e454415b78fa383221"
+   "tamanho": 124119895,
+   "sha256": "5ff404a355213afab76b113129f2e6af30ea8c42e4c8067a210991d6d6585bc3"
   },
   {
    "conjunto": "profissionais",
