@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "gerado_em": "2026-12-23T21:50:29-03:00",
+ "gerado_em": "2026-12-23T22:50:13-03:00",
  "fonte": {
   "acesso": "público",
   "descricao": "Dados do CNES (Cadastro Nacional de Estabelecimentos de Saúde): bases de dados completas mensais do FTP do DATASUS (desde 02/2017) e arquivos do CNES do TabWin antes delas, convertidos pelo Tabulador SUS (leitos, habilitações, equipamentos, serviços, estabelecimentos, equipes, profissionais e instalações).",
@@ -32302,8 +32302,8 @@
    "conjunto": "equipes",
    "caminho": "equipes/codigos_equipes.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_equipes__codigos_equipes.parquet",
-   "tamanho": 1903089,
-   "sha256": "4f8630aafcc22f9e561c64a465bdcaf3bc4b4ad42a53e56625b307d53fdb92fb"
+   "tamanho": 1902822,
+   "sha256": "5533c487120926b8101b45b532020411ca25ff00f2af4b7fcb69445edd260073"
   },
   {
    "conjunto": "equipes",
@@ -32323,15 +32323,15 @@
    "conjunto": "equipes",
    "caminho": "equipes/egestor_equipes.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_equipes__egestor_equipes.parquet",
-   "tamanho": 1315421,
-   "sha256": "2907eaca3271f3216fd59cf24c2544b466a26604ffc73edc74853dd8de127930"
+   "tamanho": 2181069,
+   "sha256": "b7aae65a1fdb509f9494b7b446b7a93b3baaf9ba2c360dd9688d65308e7a3698"
   },
   {
    "conjunto": "equipes",
    "caminho": "equipes/egestor_profissionais.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_equipes__egestor_profissionais.parquet",
-   "tamanho": 17746695,
-   "sha256": "c5cc299f6e7eb904583958642123b6398a8ad0acbaf8cf0b8c535a070b693ae4"
+   "tamanho": 29433938,
+   "sha256": "dac64f35d2287ee36ab7b371df3854f6ed82591bf2cac3e67460848b2141853a"
   },
   {
    "conjunto": "equipes",
@@ -32344,8 +32344,8 @@
    "conjunto": "equipes",
    "caminho": "equipes/entradas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/cnes-auxiliares/aux_equipes__entradas.parquet",
-   "tamanho": 973447,
-   "sha256": "fd0dd622d33a20180d7995af8bbe47ce01b4f63fd3b63e14380fb9db29d3b33d"
+   "tamanho": 972740,
+   "sha256": "c73ad9be7b21b22a00dda19b46128227f335413957da2e1d948e874b0d233129"
   },
   {
    "conjunto": "equipes",
