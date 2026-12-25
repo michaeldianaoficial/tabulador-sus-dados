@@ -1,0 +1,617 @@
+{
+ "formato": 1,
+ "conjunto": "srag",
+ "titulo": "SRAG: síndrome respiratória aguda grave (SIVEP-Gripe)",
+ "gerado_em": "2026-12-25T16:52:33-03:00",
+ "fonte": {
+  "acesso": "público",
+  "orgao": "Ministério da Saúde, OpenDataSUS",
+  "descricao": "Microdados públicos de SRAG do SIVEP-Gripe no OpenDataSUS (conjunto \"SRAG 2019 a 2026\"), 2019 em diante.",
+  "portal": "https://dadosabertos.saude.gov.br/",
+  "privacidade": "Sem número da notificação, nome, CPF, CNS, nome da mãe, data de nascimento, endereço, CEP, telefone, lote, nomes de profissional ou laboratório nem texto livre. Nenhuma data com dia: só a semana epidemiológica dos primeiros sintomas; as demais datas viram intervalos em dias.",
+  "aviso": "Derivação feita pelo Tabulador SUS a partir de dados de acesso público; não é publicação oficial do órgão de origem. Os anos recentes são \"banco vivo\" e mudam a cada carga."
+ },
+ "repositorio": "https://github.com/michaeldianaoficial/tabulador-sus-dados",
+ "particao": "caminho relativo ao armazém do Tabulador SUS (fatos/<tabela>/ano_arquivo=AAAA/<arquivo>.parquet)",
+ "tabelas": {
+  "srag_casos": {
+   "rotulo": "Fichas de SRAG hospitalizada e óbitos por SRAG (uma linha por ficha)",
+   "colunas": {
+    "uf_arquivo": "VARCHAR",
+    "municipio_residencia": "INTEGER",
+    "pais_residencia": "VARCHAR",
+    "municipio_notificacao": "INTEGER",
+    "municipio_internacao": "INTEGER",
+    "cnes_internacao": "INTEGER",
+    "cnes_casamento": "SMALLINT",
+    "sintomas_semana_epi": "INTEGER",
+    "sintomas_mes_epi": "DATE",
+    "idade_anos": "SMALLINT",
+    "sexo": "VARCHAR",
+    "raca_cor": "SMALLINT",
+    "gestante": "SMALLINT",
+    "escolaridade": "SMALLINT",
+    "povo_tradicional": "SMALLINT",
+    "estrangeiro": "SMALLINT",
+    "zona": "SMALLINT",
+    "nosocomial": "SMALLINT",
+    "contato_animais": "SMALLINT",
+    "vacina_gripe": "SMALLINT",
+    "vacina_mae": "SMALLINT",
+    "vacina_covid": "SMALLINT",
+    "antiviral_gripe": "SMALLINT",
+    "tipo_antiviral_gripe": "SMALLINT",
+    "tratamento_covid": "SMALLINT",
+    "tipo_tratamento_covid": "SMALLINT",
+    "hospitalizado": "SMALLINT",
+    "uti": "SMALLINT",
+    "suporte_ventilatorio": "SMALLINT",
+    "raio_x": "SMALLINT",
+    "tomografia": "SMALLINT",
+    "amostra": "SMALLINT",
+    "tipo_amostra": "SMALLINT",
+    "resultado_pcr": "SMALLINT",
+    "tipo_teste_antigenico": "SMALLINT",
+    "resultado_antigenico": "SMALLINT",
+    "subtipo_influenza_a": "SMALLINT",
+    "linhagem_influenza_b": "SMALLINT",
+    "variante_covid": "SMALLINT",
+    "classificacao_final": "SMALLINT",
+    "criterio": "SMALLINT",
+    "evolucao": "SMALLINT",
+    "fator_risco": "SMALLINT",
+    "doses_covid": "SMALLINT",
+    "etiologia": "SMALLINT",
+    "definicao_srag": "SMALLINT",
+    "encerrado": "SMALLINT",
+    "lista_sintomas": "SMALLINT[]",
+    "lista_fatores_risco": "SMALLINT[]",
+    "lista_agentes": "SMALLINT[]",
+    "ultima_dose_gripe": "SMALLINT",
+    "ultima_dose_covid": "SMALLINT",
+    "fabricante_covid": "SMALLINT",
+    "dias_sintomas_notificacao": "SMALLINT",
+    "dias_sintomas_internacao": "SMALLINT",
+    "dias_sintomas_coleta": "SMALLINT",
+    "dias_sintomas_antiviral": "SMALLINT",
+    "dias_sintomas_evolucao": "SMALLINT",
+    "dias_internacao_evolucao": "SMALLINT",
+    "dias_uti": "SMALLINT",
+    "dias_notificacao_encerramento": "SMALLINT",
+    "dias_sintomas_digitacao": "SMALLINT",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  }
+ },
+ "arquivos": [
+  {
+   "tabela": "srag_casos",
+   "ano": "2019",
+   "chave": "INFLUD",
+   "caminho": "fatos/srag_casos/ano_arquivo=2019/INFLUD.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-2019/srag_casos_2019_INFLUD.parquet",
+   "tamanho": 948361,
+   "sha256": "2c8cc1fe759fc18fcee0630378f228f1e427fe7a04cea52307f604095c71fd3b",
+   "linhas": 48941
+  },
+  {
+   "tabela": "srag_casos",
+   "ano": "2020",
+   "chave": "INFLUD",
+   "caminho": "fatos/srag_casos/ano_arquivo=2020/INFLUD.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-2020/srag_casos_2020_INFLUD.parquet",
+   "tamanho": 23758293,
+   "sha256": "baa6cd4180964a634414db972fe64e38eee205fa06eee28570a6a26d4b84b5d9",
+   "linhas": 1206920
+  },
+  {
+   "tabela": "srag_casos",
+   "ano": "2021",
+   "chave": "INFLUD",
+   "caminho": "fatos/srag_casos/ano_arquivo=2021/INFLUD.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-2021/srag_casos_2021_INFLUD.parquet",
+   "tamanho": 35009439,
+   "sha256": "c0db17257a231808105c14cc449ab2cf596def829dd978a7b464e1ba308ac34b",
+   "linhas": 1745672
+  },
+  {
+   "tabela": "srag_casos",
+   "ano": "2022",
+   "chave": "INFLUD",
+   "caminho": "fatos/srag_casos/ano_arquivo=2022/INFLUD.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-2022/srag_casos_2022_INFLUD.parquet",
+   "tamanho": 11482240,
+   "sha256": "e42eb6d76d2fbe5c352c2a75b9db70473b31c56fea1282e99a5b8c43a1330259",
+   "linhas": 560577
+  },
+  {
+   "tabela": "srag_casos",
+   "ano": "2023",
+   "chave": "INFLUD",
+   "caminho": "fatos/srag_casos/ano_arquivo=2023/INFLUD.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-2023/srag_casos_2023_INFLUD.parquet",
+   "tamanho": 5686417,
+   "sha256": "ff4c16ffe9c3fc5c67e594dd6cd9734af28265ede5026023432c29a1e6325a90",
+   "linhas": 279453
+  },
+  {
+   "tabela": "srag_casos",
+   "ano": "2024",
+   "chave": "INFLUD",
+   "caminho": "fatos/srag_casos/ano_arquivo=2024/INFLUD.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-2024/srag_casos_2024_INFLUD.parquet",
+   "tamanho": 5410307,
+   "sha256": "f0f5d75d783df8b8e0d56134dea0101bf4a12ca7f841f4dc3bf488fd89b27199",
+   "linhas": 267986
+  },
+  {
+   "tabela": "srag_casos",
+   "ano": "2025",
+   "chave": "INFLUD",
+   "caminho": "fatos/srag_casos/ano_arquivo=2025/INFLUD.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-2025/srag_casos_2025_INFLUD.parquet",
+   "tamanho": 6700116,
+   "sha256": "2138c1e0b49a867baae5d1c4ab7d3f50032136281afb3b08f233e17f5dd7e522",
+   "linhas": 336449
+  },
+  {
+   "tabela": "srag_casos",
+   "ano": "2026",
+   "chave": "INFLUD",
+   "caminho": "fatos/srag_casos/ano_arquivo=2026/INFLUD.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-2026/srag_casos_2026_INFLUD.parquet",
+   "tamanho": 5067350,
+   "sha256": "5be0d63b78bd1abaab07c083090bb66d327604da1d71819be6365d90d39fa4d3",
+   "linhas": 263121
+  }
+ ],
+ "auxiliares": [
+  {
+   "nome": "munic_res_municipios",
+   "caminho": "auxiliares/munic_res_municipios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_munic_res_municipios.parquet",
+   "tamanho": 136304,
+   "sha256": "d1b1c789f505635cae6f2d0648e2ff66c0a55b8dba24aae5678774f0c37c7cf9",
+   "linhas": 6200,
+   "colunas": {
+    "codigo": "INTEGER",
+    "nome": "VARCHAR",
+    "uf_codigo": "SMALLINT",
+    "uf_sigla": "VARCHAR",
+    "uf_nome": "VARCHAR",
+    "regiao_codigo": "SMALLINT",
+    "regiao_nome": "VARCHAR",
+    "capital": "BOOLEAN",
+    "regiao_saude_codigo": "INTEGER",
+    "regiao_saude_nome": "VARCHAR",
+    "macrorregiao_saude_codigo": "INTEGER",
+    "macrorregiao_saude_nome": "VARCHAR",
+    "macrorregiao_interestadual_codigo": "INTEGER",
+    "macrorregiao_interestadual_nome": "VARCHAR",
+    "regiao_metropolitana_codigo": "INTEGER",
+    "regiao_metropolitana_nome": "VARCHAR",
+    "mesorregiao_pndr_codigo": "INTEGER",
+    "mesorregiao_pndr_nome": "VARCHAR",
+    "amazonia_legal": "BOOLEAN",
+    "semiarido": "BOOLEAN",
+    "pantanal": "BOOLEAN",
+    "quilombo_situacao_codigo": "SMALLINT",
+    "quilombo_situacao_nome": "VARCHAR",
+    "indigena_situacao_codigo": "SMALLINT",
+    "indigena_situacao_nome": "VARCHAR",
+    "favela": "BOOLEAN",
+    "fronteira_situacao_codigo": "SMALLINT",
+    "fronteira_situacao_nome": "VARCHAR",
+    "populacao_2022": "INTEGER",
+    "ignorado": "BOOLEAN",
+    "ivs_faixa_codigo": "SMALLINT",
+    "ivs_faixa_nome": "VARCHAR",
+    "idhm_faixa_codigo": "SMALLINT",
+    "idhm_faixa_nome": "VARCHAR"
+   }
+  },
+  {
+   "nome": "paises",
+   "caminho": "auxiliares/paises.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_paises.parquet",
+   "tamanho": 2963,
+   "sha256": "e6c8dd0130be4c5d6737a44ef69707a83c61db83d9e02f19b57b7f941ca6548b",
+   "linhas": 255,
+   "colunas": {
+    "codigo": "VARCHAR",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "raca_cor_racas",
+   "caminho": "auxiliares/raca_cor_racas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_raca_cor_racas.parquet",
+   "tamanho": 458,
+   "sha256": "f19f4bbd7c66ee7212bfdb428647f403e71e106c31fd8335290ddef3d3b94097",
+   "linhas": 6,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "sexo_sexos",
+   "caminho": "auxiliares/sexo_sexos.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_sexo_sexos.parquet",
+   "tamanho": 488,
+   "sha256": "435061a69b5af7159899887a30e68b93f7a4d01bf5f7ea2514b5199a5763f51d",
+   "linhas": 4,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "sinan_gestante",
+   "caminho": "auxiliares/sinan_gestante.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_sinan_gestante.parquet",
+   "tamanho": 510,
+   "sha256": "a7b8a49f60b720adc2db2016c3b7a98b3af985c2544931dd2704878bcd78a8aa",
+   "linhas": 8,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "sinan_sim_nao",
+   "caminho": "auxiliares/sinan_sim_nao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_sinan_sim_nao.parquet",
+   "tamanho": 417,
+   "sha256": "4b799e055f2601781ffc380cac5fc35f3e792bd0f15cf51648710ee795198600",
+   "linhas": 5,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_classificacao_final",
+   "caminho": "auxiliares/srag_classificacao_final.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_classificacao_final.parquet",
+   "tamanho": 671,
+   "sha256": "5689bea557bd549400efd0984d84eac2f85a5449d9db3c2cadb17fe07265fd9d",
+   "linhas": 8,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_cnes_casamento",
+   "caminho": "auxiliares/srag_cnes_casamento.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_cnes_casamento.parquet",
+   "tamanho": 712,
+   "sha256": "71398ad6e1039985db318c21f368993ffc310c1b6e2030eff3cb4c7a91bdbfc4",
+   "linhas": 6,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_contato_animais",
+   "caminho": "auxiliares/srag_contato_animais.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_contato_animais.parquet",
+   "tamanho": 480,
+   "sha256": "69b2739ef9aa84f926d0ec37e7e4fd6d038c5b6c503dd0492c3b4cd590438099",
+   "linhas": 6,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_criterio",
+   "caminho": "auxiliares/srag_criterio.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_criterio.parquet",
+   "tamanho": 484,
+   "sha256": "e6275dd562efc3ddfb7cbbc05e701eb56df891c3ec2152b6245287a422afa908",
+   "linhas": 7,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_definicao",
+   "caminho": "auxiliares/srag_definicao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_definicao.parquet",
+   "tamanho": 535,
+   "sha256": "5ff314394599ec333465d4dcd4b2086ceb5fc342ef41f80862cc65264c998598",
+   "linhas": 2,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_escolaridade",
+   "caminho": "auxiliares/srag_escolaridade.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_escolaridade.parquet",
+   "tamanho": 531,
+   "sha256": "f47c3099625e7a740cb6b6d9991dd27e5738941c3e70f70c7ec8640a296db32f",
+   "linhas": 8,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_etiologia",
+   "caminho": "auxiliares/srag_etiologia.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_etiologia.parquet",
+   "tamanho": 666,
+   "sha256": "5208f3d7d4621aa42f85370bef86b095f852ce4377135bb80f8763abe9a09510",
+   "linhas": 10,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_evolucao",
+   "caminho": "auxiliares/srag_evolucao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_evolucao.parquet",
+   "tamanho": 494,
+   "sha256": "53f9f4bb2eeec472c9ca3e534f64b9392fff4d7973e71c9b3de73fce00b1d6d1",
+   "linhas": 6,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_fabricante_covid",
+   "caminho": "auxiliares/srag_fabricante_covid.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_fabricante_covid.parquet",
+   "tamanho": 753,
+   "sha256": "648dac524dfe8ba3e2ddc17b4aca2e301c93031ce34065ca975f466264a8e1ec",
+   "linhas": 10,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_idade_faixas",
+   "caminho": "auxiliares/srag_idade_faixas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_idade_faixas.parquet",
+   "tamanho": 1434,
+   "sha256": "9d7c44da8d13a252e5a4ab19a813613974d81d8bc1a1ca20af49e9111bd1d284",
+   "linhas": 39,
+   "colunas": {
+    "esquema": "VARCHAR",
+    "ordem": "SMALLINT",
+    "faixa": "VARCHAR",
+    "minimo": "DOUBLE",
+    "maximo": "DOUBLE"
+   }
+  },
+  {
+   "nome": "srag_linhagem_influenza_b",
+   "caminho": "auxiliares/srag_linhagem_influenza_b.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_linhagem_influenza_b.parquet",
+   "tamanho": 479,
+   "sha256": "6e62d34c99e1a0cf274410e63b7bbfaf25b6d87ab35c01588af05ab4e111cdd0",
+   "linhas": 8,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_lista_agentes",
+   "caminho": "auxiliares/srag_lista_agentes.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_lista_agentes.parquet",
+   "tamanho": 625,
+   "sha256": "9a992bd7764d0c71b89e604c6cca17085c7e657481f95d625720c183c4987984",
+   "linhas": 12,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_lista_fatores_risco",
+   "caminho": "auxiliares/srag_lista_fatores_risco.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_lista_fatores_risco.parquet",
+   "tamanho": 634,
+   "sha256": "c4c9ca68708cf878a352ee6aebb01ea635e0c67958a1bd9751fe80fbc63a977c",
+   "linhas": 16,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_lista_sintomas",
+   "caminho": "auxiliares/srag_lista_sintomas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_lista_sintomas.parquet",
+   "tamanho": 639,
+   "sha256": "de34ad79c05aaf977088be7fe8cbac3c9d5a6aa3f1178f220082a65a046561ce",
+   "linhas": 15,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_raio_x",
+   "caminho": "auxiliares/srag_raio_x.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_raio_x.parquet",
+   "tamanho": 502,
+   "sha256": "5217319989dc9cb33bfc01163c327e105791946ab1480bce2085690716ffa4b0",
+   "linhas": 9,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_resultado_antigenico",
+   "caminho": "auxiliares/srag_resultado_antigenico.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_resultado_antigenico.parquet",
+   "tamanho": 508,
+   "sha256": "1c040934fb68a7d53774fb1db13dd04b8f5c7b16aecf97b9b8229c1d99f13433",
+   "linhas": 8,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_resultado_pcr",
+   "caminho": "auxiliares/srag_resultado_pcr.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_resultado_pcr.parquet",
+   "tamanho": 524,
+   "sha256": "6d51c83ae408fe5f1368c3920e8ce2512636ae307c05e88c941c42739027bd4f",
+   "linhas": 8,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_subtipo_influenza_a",
+   "caminho": "auxiliares/srag_subtipo_influenza_a.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_subtipo_influenza_a.parquet",
+   "tamanho": 508,
+   "sha256": "3b5ce131abcb14ab3afe33ef9ed351dd168a61a2f84d1a779deb99b4f1cb5892",
+   "linhas": 9,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_suporte_ventilatorio",
+   "caminho": "auxiliares/srag_suporte_ventilatorio.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_suporte_ventilatorio.parquet",
+   "tamanho": 472,
+   "sha256": "770131e506572a7225cb9047b9a37d59d20aef4e89d04f6cf1f678d8b5a6bea0",
+   "linhas": 6,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_tipo_amostra",
+   "caminho": "auxiliares/srag_tipo_amostra.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_tipo_amostra.parquet",
+   "tamanho": 526,
+   "sha256": "fde91b2a0278f07071e81c3fe1e0853e4d1a6f5ef91ff38cfa1cf072e9788ddc",
+   "linhas": 8,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_tipo_antiviral_gripe",
+   "caminho": "auxiliares/srag_tipo_antiviral_gripe.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_tipo_antiviral_gripe.parquet",
+   "tamanho": 456,
+   "sha256": "12d834043619c674d8eb536678d638355b1ef597657f30dab83851b234d3397b",
+   "linhas": 6,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_tipo_teste_antigenico",
+   "caminho": "auxiliares/srag_tipo_teste_antigenico.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_tipo_teste_antigenico.parquet",
+   "tamanho": 504,
+   "sha256": "2db0f2942b9743a7ca05335ec8ee22a7793e1c1711c7b378bdb3f2339c6f2299",
+   "linhas": 5,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_tipo_tratamento_covid",
+   "caminho": "auxiliares/srag_tipo_tratamento_covid.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_tipo_tratamento_covid.parquet",
+   "tamanho": 521,
+   "sha256": "63e0ff1a2fd716a412c323e73c7cd360f835ccf7a6e82f844558ba9e8f424bae",
+   "linhas": 7,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_tomografia",
+   "caminho": "auxiliares/srag_tomografia.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_tomografia.parquet",
+   "tamanho": 565,
+   "sha256": "ce00634a4612676670e7f1915573f642ec14e73ca4559173bd3767e852d66354",
+   "linhas": 9,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_ultima_dose",
+   "caminho": "auxiliares/srag_ultima_dose.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_ultima_dose.parquet",
+   "tamanho": 623,
+   "sha256": "3579d532118b9097dde4ab494fe2d4df9420008ea2562181fd4c1cf279f5c934",
+   "linhas": 10,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_variante_covid",
+   "caminho": "auxiliares/srag_variante_covid.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_variante_covid.parquet",
+   "tamanho": 482,
+   "sha256": "7fe666c3764d2f2dca437c03e0f485f8f5953cde43636c40d819da677e91aaad",
+   "linhas": 10,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "srag_zona",
+   "caminho": "auxiliares/srag_zona.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_srag_zona.parquet",
+   "tamanho": 446,
+   "sha256": "9738d3aa5461ce89669d834320095c6c2874d9bb91a05ba1e803e2113211545c",
+   "linhas": 6,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "uf_arquivo_unidades_federacao",
+   "caminho": "auxiliares/uf_arquivo_unidades_federacao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/srag-auxiliares/aux_uf_arquivo_unidades_federacao.parquet",
+   "tamanho": 1459,
+   "sha256": "8fab821477d4b30e7909474b66b5eec9f40a0b72c5f491080387ee2c1e8224d3",
+   "linhas": 28,
+   "colunas": {
+    "codigo": "VARCHAR",
+    "codigo_ibge": "SMALLINT",
+    "nome": "VARCHAR",
+    "regiao_codigo": "SMALLINT",
+    "regiao_nome": "VARCHAR"
+   }
+  }
+ ]
+}

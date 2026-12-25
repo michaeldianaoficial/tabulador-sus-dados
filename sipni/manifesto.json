@@ -1,0 +1,1116 @@
+{
+ "formato": 1,
+ "conjunto": "sipni",
+ "titulo": "SI-PNI: doses de vacina aplicadas",
+ "gerado_em": "2026-12-25T17:04:16-03:00",
+ "fonte": {
+  "acesso": "público",
+  "orgao": "Ministério da Saúde, OpenDataSUS",
+  "descricao": "\"Doses aplicadas pelo Programa Nacional de Imunizações (PNI)\" do OpenDataSUS (microdados da Rede Nacional de Dados em Saúde, RNDS), agregados; 2024 em diante.",
+  "portal": "https://dadosabertos.saude.gov.br/",
+  "privacidade": "Só contagens agregadas: sem identificador do paciente ou do documento, CPF, CNS, nome, data de nascimento, raça/cor, CEP nem lote da vacina.",
+  "aviso": "Derivação feita pelo Tabulador SUS a partir de dados de acesso público; não é publicação oficial do órgão de origem. O arquivo de origem é refeito toda semana (registros tardios e exclusões)."
+ },
+ "repositorio": "https://github.com/michaeldianaoficial/tabulador-sus-dados",
+ "particao": "caminho relativo ao armazém do Tabulador SUS (fatos/<tabela>/ano_arquivo=AAAA/<arquivo>.parquet)",
+ "tabelas": {
+  "sipni_doses": {
+   "rotulo": "Doses por mês, município, estabelecimento, sistema de origem, vacina, dose, estratégia, idade e sexo",
+   "colunas": {
+    "mes": "DATE",
+    "municipio": "INTEGER",
+    "cnes": "INTEGER",
+    "sistema_origem": "INTEGER",
+    "tipo_sistema": "SMALLINT",
+    "vacina": "SMALLINT",
+    "dose": "SMALLINT",
+    "estrategia": "SMALLINT",
+    "origem_registro": "SMALLINT",
+    "idade": "SMALLINT",
+    "sexo": "VARCHAR",
+    "doses": "INTEGER",
+    "doses_com_data_rnds": "INTEGER",
+    "dias_ate_rnds": "BIGINT",
+    "doses_rnds_1d": "INTEGER",
+    "doses_rnds_7d": "INTEGER",
+    "doses_registro_tardio": "INTEGER",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  },
+  "sipni_doses_residencia": {
+   "rotulo": "Doses por mês, município de residência e município do estabelecimento",
+   "colunas": {
+    "mes": "DATE",
+    "municipio_residencia": "INTEGER",
+    "municipio": "INTEGER",
+    "vacina": "SMALLINT",
+    "dose": "SMALLINT",
+    "idade": "SMALLINT",
+    "tipo_sistema": "SMALLINT",
+    "doses": "INTEGER",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  },
+  "sipni_perfil_cnes": {
+   "rotulo": "Perfil de registro de cada estabelecimento por mês (sistema usado)",
+   "colunas": {
+    "mes": "DATE",
+    "municipio": "INTEGER",
+    "cnes": "INTEGER",
+    "doses": "INTEGER",
+    "doses_pec_conectado": "INTEGER",
+    "doses_via_sisab": "INTEGER",
+    "doses_sipni": "INTEGER",
+    "doses_outros_sistemas": "INTEGER",
+    "instalacoes": "SMALLINT",
+    "tipo_predominante": "SMALLINT",
+    "tipos": "SMALLINT",
+    "tipos_qualquer": "SMALLINT",
+    "perfil": "SMALLINT",
+    "pec_desde": "DATE",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  },
+  "sipni_perfil_municipio": {
+   "rotulo": "Perfil de registro de cada município por mês (sistema usado)",
+   "colunas": {
+    "mes": "DATE",
+    "municipio": "INTEGER",
+    "doses": "INTEGER",
+    "doses_pec_conectado": "INTEGER",
+    "doses_via_sisab": "INTEGER",
+    "doses_sipni": "INTEGER",
+    "doses_outros_sistemas": "INTEGER",
+    "instalacoes": "SMALLINT",
+    "estabelecimentos": "INTEGER",
+    "estabelecimentos_pec_conectado": "INTEGER",
+    "tipo_predominante": "SMALLINT",
+    "tipos": "SMALLINT",
+    "tipos_qualquer": "SMALLINT",
+    "perfil": "SMALLINT",
+    "pec_desde": "DATE",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  }
+ },
+ "arquivos": [
+  {
+   "tabela": "sipni_doses",
+   "ano": "2024",
+   "chave": "2024-01",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2024/2024-01.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_2024-01.parquet",
+   "tamanho": 21442646,
+   "sha256": "46e69b007a528af674feeb6d46cfca189ac01a0ce7ea44d4ea08e01f9a1eddb2",
+   "linhas": 4889999
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2024",
+   "chave": "2024-02",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2024/2024-02.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_2024-02.parquet",
+   "tamanho": 19286014,
+   "sha256": "3136203eccc6d1f17298dfb24d86e0d729da8d77899c752ac1b8f9d8ae8027f7",
+   "linhas": 4494062
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2024",
+   "chave": "2024-03",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2024/2024-03.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_2024-03.parquet",
+   "tamanho": 22917596,
+   "sha256": "1e20ab8a3904ead4c5495c9d667e0547ed88af8f4f4faee49eb653ed110af9d8",
+   "linhas": 5328660
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2024",
+   "chave": "2024-04",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2024/2024-04.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_2024-04.parquet",
+   "tamanho": 31971018,
+   "sha256": "e6f57b534cea1da55dc01bc27c86114732f8aab94b40c393e48a88eb06efc006",
+   "linhas": 6657693
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2024",
+   "chave": "2024-05",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2024/2024-05.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_2024-05.parquet",
+   "tamanho": 27217436,
+   "sha256": "99661186272f73ee32a646585f3dd36ccbff062c459d2d28f4a3f3a3a3a74e16",
+   "linhas": 5918905
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2024",
+   "chave": "2024-06",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2024/2024-06.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_2024-06.parquet",
+   "tamanho": 28867133,
+   "sha256": "166843c61474c19750a97380be00e2047b0a92def984168d961b979ac86548b1",
+   "linhas": 6244951
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2024",
+   "chave": "2024-07",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2024/2024-07.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_2024-07.parquet",
+   "tamanho": 23300429,
+   "sha256": "a078db5c365fe450ac0a52b8e2bc5877c5db83ab13b64ec94ea721a7390ba686",
+   "linhas": 5287930
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2024",
+   "chave": "2024-08",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2024/2024-08.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_2024-08.parquet",
+   "tamanho": 20686631,
+   "sha256": "fbfbf38fa2017bf4a222a10237df02f1ae99d4ec6c4642fd9a3e21c22341493b",
+   "linhas": 4772823
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2024",
+   "chave": "2024-09",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2024/2024-09.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_2024-09.parquet",
+   "tamanho": 19758962,
+   "sha256": "97b842030644521844c0be3e9c7385a8b0c082c466772e93faed152f110c82e7",
+   "linhas": 4584967
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2024",
+   "chave": "2024-10",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2024/2024-10.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_2024-10.parquet",
+   "tamanho": 18414117,
+   "sha256": "9f518c0b17d5dc3f388dd2732e8a6e9d1008f195f8574507d63669433ab42a8d",
+   "linhas": 4288058
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2024",
+   "chave": "2024-11",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2024/2024-11.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_2024-11.parquet",
+   "tamanho": 18965825,
+   "sha256": "d01b71e241137c82425d892f70bafecc5639ea87954576b5be39d68441eab724",
+   "linhas": 4358658
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2024",
+   "chave": "2024-12",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2024/2024-12.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_2024-12.parquet",
+   "tamanho": 15292422,
+   "sha256": "1ec7cdd1d06bc3335946821b27efdb06eb247a33f1cc1dee0d78cac9f7e12a7f",
+   "linhas": 3517528
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2025",
+   "chave": "2025-01",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2025/2025-01.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_2025-01.parquet",
+   "tamanho": 20536421,
+   "sha256": "893f47d5c4bfef2674c1ca50a24f5651307e3bdb7f46dbc1b506fcfb09c5f655",
+   "linhas": 4655392
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2025",
+   "chave": "2025-02",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2025/2025-02.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_2025-02.parquet",
+   "tamanho": 17727090,
+   "sha256": "4ec99d3518bcfa21ecd8c2a08f676fd469ab750f60f93882d240c64367608a8e",
+   "linhas": 4240858
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2025",
+   "chave": "2025-03",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2025/2025-03.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_2025-03.parquet",
+   "tamanho": 18464693,
+   "sha256": "e315ab171b0b9c1f0110345783d6d06cb96514ace4fcb246a6c051f85ef743a8",
+   "linhas": 4318238
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2025",
+   "chave": "2025-04",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2025/2025-04.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_2025-04.parquet",
+   "tamanho": 31467042,
+   "sha256": "bd52cd3822dae4f765913e2982619dc0f72899cced4ac61396018875522bf111",
+   "linhas": 6892545
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2025",
+   "chave": "2025-05",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2025/2025-05.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_2025-05.parquet",
+   "tamanho": 35748113,
+   "sha256": "a8d2071ac5ce1a20cb20d3662897c6b21571ae62cf8887a44d8d22c7295e03df",
+   "linhas": 7830013
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2025",
+   "chave": "2025-06",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2025/2025-06.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_2025-06.parquet",
+   "tamanho": 27619293,
+   "sha256": "dc9197a3f9383fc9387bf5b17a889a6172ab095393166dc4420f4ac7d75b2fab",
+   "linhas": 6431416
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2025",
+   "chave": "2025-07",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2025/2025-07.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_2025-07.parquet",
+   "tamanho": 25068294,
+   "sha256": "ebc0f65b6c3346eb92aeb01e9c02e278554e602afde83262558b5eb156a487ab",
+   "linhas": 5930033
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2025",
+   "chave": "2025-08",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2025/2025-08.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_2025-08.parquet",
+   "tamanho": 21258850,
+   "sha256": "465403ed7deeaf361731d1bc1f63796f0dfac50758c0b51481d423665b06ac69",
+   "linhas": 5104335
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2025",
+   "chave": "2025-09",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2025/2025-09.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_2025-09.parquet",
+   "tamanho": 22082964,
+   "sha256": "b50e32e42382d1abf21755731567af2462f0532b20090a1639b16a9fa8cbe9d5",
+   "linhas": 5222333
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2025",
+   "chave": "2025-10",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2025/2025-10.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_2025-10.parquet",
+   "tamanho": 20116268,
+   "sha256": "674ed35c79fa50525e098fdb8ed90c9be40429e4e82268e38ff3cb1f5abc0ca2",
+   "linhas": 4856538
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2025",
+   "chave": "2025-11",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2025/2025-11.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_2025-11.parquet",
+   "tamanho": 18989948,
+   "sha256": "d223458088c821a212a31b1fb17c74bb657af8bd17c4a0157c9f073387620bd1",
+   "linhas": 4794603
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2025",
+   "chave": "2025-12",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2025/2025-12.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_2025-12.parquet",
+   "tamanho": 17206927,
+   "sha256": "069367857fd69547a18c92f819096f7904b455c2a05269f1718b68de6a4210b8",
+   "linhas": 4278346
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2026",
+   "chave": "2026-01",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2026/2026-01.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_2026-01.parquet",
+   "tamanho": 21134770,
+   "sha256": "683e5deca2c6073fe8d3b09e17d329fc9519fb831c7d7f07f9cb93567423b92c",
+   "linhas": 5008155
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2026",
+   "chave": "2026-02",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2026/2026-02.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_2026-02.parquet",
+   "tamanho": 17867119,
+   "sha256": "87eb07448d729050de8080cc17f18aa5fa31dbb0d4b961b6c1426cf443e261d7",
+   "linhas": 4279139
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2026",
+   "chave": "2026-03",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2026/2026-03.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_2026-03.parquet",
+   "tamanho": 25422549,
+   "sha256": "eb5641280e0965824a8905e2c65335959c4337fd7c369ec6fda88c84256079d6",
+   "linhas": 6198104
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2026",
+   "chave": "2026-04",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2026/2026-04.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_2026-04.parquet",
+   "tamanho": 32219095,
+   "sha256": "99513611358ec774cff6f203613e4cf592070131e54e939d67952d16d34b7f3e",
+   "linhas": 7340411
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2026",
+   "chave": "2026-05",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2026/2026-05.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_2026-05.parquet",
+   "tamanho": 29793299,
+   "sha256": "a4cae1dc882ebc6105295d8acae461017aeaec9a69d9fb1a2a64821cf8b4d621",
+   "linhas": 7201961
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2026",
+   "chave": "2026-06",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2026/2026-06.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_2026-06.parquet",
+   "tamanho": 24212911,
+   "sha256": "5240633fcb09f54d2e99629dab505104aff0b090f3b9931165ba23f5b19e42dd",
+   "linhas": 6191160
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2026",
+   "chave": "2026-07",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2026/2026-07.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_2026-07.parquet",
+   "tamanho": 23210228,
+   "sha256": "f12b85774a528d4b3bb4d136d983e55b2a14a6f800a44cef6dfbe88ec2585de3",
+   "linhas": 6013047
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2026",
+   "chave": "2026-08",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2026/2026-08.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_2026-08.parquet",
+   "tamanho": 24774254,
+   "sha256": "9c3b969016e494e954af4b9e95598d22d3e2db9eacd9a4af0b0a4bddadd87ead",
+   "linhas": 6252776
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2026",
+   "chave": "2026-09",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2026/2026-09.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_2026-09.parquet",
+   "tamanho": 19493859,
+   "sha256": "87f8fdc24e6234833d7bf18bdb035c74558c1bde48d46a4de7af1b0f41eacc57",
+   "linhas": 5330080
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2026",
+   "chave": "2026-10",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2026/2026-10.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_2026-10.parquet",
+   "tamanho": 18681600,
+   "sha256": "3102577d09eaa6a2a98528440243a970972586c380ed49aee51438093eec07ba",
+   "linhas": 5186218
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2026",
+   "chave": "2026-11",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2026/2026-11.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_2026-11.parquet",
+   "tamanho": 19174304,
+   "sha256": "8bf10464ffa06353783fb4e5538903e13d90195c89fc32888974a46edae88a92",
+   "linhas": 5464089
+  },
+  {
+   "tabela": "sipni_doses",
+   "ano": "2026",
+   "chave": "2026-12",
+   "caminho": "fatos/sipni_doses/ano_arquivo=2026/2026-12.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_2026-12.parquet",
+   "tamanho": 12499176,
+   "sha256": "ebbe572e35668a201ba2888e243faafce45cdf151566ab4591862112e47cf475",
+   "linhas": 3866311
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2024",
+   "chave": "2024-01",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2024/2024-01.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_residencia_2024-01.parquet",
+   "tamanho": 5776682,
+   "sha256": "f5a6bd085eb0144d2ab434190486bbc3a2223e9fd1e14a5604aba760991a7a52",
+   "linhas": 2427646
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2024",
+   "chave": "2024-02",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2024/2024-02.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_residencia_2024-02.parquet",
+   "tamanho": 5360785,
+   "sha256": "1e9a9fe3dee77d0fbc9889e2a0295c5a71f8f18d67253e02df7f7e413d18cf60",
+   "linhas": 2251205
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2024",
+   "chave": "2024-03",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2024/2024-03.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_residencia_2024-03.parquet",
+   "tamanho": 6454796,
+   "sha256": "b72cf8014114967a25258053297c93e83c81f6ea6a41ef0d5535067c420d9723",
+   "linhas": 2707159
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2024",
+   "chave": "2024-04",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2024/2024-04.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_residencia_2024-04.parquet",
+   "tamanho": 9342118,
+   "sha256": "714879f2bd9d003fb211c22f622ce976e57e16953ade16e2cbe90442c7b2f810",
+   "linhas": 3958489
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2024",
+   "chave": "2024-05",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2024/2024-05.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_residencia_2024-05.parquet",
+   "tamanho": 7995573,
+   "sha256": "4a911f8a256f30ba3eb8cf748c487b7d4d76f9358a1016e4a0a8e5590ddeb1c6",
+   "linhas": 3382987
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2024",
+   "chave": "2024-06",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2024/2024-06.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_residencia_2024-06.parquet",
+   "tamanho": 8043657,
+   "sha256": "e420eadb5cc23da41c4b0d0e4436dfdee2f538e697ad5f8e5c34e82d497cbb2f",
+   "linhas": 3364282
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2024",
+   "chave": "2024-07",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2024/2024-07.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_residencia_2024-07.parquet",
+   "tamanho": 6300440,
+   "sha256": "bdd1d904010f634c40050c64f0a5170572c90eefc271a5794d0d682a687f97f1",
+   "linhas": 2659809
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2024",
+   "chave": "2024-08",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2024/2024-08.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_residencia_2024-08.parquet",
+   "tamanho": 5732620,
+   "sha256": "635c3f69d6d8d0c95c5d44a43efbb8e618f87e591daa55eb11503091ae193bec",
+   "linhas": 2409954
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2024",
+   "chave": "2024-09",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2024/2024-09.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_residencia_2024-09.parquet",
+   "tamanho": 5566445,
+   "sha256": "5a55798890a22a701175819ec95ce523b785019391ec697d32c6ecff08912f3a",
+   "linhas": 2339641
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2024",
+   "chave": "2024-10",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2024/2024-10.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_residencia_2024-10.parquet",
+   "tamanho": 5165424,
+   "sha256": "aa6f85141ef8c0a805438cc21b4e88896dfb794ba031ec5a93006477c716b12d",
+   "linhas": 2169467
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2024",
+   "chave": "2024-11",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2024/2024-11.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_residencia_2024-11.parquet",
+   "tamanho": 5343702,
+   "sha256": "c1889f1fae64b65d803209f729ba90fefcca0661721c065f59ac3d24733c8ff9",
+   "linhas": 2218930
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2024",
+   "chave": "2024-12",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2024/2024-12.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_doses_residencia_2024-12.parquet",
+   "tamanho": 4249848,
+   "sha256": "93bc6919d8f3a6df90b36c03d1b2671802448c84d6fb05f8be48e156143ad7fe",
+   "linhas": 1768951
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2025",
+   "chave": "2025-01",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2025/2025-01.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_residencia_2025-01.parquet",
+   "tamanho": 5720764,
+   "sha256": "653e346dec8ed68409100bff4a798d38011a7bf772811922ac927fc2449f272a",
+   "linhas": 2392257
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2025",
+   "chave": "2025-02",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2025/2025-02.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_residencia_2025-02.parquet",
+   "tamanho": 5261029,
+   "sha256": "cfd5ef3bf308da93134f539c072680779de547ab73aa10a0f3d459b84639d18e",
+   "linhas": 2197980
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2025",
+   "chave": "2025-03",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2025/2025-03.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_residencia_2025-03.parquet",
+   "tamanho": 5286774,
+   "sha256": "06d556f7bf28aa7c94a9254d7469b2e154c570080f826ee789cae014e8a0a4d6",
+   "linhas": 2230549
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2025",
+   "chave": "2025-04",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2025/2025-04.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_residencia_2025-04.parquet",
+   "tamanho": 9003859,
+   "sha256": "96a820682272aa3547395ed0954c57a69fadb799b46f73249f77d0f91d42b458",
+   "linhas": 3822697
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2025",
+   "chave": "2025-05",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2025/2025-05.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_residencia_2025-05.parquet",
+   "tamanho": 10537465,
+   "sha256": "2bd8642a52bac20c7acf406352ca68ad9b73ebefa1c4fbe7d8d5eacadef6166f",
+   "linhas": 4510775
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2025",
+   "chave": "2025-06",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2025/2025-06.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_residencia_2025-06.parquet",
+   "tamanho": 8040672,
+   "sha256": "dfaf902e5ef28cb338c6d747dcdf8ed2cf06a08f02a2528db3198e4077d5425f",
+   "linhas": 3445338
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2025",
+   "chave": "2025-07",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2025/2025-07.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_residencia_2025-07.parquet",
+   "tamanho": 6832409,
+   "sha256": "75a289d2e742895207ad7f1ff12b191322110da318c6b204ee6dbb2f1690a641",
+   "linhas": 2932796
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2025",
+   "chave": "2025-08",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2025/2025-08.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_residencia_2025-08.parquet",
+   "tamanho": 5669666,
+   "sha256": "bd26ad997251a2e6f70b0554319dba73ff5d30d76e5d8205610ab7b0194f850d",
+   "linhas": 2437849
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2025",
+   "chave": "2025-09",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2025/2025-09.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_residencia_2025-09.parquet",
+   "tamanho": 5884092,
+   "sha256": "33ce2f281adc815f3e1891199ba4b7749a9cb6894e869fc68767d686aec8d09c",
+   "linhas": 2518072
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2025",
+   "chave": "2025-10",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2025/2025-10.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_residencia_2025-10.parquet",
+   "tamanho": 5554804,
+   "sha256": "78f97a52a476eaf6331390708c64b801e9bb2e26538fd2b7c0809f110a98de5f",
+   "linhas": 2350408
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2025",
+   "chave": "2025-11",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2025/2025-11.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_residencia_2025-11.parquet",
+   "tamanho": 5551014,
+   "sha256": "3d221308b61dcddd8624618a12e3c0568f70b55dddfd6c5c060461d283110707",
+   "linhas": 2372387
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2025",
+   "chave": "2025-12",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2025/2025-12.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_doses_residencia_2025-12.parquet",
+   "tamanho": 5012423,
+   "sha256": "93c02ad8d2474503371866a1833975ed8fdb33c843b06bf489263b27a48da8d1",
+   "linhas": 2109046
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2026",
+   "chave": "2026-01",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2026/2026-01.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_residencia_2026-01.parquet",
+   "tamanho": 5768610,
+   "sha256": "2cc773fad41268096959e6c331e84ce26fb199ff735515b4981d092167d562f4",
+   "linhas": 2469553
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2026",
+   "chave": "2026-02",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2026/2026-02.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_residencia_2026-02.parquet",
+   "tamanho": 5040161,
+   "sha256": "8762a51b1e9079aed18b5e5ee0de7057fca5a57c5c57f068cb72d71d9ecdf283",
+   "linhas": 2121819
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2026",
+   "chave": "2026-03",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2026/2026-03.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_residencia_2026-03.parquet",
+   "tamanho": 7228305,
+   "sha256": "f32a3865dfe37cdb60c7db08fc61d730f0b4a767998558f1ea48943a71cd1bc3",
+   "linhas": 3079197
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2026",
+   "chave": "2026-04",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2026/2026-04.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_residencia_2026-04.parquet",
+   "tamanho": 9184991,
+   "sha256": "ae5896e2749bebe1566ed9abead31c452711123a7bf5ac41615b4f7f4b823196",
+   "linhas": 3981522
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2026",
+   "chave": "2026-05",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2026/2026-05.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_residencia_2026-05.parquet",
+   "tamanho": 8657233,
+   "sha256": "c7bea53eca77ad7b1ec32cd823eaeee28052f14a90d485b20331987e001ed1c1",
+   "linhas": 3732031
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2026",
+   "chave": "2026-06",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2026/2026-06.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_residencia_2026-06.parquet",
+   "tamanho": 7319627,
+   "sha256": "d9cfc85ee4720f049a91ac5e63d0d472aa160d52652dbd9d97784cd23e1bc922",
+   "linhas": 3123257
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2026",
+   "chave": "2026-07",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2026/2026-07.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_residencia_2026-07.parquet",
+   "tamanho": 6798726,
+   "sha256": "9b85a262ac9e0ec03241c799e56baeba36ab20bd091552d2da28b1e1e00abbae",
+   "linhas": 2921519
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2026",
+   "chave": "2026-08",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2026/2026-08.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_residencia_2026-08.parquet",
+   "tamanho": 7037329,
+   "sha256": "366bc265fb36c3641759352457a67a10f9a4051d8b71424ef9a2c93b049029f9",
+   "linhas": 3023771
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2026",
+   "chave": "2026-09",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2026/2026-09.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_residencia_2026-09.parquet",
+   "tamanho": 5938883,
+   "sha256": "316a18769cbaa16e3735bbbd236338d0d37863151a4a3e999bb7d65ef6a9737b",
+   "linhas": 2542460
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2026",
+   "chave": "2026-10",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2026/2026-10.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_residencia_2026-10.parquet",
+   "tamanho": 5738398,
+   "sha256": "28235c0c0360aa7ad5dc53c646ac5256850078cee724704432bc84c6798d3106",
+   "linhas": 2442519
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2026",
+   "chave": "2026-11",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2026/2026-11.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_residencia_2026-11.parquet",
+   "tamanho": 6175581,
+   "sha256": "445761910b0485a26249a596e2dbad7c073574b05348ffde735d6269876310a7",
+   "linhas": 2626827
+  },
+  {
+   "tabela": "sipni_doses_residencia",
+   "ano": "2026",
+   "chave": "2026-12",
+   "caminho": "fatos/sipni_doses_residencia/ano_arquivo=2026/2026-12.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_doses_residencia_2026-12.parquet",
+   "tamanho": 4333655,
+   "sha256": "dd4380763efcad97e5d3d546c5e69679330ec9d3874db39d63b7196bb877efe5",
+   "linhas": 1832615
+  },
+  {
+   "tabela": "sipni_perfil_cnes",
+   "ano": "2024",
+   "chave": "perfil",
+   "caminho": "fatos/sipni_perfil_cnes/ano_arquivo=2024/perfil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_perfil_cnes_2024_perfil.parquet",
+   "tamanho": 3265480,
+   "sha256": "19107c09f07d18349288a0eb647dbf766026b2bf96fda942c83de23465dd4bd2",
+   "linhas": 525989
+  },
+  {
+   "tabela": "sipni_perfil_cnes",
+   "ano": "2025",
+   "chave": "perfil",
+   "caminho": "fatos/sipni_perfil_cnes/ano_arquivo=2025/perfil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_perfil_cnes_2025_perfil.parquet",
+   "tamanho": 3124785,
+   "sha256": "934acbd3cf22c8f322deaf69dab9ac73ffc7203bef8dd2778db8033d6a6ed3ca",
+   "linhas": 532453
+  },
+  {
+   "tabela": "sipni_perfil_cnes",
+   "ano": "2026",
+   "chave": "perfil",
+   "caminho": "fatos/sipni_perfil_cnes/ano_arquivo=2026/perfil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_perfil_cnes_2026_perfil.parquet",
+   "tamanho": 3008465,
+   "sha256": "2ff8309931779c852ff4ef2659e469876f42b8c89aff2d6a2fd3fb3723e1f62b",
+   "linhas": 537037
+  },
+  {
+   "tabela": "sipni_perfil_municipio",
+   "ano": "2024",
+   "chave": "perfil",
+   "caminho": "fatos/sipni_perfil_municipio/ano_arquivo=2024/perfil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2024/sipni_perfil_municipio_2024_perfil.parquet",
+   "tamanho": 651567,
+   "sha256": "6b3431004b7c4603101790babcd8dc4831a712e723d662e2f19bc41f19d11f45",
+   "linhas": 66840
+  },
+  {
+   "tabela": "sipni_perfil_municipio",
+   "ano": "2025",
+   "chave": "perfil",
+   "caminho": "fatos/sipni_perfil_municipio/ano_arquivo=2025/perfil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2025/sipni_perfil_municipio_2025_perfil.parquet",
+   "tamanho": 632753,
+   "sha256": "da12b2cd12f606e7a510bbcbd2a56a08803835bfa30618a58084eb602d8a9572",
+   "linhas": 66827
+  },
+  {
+   "tabela": "sipni_perfil_municipio",
+   "ano": "2026",
+   "chave": "perfil",
+   "caminho": "fatos/sipni_perfil_municipio/ano_arquivo=2026/perfil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-2026/sipni_perfil_municipio_2026_perfil.parquet",
+   "tamanho": 612298,
+   "sha256": "d71ece989dab5551321df86b928e3a7303f46890baecf7aa2aaa51b83eb1c53f",
+   "linhas": 66799
+  }
+ ],
+ "auxiliares": [
+  {
+   "nome": "idade_anos_faixas",
+   "caminho": "auxiliares/idade_anos_faixas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_idade_anos_faixas.parquet",
+   "tamanho": 1373,
+   "sha256": "f445e3626f09503adff46fe2b5b13ecff32fc8c93873f49223a5a4c5f651843b",
+   "linhas": 53,
+   "colunas": {
+    "esquema": "VARCHAR",
+    "ordem": "SMALLINT",
+    "faixa": "VARCHAR",
+    "idade_min": "DOUBLE",
+    "idade_max": "DOUBLE"
+   }
+  },
+  {
+   "nome": "munic_res_municipios",
+   "caminho": "auxiliares/munic_res_municipios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_munic_res_municipios.parquet",
+   "tamanho": 136304,
+   "sha256": "d1b1c789f505635cae6f2d0648e2ff66c0a55b8dba24aae5678774f0c37c7cf9",
+   "linhas": 6200,
+   "colunas": {
+    "codigo": "INTEGER",
+    "nome": "VARCHAR",
+    "uf_codigo": "SMALLINT",
+    "uf_sigla": "VARCHAR",
+    "uf_nome": "VARCHAR",
+    "regiao_codigo": "SMALLINT",
+    "regiao_nome": "VARCHAR",
+    "capital": "BOOLEAN",
+    "regiao_saude_codigo": "INTEGER",
+    "regiao_saude_nome": "VARCHAR",
+    "macrorregiao_saude_codigo": "INTEGER",
+    "macrorregiao_saude_nome": "VARCHAR",
+    "macrorregiao_interestadual_codigo": "INTEGER",
+    "macrorregiao_interestadual_nome": "VARCHAR",
+    "regiao_metropolitana_codigo": "INTEGER",
+    "regiao_metropolitana_nome": "VARCHAR",
+    "mesorregiao_pndr_codigo": "INTEGER",
+    "mesorregiao_pndr_nome": "VARCHAR",
+    "amazonia_legal": "BOOLEAN",
+    "semiarido": "BOOLEAN",
+    "pantanal": "BOOLEAN",
+    "quilombo_situacao_codigo": "SMALLINT",
+    "quilombo_situacao_nome": "VARCHAR",
+    "indigena_situacao_codigo": "SMALLINT",
+    "indigena_situacao_nome": "VARCHAR",
+    "favela": "BOOLEAN",
+    "fronteira_situacao_codigo": "SMALLINT",
+    "fronteira_situacao_nome": "VARCHAR",
+    "populacao_2022": "INTEGER",
+    "ignorado": "BOOLEAN",
+    "ivs_faixa_codigo": "SMALLINT",
+    "ivs_faixa_nome": "VARCHAR",
+    "idhm_faixa_codigo": "SMALLINT",
+    "idhm_faixa_nome": "VARCHAR"
+   }
+  },
+  {
+   "nome": "sexo_sexos",
+   "caminho": "auxiliares/sexo_sexos.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_sexo_sexos.parquet",
+   "tamanho": 488,
+   "sha256": "435061a69b5af7159899887a30e68b93f7a4d01bf5f7ea2514b5199a5763f51d",
+   "linhas": 4,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "sinan_sim_nao",
+   "caminho": "auxiliares/sinan_sim_nao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_sinan_sim_nao.parquet",
+   "tamanho": 417,
+   "sha256": "4b799e055f2601781ffc380cac5fc35f3e792bd0f15cf51648710ee795198600",
+   "linhas": 5,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "sipni_doses",
+   "caminho": "auxiliares/sipni_doses.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_sipni_doses.parquet",
+   "tamanho": 1532,
+   "sha256": "16b5b3db27bdc52e5625e9f331a80e9895f2a07ae357633da6564a5af2dc3c67",
+   "linhas": 82,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR",
+    "grupo": "VARCHAR"
+   }
+  },
+  {
+   "nome": "sipni_estrategias",
+   "caminho": "auxiliares/sipni_estrategias.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_sipni_estrategias.parquet",
+   "tamanho": 615,
+   "sha256": "ac03a92f08ba365efdc491c34674924bc4e5071b4051343aab1f97bcc0b94ba8",
+   "linhas": 16,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "sipni_faixas_vacinacao",
+   "caminho": "auxiliares/sipni_faixas_vacinacao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_sipni_faixas_vacinacao.parquet",
+   "tamanho": 1130,
+   "sha256": "433339053720339e2de03566ab2414bbec4901f68093350eba130ced476f4250",
+   "linhas": 11,
+   "colunas": {
+    "esquema": "VARCHAR",
+    "ordem": "SMALLINT",
+    "faixa": "VARCHAR",
+    "minimo": "DOUBLE",
+    "maximo": "DOUBLE"
+   }
+  },
+  {
+   "nome": "sipni_fora_residencia",
+   "caminho": "auxiliares/sipni_fora_residencia.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_sipni_fora_residencia.parquet",
+   "tamanho": 384,
+   "sha256": "37945a19493774fab210ae87c67c1bebf977c10c2a0f05d4494eb0a0010c9dea",
+   "linhas": 3,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "sipni_naturezas_cnes",
+   "caminho": "auxiliares/sipni_naturezas_cnes.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_sipni_naturezas_cnes.parquet",
+   "tamanho": 559,
+   "sha256": "738de000960c4774df10681f75159aea54bed95917108fcebc610600978fdb94",
+   "linhas": 5,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "sipni_origens_registro",
+   "caminho": "auxiliares/sipni_origens_registro.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_sipni_origens_registro.parquet",
+   "tamanho": 543,
+   "sha256": "db108429b65fe1a4d2201578bc83c8d58fd3fa520fe70f5f68465a83e536e06b",
+   "linhas": 4,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "sipni_perfis",
+   "caminho": "auxiliares/sipni_perfis.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_sipni_perfis.parquet",
+   "tamanho": 688,
+   "sha256": "10338c7e9b10f8a72eddfd35b530d479dcfdf713c60f2d70a68623180fdb9c1f",
+   "linhas": 9,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "sipni_sistemas",
+   "caminho": "auxiliares/sipni_sistemas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_sipni_sistemas.parquet",
+   "tamanho": 80166,
+   "sha256": "30305607d098c8657e4bdc7b81436bfaed09d0ab60f92f2f62ec1a344df879b3",
+   "linhas": 10312,
+   "colunas": {
+    "codigo": "INTEGER",
+    "nome_informado": "VARCHAR",
+    "sistema": "VARCHAR",
+    "natureza": "VARCHAR",
+    "tipo_codigo": "SMALLINT",
+    "tipo": "VARCHAR",
+    "usuario_codigo": "SMALLINT",
+    "usuario": "VARCHAR",
+    "percentual_usuario": "DOUBLE",
+    "doses": "BIGINT"
+   }
+  },
+  {
+   "nome": "sipni_tipos_sistema",
+   "caminho": "auxiliares/sipni_tipos_sistema.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_sipni_tipos_sistema.parquet",
+   "tamanho": 640,
+   "sha256": "47283ce8110b7b601dbbc593af99b3119b2afa14a7deb1b831f91a63f3e1b209",
+   "linhas": 5,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "sipni_vacinas",
+   "caminho": "auxiliares/sipni_vacinas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_sipni_vacinas.parquet",
+   "tamanho": 3772,
+   "sha256": "ceacf8e1cd893e28d09846213c9f5f7ce276d05bd3294998fe156eb0d27b0437",
+   "linhas": 117,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "sigla": "VARCHAR",
+    "descricao": "VARCHAR",
+    "grupo": "VARCHAR"
+   }
+  },
+  {
+   "nome": "uf_arquivo_unidades_federacao",
+   "caminho": "auxiliares/uf_arquivo_unidades_federacao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sipni-auxiliares/aux_uf_arquivo_unidades_federacao.parquet",
+   "tamanho": 1459,
+   "sha256": "8fab821477d4b30e7909474b66b5eec9f40a0b72c5f491080387ee2c1e8224d3",
+   "linhas": 28,
+   "colunas": {
+    "codigo": "VARCHAR",
+    "codigo_ibge": "SMALLINT",
+    "nome": "VARCHAR",
+    "regiao_codigo": "SMALLINT",
+    "regiao_nome": "VARCHAR"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2173 @@
+{
+ "formato": 1,
+ "conjunto": "entes",
+ "titulo": "Painel dos entes (municípios e Estados)",
+ "gerado_em": "2026-12-25T16:57:23-03:00",
+ "fonte": {
+  "acesso": "público",
+  "orgao": "vários (ver a coluna fonte de entes_variaveis)",
+  "descricao": "Variáveis externas dos entes, todas de acesso público: PIB dos municípios (IBGE), receitas declaradas ao Siconfi (Tesouro Nacional) e ao SIOPS, repasses fundo a fundo e emendas (Fundo Nacional de Saúde e Portal da Transparência), CAPAG (Tesouro Transparente), MUNIC e ESTADIC (IBGE), Mais Médicos (dados abertos do Ministério da Saúde), beneficiários de planos (ANS) e indicadores calculados com o CNES, a RAIS, o SIOPS e o e-Gestor APS.",
+  "aviso": "Derivação feita pelo Tabulador SUS a partir de dados de acesso público; não é publicação oficial do órgão de origem. Valores marcados como provisórios mudam; receitas com erro de declaração vêm corrigidas, com o valor declarado e o código da correção ao lado."
+ },
+ "repositorio": "https://github.com/michaeldianaoficial/tabulador-sus-dados",
+ "particao": "caminho relativo ao armazém do Tabulador SUS (fatos/<tabela>/ano_arquivo=AAAA/<arquivo>.parquet)",
+ "tabelas": {
+  "entes_municipio_ano": {
+   "rotulo": "Variáveis por município e ano (formato longo)",
+   "colunas": {
+    "municipio": "INTEGER",
+    "variavel": "VARCHAR",
+    "valor": "DOUBLE",
+    "provisorio": "BOOLEAN",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  },
+  "entes_municipio_mes": {
+   "rotulo": "Variáveis por município e mês (formato longo)",
+   "colunas": {
+    "municipio": "INTEGER",
+    "mes": "DATE",
+    "variavel": "VARCHAR",
+    "valor": "DOUBLE",
+    "provisorio": "BOOLEAN",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  },
+  "entes_uf_ano": {
+   "rotulo": "Variáveis por Estado (UF) e ano (formato longo)",
+   "colunas": {
+    "uf": "SMALLINT",
+    "variavel": "VARCHAR",
+    "valor": "DOUBLE",
+    "provisorio": "BOOLEAN",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  }
+ },
+ "arquivos": [
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2002",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2002/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2002/entes_municipio_ano_2002_pib.parquet",
+   "tamanho": 179841,
+   "sha256": "034fc200c0e01413028979c28f28e943d431b4848aeb03f9045f747fba80529a",
+   "linhas": 38920
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2003",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2003/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2003/entes_municipio_ano_2003_pib.parquet",
+   "tamanho": 182450,
+   "sha256": "d513e0cd56e28836fa0dc429769d74380b78d83f361b9d7d8121a29c9a5d428b",
+   "linhas": 38920
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2004",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2004/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2004/entes_municipio_ano_2004_pib.parquet",
+   "tamanho": 183402,
+   "sha256": "b6388981f895d7c498500774e9b87d21d46a41f8804f0a22392bd379028b32a4",
+   "linhas": 38920
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2005",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2005/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2005/entes_municipio_ano_2005_pib.parquet",
+   "tamanho": 184605,
+   "sha256": "d697da263b8412e6e64827e0df5b3e46c348a7573d901d89b46363f8308fddf6",
+   "linhas": 38948
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2006",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2006/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2006/entes_municipio_ano_2006_pib.parquet",
+   "tamanho": 185861,
+   "sha256": "facb56bf74cec36c192190bd40079bec6a49d5ab919603c233a52c264a0ea073",
+   "linhas": 38948
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2007",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2007/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2007/entes_municipio_ano_2007_capacidades.parquet",
+   "tamanho": 80255,
+   "sha256": "3162a2be7751b61337f7d036c3a1666749083c515a60adb20552655f8cc5c4c6",
+   "linhas": 50130
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2007",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2007/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2007/entes_municipio_ano_2007_pib.parquet",
+   "tamanho": 187184,
+   "sha256": "25607e902e11ab04037c750427fa0e6db5524f9070956d83b18fdfd7e80e4405",
+   "linhas": 38948
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2008",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2008/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2008/entes_municipio_ano_2008_capacidades.parquet",
+   "tamanho": 81014,
+   "sha256": "e4d20609357bce9f466c2258095f11fbbc7a5893e4f880e775be345eb52e38b9",
+   "linhas": 50130
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2008",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2008/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2008/entes_municipio_ano_2008_pib.parquet",
+   "tamanho": 189347,
+   "sha256": "25131c329e8071642b932bbf140b4ea9ce2789ca12ec7c6a4693bc521fa9e23e",
+   "linhas": 38948
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2009",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2009/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2009/entes_municipio_ano_2009_capacidades.parquet",
+   "tamanho": 81961,
+   "sha256": "5397363132ef357b562f750b18b3829b87e355413ac9e55a9f746c34656df415",
+   "linhas": 50130
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2009",
+   "chave": "munic",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2009/munic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2009/entes_municipio_ano_2009_munic.parquet",
+   "tamanho": 220954,
+   "sha256": "48379718dedf1d15db6eea34ce496566c65923b73c72c18bb23a598860de5605",
+   "linhas": 88906
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2009",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2009/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2009/entes_municipio_ano_2009_pib.parquet",
+   "tamanho": 190193,
+   "sha256": "52a98752e2a085ebf3c5d8ff0a8262fb4bfffbded679781424e53e04f9596f3b",
+   "linhas": 38955
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2010",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2010/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2010/entes_municipio_ano_2010_capacidades.parquet",
+   "tamanho": 280742,
+   "sha256": "955ac430732186404814524ab0ce2fe0290df6b2feee861b897c244d569de887",
+   "linhas": 119225
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2010",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2010/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2010/entes_municipio_ano_2010_pib.parquet",
+   "tamanho": 191526,
+   "sha256": "8f893454199bf229c5212e4d9ceee96d8b719c5a9176de4adf620cb31e2daf5b",
+   "linhas": 38955
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2011",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2011/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2011/entes_municipio_ano_2011_capacidades.parquet",
+   "tamanho": 283125,
+   "sha256": "2a5ac33e14d6bae469be59f5568c9cc2ea865cbc6e82e199b16e837f8560c633",
+   "linhas": 119056
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2011",
+   "chave": "munic",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2011/munic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2011/entes_municipio_ano_2011_munic.parquet",
+   "tamanho": 276099,
+   "sha256": "b742bfeb4b21f9200db13391d9655e8cdabdf6e9f7ae78e07467453e1da21a32",
+   "linhas": 99320
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2011",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2011/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2011/entes_municipio_ano_2011_pib.parquet",
+   "tamanho": 192864,
+   "sha256": "de13e4877f4c39c7bd0f46ba4ca5357d0ed927f41f7c5acf89b75dacf3e59d77",
+   "linhas": 38955
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2012",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2012/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2012/entes_municipio_ano_2012_capacidades.parquet",
+   "tamanho": 270865,
+   "sha256": "8eefb316bba56f126dc4e98eee09e3ab0f0e1e66131120f8d85fe5d2338e2792",
+   "linhas": 117587
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2012",
+   "chave": "munic",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2012/munic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2012/entes_municipio_ano_2012_munic.parquet",
+   "tamanho": 195288,
+   "sha256": "a0f0fe8662b488805435475af690b7b5905bd90d91879e58e57de86b5fbd378b",
+   "linhas": 38827
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2012",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2012/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2012/entes_municipio_ano_2012_pib.parquet",
+   "tamanho": 193753,
+   "sha256": "ae344963593ae3a3a1db4cccac604bdb3e00bf3ef1d225e352f30910dc5f20c3",
+   "linhas": 38955
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2013",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2013/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_ano_2013_capacidades.parquet",
+   "tamanho": 303421,
+   "sha256": "ddc3a3c1fa75edd9ad8f2ebf7aef03830ac12147d267761d487bced972409610",
+   "linhas": 119004
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2013",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2013/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_ano_2013_fns.parquet",
+   "tamanho": 342859,
+   "sha256": "7554530c77c7d2e9f7ecb26c176594dee957e4b0ac8a7c4ed37fe8728ea34dd1",
+   "linhas": 87127
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2013",
+   "chave": "munic",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2013/munic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_ano_2013_munic.parquet",
+   "tamanho": 220119,
+   "sha256": "e9ef1081aa28f4f18b4667953f06da9189a6e2ef2a10bb304ccaf11ed8cd757c",
+   "linhas": 77763
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2013",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2013/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_ano_2013_pib.parquet",
+   "tamanho": 195269,
+   "sha256": "c4e1202d63fc805e7b1b7064b931601df646be8bbb839f373ba1f84c9a951639",
+   "linhas": 38990
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2013",
+   "chave": "siconfi_dca",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2013/siconfi_dca.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_ano_2013_siconfi_dca.parquet",
+   "tamanho": 875702,
+   "sha256": "f3a3cda341c2e4c5a7a9a77ec941607adfeab8b7ae0317c34d4384c88df4d836",
+   "linhas": 87565
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2014",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2014/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_ano_2014_capacidades.parquet",
+   "tamanho": 304618,
+   "sha256": "76becc20eaa845a55221f2f3118605595d3ef77f58ae2868939ec158a44733fa",
+   "linhas": 119498
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2014",
+   "chave": "emendas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2014/emendas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_ano_2014_emendas.parquet",
+   "tamanho": 75530,
+   "sha256": "260b1afe0b0a701c9f17c4116b1dea35f2e1d7cc579656a3d142648c153e7d8d",
+   "linhas": 28951
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2014",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2014/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_ano_2014_fns.parquet",
+   "tamanho": 343402,
+   "sha256": "eb69d3242f2a73481bfb958f1b2ede5178eca77988a9a02df609e48b8e7c9bfb",
+   "linhas": 86300
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2014",
+   "chave": "munic",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2014/munic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_ano_2014_munic.parquet",
+   "tamanho": 277880,
+   "sha256": "de3765dd64bdf6edd75eff21ff2bca9253c90b12cfaef9a8a9bce8dfd56e53ce",
+   "linhas": 87583
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2014",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2014/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_ano_2014_pib.parquet",
+   "tamanho": 196107,
+   "sha256": "4f00dbc9366604af65e96444b7047b97d67ce5b71eeb42e2bd7508ba800bb3e2",
+   "linhas": 38990
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2014",
+   "chave": "siconfi_dca",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2014/siconfi_dca.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_ano_2014_siconfi_dca.parquet",
+   "tamanho": 888077,
+   "sha256": "e4dd62add95513c261c128274105025081de37f102bfc4850a1fb02f682413a7",
+   "linhas": 87889
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2015",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2015/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_ano_2015_capacidades.parquet",
+   "tamanho": 306076,
+   "sha256": "ed3fc408684015f659ca9e42c018f876a8537174926061c8369990becdfbcb4f",
+   "linhas": 119901
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2015",
+   "chave": "emendas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2015/emendas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_ano_2015_emendas.parquet",
+   "tamanho": 105884,
+   "sha256": "1ac5e61abf026747f87b794ec9250b6237c62aa6909c2c65d2cb4377956500e8",
+   "linhas": 34437
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2015",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2015/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_ano_2015_fns.parquet",
+   "tamanho": 350537,
+   "sha256": "dd03b35b94962b3b7c24b6fa9dca8584168abc8a9e05e7daa3061d1249935303",
+   "linhas": 86858
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2015",
+   "chave": "munic",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2015/munic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_ano_2015_munic.parquet",
+   "tamanho": 208824,
+   "sha256": "302a32468a53edca2b163b197339e8761debab23f710cb78e7dd2bf2f4c512a7",
+   "linhas": 50018
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2015",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2015/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_ano_2015_pib.parquet",
+   "tamanho": 196321,
+   "sha256": "c34ce3e2aa314102dead8d9516ea87284cda2c854c2e40fca0753e80c69343e3",
+   "linhas": 38990
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2015",
+   "chave": "siconfi_dca",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2015/siconfi_dca.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_ano_2015_siconfi_dca.parquet",
+   "tamanho": 1147350,
+   "sha256": "7f12e1c18aa50f8ed920253bd3cd649ff2bfe9e23b3cc733574e73f8c3afc60d",
+   "linhas": 113943
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2016",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2016/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_municipio_ano_2016_capacidades.parquet",
+   "tamanho": 282432,
+   "sha256": "d267444608076296d200f65080cb2b0346f202c793ba6cdb440fbdef42badc0d",
+   "linhas": 118887
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2016",
+   "chave": "emendas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2016/emendas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_municipio_ano_2016_emendas.parquet",
+   "tamanho": 107787,
+   "sha256": "ecc8f32354c790ff8e4562e13781755bba731dc44a08f9294163c344cc8830c9",
+   "linhas": 37124
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2016",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2016/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_municipio_ano_2016_fns.parquet",
+   "tamanho": 374506,
+   "sha256": "60a82d20861896f16b3c39558ebd50416fbb00511bc6359d0d39525daf4a6daa",
+   "linhas": 85571
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2016",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2016/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_municipio_ano_2016_pib.parquet",
+   "tamanho": 197083,
+   "sha256": "00782e4332f3392444171fac6642312aa751a71fe1948a0ae2c6bb8f5ef2eb59",
+   "linhas": 38990
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2016",
+   "chave": "siconfi_dca",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2016/siconfi_dca.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_municipio_ano_2016_siconfi_dca.parquet",
+   "tamanho": 1145892,
+   "sha256": "31eccdc6af186098cc1bc0f095bb3e660209d2789b49662846faaf98b1c09060",
+   "linhas": 114028
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2017",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2017/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_ano_2017_capacidades.parquet",
+   "tamanho": 326044,
+   "sha256": "9d8dad90892017cc120771b238795caf83a5d4f61c860f7ac9147df43552c899",
+   "linhas": 142428
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2017",
+   "chave": "capag",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2017/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_ano_2017_capag.parquet",
+   "tamanho": 168706,
+   "sha256": "0459075663fe1019ac007238b7a622256df68fa60aa9dc3ed05edaa2b67155b8",
+   "linhas": 51285
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2017",
+   "chave": "emendas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2017/emendas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_ano_2017_emendas.parquet",
+   "tamanho": 160692,
+   "sha256": "16054489e4a8bb4d6342ecbb2fd2e5b40f8e20263298a45fa0d23b568c61352a",
+   "linhas": 51498
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2017",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2017/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_ano_2017_fns.parquet",
+   "tamanho": 388325,
+   "sha256": "c4757e592c3722492e5f3640acf881be3d6746b28f03d78709db1ef4452af2b0",
+   "linhas": 86435
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2017",
+   "chave": "munic",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2017/munic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_ano_2017_munic.parquet",
+   "tamanho": 194668,
+   "sha256": "462e82cc173973ddcdc37260a3dd9364d5cc752d0826dcd94e65f74231c77af5",
+   "linhas": 38794
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2017",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2017/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_ano_2017_pib.parquet",
+   "tamanho": 197572,
+   "sha256": "18619d999faa105fae6d817142b1e2cb911dd6d5d5bb87d44d72a038b9df158d",
+   "linhas": 38990
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2017",
+   "chave": "siconfi_dca",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2017/siconfi_dca.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_ano_2017_siconfi_dca.parquet",
+   "tamanho": 1181528,
+   "sha256": "b2c1762730b0fe0dcd0f6a1a65bfe5b633aecf5cb1d6f9d47aeedf2e57104104",
+   "linhas": 116431
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2018",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2018/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_ano_2018_capacidades.parquet",
+   "tamanho": 394996,
+   "sha256": "cba54017907d9ddcfc15bc490aed7d5e734e18d87adad5b337ac751ff2e3a97e",
+   "linhas": 154071
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2018",
+   "chave": "capag",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2018/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_ano_2018_capag.parquet",
+   "tamanho": 179440,
+   "sha256": "6495aea43cfe163ac1611e5a7f9b8f50dc1e0d49747dc2998b4921406f3343db",
+   "linhas": 55521
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2018",
+   "chave": "emendas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2018/emendas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_ano_2018_emendas.parquet",
+   "tamanho": 170600,
+   "sha256": "d0f5ec53027f8c07eaa04874574328c49673bddcc935f0fa6abaa1e0911e7ecf",
+   "linhas": 54567
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2018",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2018/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_ano_2018_fns.parquet",
+   "tamanho": 456099,
+   "sha256": "215f173ee7580a825cce8f5d32c083b632f8b7f167494cd122e6182d98e94ab9",
+   "linhas": 99681
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2018",
+   "chave": "munic",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2018/munic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_ano_2018_munic.parquet",
+   "tamanho": 284216,
+   "sha256": "87104073e397cdc8f87e300ed867b2dfc78844f8c33390d80469fe27809023f8",
+   "linhas": 92341
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2018",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2018/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_ano_2018_pib.parquet",
+   "tamanho": 197981,
+   "sha256": "455c781c6f9b7a5453dd62b66a4645b11fbf04cdb1465a5e8052ecb873edb1bd",
+   "linhas": 38990
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2018",
+   "chave": "siops_receitas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2018/siops_receitas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_ano_2018_siops_receitas.parquet",
+   "tamanho": 1218353,
+   "sha256": "8dc79b8d492e76d945dd53ceaf5d683ded4be40aa3fb01decfb66f25bde417bb",
+   "linhas": 116870
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2019",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2019/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_ano_2019_capacidades.parquet",
+   "tamanho": 401843,
+   "sha256": "4de53802eb7468a307b979685d2889ddee134e52f7d0fa2d81bd1d90caefdcd9",
+   "linhas": 154225
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2019",
+   "chave": "capag",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2019/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_ano_2019_capag.parquet",
+   "tamanho": 184432,
+   "sha256": "f531781c0f02902797079e347e06490e38b2f74dc65ceeb7276c0dcb4954ae33",
+   "linhas": 55222
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2019",
+   "chave": "emendas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2019/emendas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_ano_2019_emendas.parquet",
+   "tamanho": 153327,
+   "sha256": "f7fb00902db04d87f0837e3c85e6ef4ea2b47f7bebd3d51566aa3bc9676d738f",
+   "linhas": 48326
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2019",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2019/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_ano_2019_fns.parquet",
+   "tamanho": 417109,
+   "sha256": "6a57695b18ff50ff5ad2b2750dc25cfbd7b2d73ad67085fc43234959595472f9",
+   "linhas": 87510
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2019",
+   "chave": "munic",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2019/munic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_ano_2019_munic.parquet",
+   "tamanho": 213559,
+   "sha256": "9f63b10100884a675d1dc94e54bd869fc3cc3eaeb59e137579bc7bfe956bf96b",
+   "linhas": 49912
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2019",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2019/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_ano_2019_pib.parquet",
+   "tamanho": 198409,
+   "sha256": "afbb388756cf29ddf07f16604772e5cc34c1c10570f0ac144d57dd90198257d5",
+   "linhas": 38990
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2019",
+   "chave": "siops_receitas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2019/siops_receitas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_ano_2019_siops_receitas.parquet",
+   "tamanho": 1219269,
+   "sha256": "294057a80df6ee1c3cbe02449b57e8b295ece0bb04a744154962c9dd5b59ee61",
+   "linhas": 116922
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2020",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2020/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_municipio_ano_2020_capacidades.parquet",
+   "tamanho": 399454,
+   "sha256": "1d2066caaced7aa7a3973a077b18dcccb29a0fed0babe7675ba6a5818cf14d19",
+   "linhas": 153814
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2020",
+   "chave": "capag",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2020/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_municipio_ano_2020_capag.parquet",
+   "tamanho": 185877,
+   "sha256": "a46bd9191ad527d6a99283221d7182f21558dbca3075da1b4c50df210e4b8d6b",
+   "linhas": 57949
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2020",
+   "chave": "emendas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2020/emendas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_municipio_ano_2020_emendas.parquet",
+   "tamanho": 196702,
+   "sha256": "9883313e455e1e5bb2e622aa40607a287a7ee8a9a7549e762f5315e1fae58a1d",
+   "linhas": 56024
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2020",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2020/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_municipio_ano_2020_fns.parquet",
+   "tamanho": 480095,
+   "sha256": "d2e41f9cfd68f47201d5a8a95f13840fab970191ad97e12b31a53615cf34f473",
+   "linhas": 99046
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2020",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2020/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_municipio_ano_2020_pib.parquet",
+   "tamanho": 199209,
+   "sha256": "311c9c07e021026ecbaca2b88ad54f4bc0d30b35bb4866e06ba512d3c1315f29",
+   "linhas": 38990
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2020",
+   "chave": "siops_receitas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2020/siops_receitas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_municipio_ano_2020_siops_receitas.parquet",
+   "tamanho": 1229016,
+   "sha256": "caaed9ffbf64b99e3376ea766c439a11d4bd4550dfe4ddbd59ee5a5214f24b59",
+   "linhas": 116834
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2021",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2021/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_ano_2021_capacidades.parquet",
+   "tamanho": 423454,
+   "sha256": "d9abd2525d0f1ad785ef45c9753d979bd31eaaf13bd48bcf069678cf78bbdbab",
+   "linhas": 154227
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2021",
+   "chave": "capag",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2021/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_ano_2021_capag.parquet",
+   "tamanho": 164345,
+   "sha256": "e941a97bbbd4897ece2a5c322f2788addb3071e627317f358de4d1bd78628a5f",
+   "linhas": 50541
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2021",
+   "chave": "emendas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2021/emendas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_ano_2021_emendas.parquet",
+   "tamanho": 231217,
+   "sha256": "46947e789a117b6fb7baed19626c6e291a6cdfdbd32d16e211c57a5fa63d384a",
+   "linhas": 63084
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2021",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2021/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_ano_2021_fns.parquet",
+   "tamanho": 453320,
+   "sha256": "8a3da675cc6b8e6da251cb4b9b57a7d543ed8d1b659310aa0240a949595b55de",
+   "linhas": 93723
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2021",
+   "chave": "munic",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2021/munic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_ano_2021_munic.parquet",
+   "tamanho": 227330,
+   "sha256": "f7fce88292362a3e8785b042e8bf2d8af8e6083dd68c7b5035bebae7b4b48a8f",
+   "linhas": 83140
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2021",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2021/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_ano_2021_pib.parquet",
+   "tamanho": 200323,
+   "sha256": "1da70940ab423c0014001838a8a0ee3ecf54f82633dcd67e1c380aa1a44979e8",
+   "linhas": 38990
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2021",
+   "chave": "siops_receitas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2021/siops_receitas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_ano_2021_siops_receitas.parquet",
+   "tamanho": 1287178,
+   "sha256": "b564f3c333aef0be840d0e97074919f5a70e4b5ab2725a39cd7c81fb6b55c57c",
+   "linhas": 122490
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2022",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2022/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_ano_2022_capacidades.parquet",
+   "tamanho": 429643,
+   "sha256": "7f41ab489cf599ec4118c008556d65d4f51e9ba4e46a3a983cc0b2bd6a84ae69",
+   "linhas": 154173
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2022",
+   "chave": "capag",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2022/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_ano_2022_capag.parquet",
+   "tamanho": 174901,
+   "sha256": "4f17a3797292a401a9b289ff9d90ac294df2f0374ed446ddf310cea04f3ffa5b",
+   "linhas": 53388
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2022",
+   "chave": "emendas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2022/emendas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_ano_2022_emendas.parquet",
+   "tamanho": 217690,
+   "sha256": "ed603fd2cf2b0e5dc6c9afd2d8c5501289516e8937d8e1138151ec2a90cb5204",
+   "linhas": 60997
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2022",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2022/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_ano_2022_fns.parquet",
+   "tamanho": 466031,
+   "sha256": "026bf1c78705225cec31d93cc46326f20497eefcf3dbd03b7a795546e1d26de0",
+   "linhas": 96342
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2022",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2022/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_ano_2022_pib.parquet",
+   "tamanho": 41565,
+   "sha256": "348cb2ec413ea9540d6f835f818534ed18ee4a378af01369400a5c03a11a94dd",
+   "linhas": 5570
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2022",
+   "chave": "siops_receitas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2022/siops_receitas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_ano_2022_siops_receitas.parquet",
+   "tamanho": 1303429,
+   "sha256": "f96191a327feb2fd116a36500693d086656760e9135134e53b907fb5dad579a0",
+   "linhas": 122469
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2023",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2023/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_ano_2023_capacidades.parquet",
+   "tamanho": 450835,
+   "sha256": "6861fe848890ffd93c4ad8098733f830a72ac8b7acd8dc639b3c0740d4c19a52",
+   "linhas": 155553
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2023",
+   "chave": "capag",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2023/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_ano_2023_capag.parquet",
+   "tamanho": 225073,
+   "sha256": "e67a0b47d301135f061bba071f2c295ca492254027a891880218d2618d85b9ad",
+   "linhas": 72149
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2023",
+   "chave": "emendas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2023/emendas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_ano_2023_emendas.parquet",
+   "tamanho": 199867,
+   "sha256": "d9b047b21a0f960f9cd80cfb7642957360b9e8bd7445f1fdb7e073885fdba2bf",
+   "linhas": 57450
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2023",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2023/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_ano_2023_fns.parquet",
+   "tamanho": 471039,
+   "sha256": "8c52b80789aa8b9cdd7b07e24f6c24615dd58814414bfceb382ce4e0649154dc",
+   "linhas": 99890
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2023",
+   "chave": "munic",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2023/munic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_ano_2023_munic.parquet",
+   "tamanho": 204012,
+   "sha256": "e185c102b8ed6379c33eb4b1e1ff297eb3b4f01542a13dea77d2ae8a5f556ba2",
+   "linhas": 38878
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2023",
+   "chave": "pib",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2023/pib.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_ano_2023_pib.parquet",
+   "tamanho": 41640,
+   "sha256": "4c0e0fcb5915cf0184ca637a8a9e3dbb1a77cf15fb92f962bc7280c1e0701ba7",
+   "linhas": 5570
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2023",
+   "chave": "siops_receitas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2023/siops_receitas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_ano_2023_siops_receitas.parquet",
+   "tamanho": 1311966,
+   "sha256": "27b3988f3622e8faf06bbf34903e1663321cc9f75467e03d1abb308f5d92d7fe",
+   "linhas": 122495
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2024",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2024/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_ano_2024_capacidades.parquet",
+   "tamanho": 447704,
+   "sha256": "e3275c654908b9bb3b41d7906d35d28d9e262dd1c8406557c5802758aced4f70",
+   "linhas": 155618
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2024",
+   "chave": "capag",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2024/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_ano_2024_capag.parquet",
+   "tamanho": 225354,
+   "sha256": "5d9fa245bbb3ce7e7221eb01718be6ed06a8dc67c2e8c1668e4331dac5e7b4b8",
+   "linhas": 72865
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2024",
+   "chave": "emendas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2024/emendas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_ano_2024_emendas.parquet",
+   "tamanho": 220079,
+   "sha256": "5626a11af8e3d02b8cd9607e14c8a08449c1c470d874b2f630a5cac6ade22fe4",
+   "linhas": 61939
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2024",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2024/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_ano_2024_fns.parquet",
+   "tamanho": 503352,
+   "sha256": "cbf9ff85c54b1f060f7efe62569535bc8363ab9214379bfa60871e9f405dd961",
+   "linhas": 100007
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2024",
+   "chave": "munic",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2024/munic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_ano_2024_munic.parquet",
+   "tamanho": 228130,
+   "sha256": "5a1e3deb92a7161a63a66511835e85580bdf7940fddec69b5e276b1dd6bf6676",
+   "linhas": 44348
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2024",
+   "chave": "siops_receitas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2024/siops_receitas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_ano_2024_siops_receitas.parquet",
+   "tamanho": 1314043,
+   "sha256": "c2cfd42fca2052f646914e4f82f07734764907a8bba02f1daa6600cba63c1d03",
+   "linhas": 122494
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2025",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2025/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_ano_2025_capacidades.parquet",
+   "tamanho": 465169,
+   "sha256": "db876518c76af8c060bdb0e866990b06114da4bebd05a46ee5770a9c99ebb20a",
+   "linhas": 155789
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2025",
+   "chave": "capag",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2025/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_ano_2025_capag.parquet",
+   "tamanho": 230849,
+   "sha256": "dcd499d1f43a863fc6b987691f3f5074ae02ab15d0d67262377da109fc590406",
+   "linhas": 74652
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2025",
+   "chave": "emendas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2025/emendas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_ano_2025_emendas.parquet",
+   "tamanho": 299930,
+   "sha256": "c11d3822d9f7aaf3e2be6baa9074971a81eaf41cf7b8eac01f71209eb4663ae8",
+   "linhas": 86983
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2025",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2025/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_ano_2025_fns.parquet",
+   "tamanho": 489078,
+   "sha256": "86d8915855c39ba6b75554f3a14565613ebd985381f0efee2a2d417645cb76cc",
+   "linhas": 98908
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2025",
+   "chave": "munic",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2025/munic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_ano_2025_munic.parquet",
+   "tamanho": 220452,
+   "sha256": "029433fd214c08992f2aab409b8fe7da16ece91001c298ced70442549e5341e7",
+   "linhas": 50022
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2025",
+   "chave": "siops_receitas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2025/siops_receitas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_ano_2025_siops_receitas.parquet",
+   "tamanho": 1322668,
+   "sha256": "d013a93d5ca7ff495d8d54c60d741b90c6b9c300cf38281bd1b19f308c35596a",
+   "linhas": 122518
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2026",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2026/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_municipio_ano_2026_ans_beneficiarios.parquet",
+   "tamanho": 60075,
+   "sha256": "5dddf938eef21cc88c15d56e9e6156acfcf21a807cd02e9949ac620f39ff7f8d",
+   "linhas": 5571
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2026",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2026/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_municipio_ano_2026_capacidades.parquet",
+   "tamanho": 126276,
+   "sha256": "6fac41d4668f9e32fa18863cf9912f000954dd1a6a52056a178f8a5ae8a78bb8",
+   "linhas": 72423
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2026",
+   "chave": "emendas",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2026/emendas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_municipio_ano_2026_emendas.parquet",
+   "tamanho": 281802,
+   "sha256": "12fe3a9dc0a2efb670b4729c4ea5dbad5c298f8db35d4abb347eade39fef0b5c",
+   "linhas": 88278
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2026",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2026/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_municipio_ano_2026_fns.parquet",
+   "tamanho": 481933,
+   "sha256": "3d73719b1debebfdc7b3f1bf31f3f70eaeab1b8c2788bc0c7ed02c98b4503b37",
+   "linhas": 97639
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2000",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2000/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2000/entes_municipio_mes_2000_ans_beneficiarios.parquet",
+   "tamanho": 467995,
+   "sha256": "1bd163e2787ee74ee889880d4e79970e9cad33db97b781e7d9725b100b883991",
+   "linhas": 216636
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2001",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2001/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2001/entes_municipio_mes_2001_ans_beneficiarios.parquet",
+   "tamanho": 475603,
+   "sha256": "ec19d06f8da4368978fac039b13e8160129eacc965bbd3d4ed25c66442011967",
+   "linhas": 217466
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2002",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2002/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2002/entes_municipio_mes_2002_ans_beneficiarios.parquet",
+   "tamanho": 494333,
+   "sha256": "69c250a4e1e26e9a024baab30a4c65d401c999571c9dc1703eaaf146a65f0e49",
+   "linhas": 218476
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2003",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2003/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2003/entes_municipio_mes_2003_ans_beneficiarios.parquet",
+   "tamanho": 501345,
+   "sha256": "1d2ec2089d3a113474034453ba9ad36030da2669ee52294927d39849dd24c1e5",
+   "linhas": 219156
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2004",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2004/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2004/entes_municipio_mes_2004_ans_beneficiarios.parquet",
+   "tamanho": 497464,
+   "sha256": "e2e976a2aee9fdb8caf708c539b5392fe17c12cc729fe430e6a9173bd32a0e54",
+   "linhas": 220246
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2005",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2005/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2005/entes_municipio_mes_2005_ans_beneficiarios.parquet",
+   "tamanho": 501177,
+   "sha256": "51656f356b5c10fc91a636536fde8af17219a45cecb50e6cb94f955e08595ac7",
+   "linhas": 220746
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2006",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2006/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2006/entes_municipio_mes_2006_ans_beneficiarios.parquet",
+   "tamanho": 509991,
+   "sha256": "4071d817428bb5c3813d6a050ba0275849c00adde60b6e18980fb48fda9a2098",
+   "linhas": 221206
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2007",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2007/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2007/entes_municipio_mes_2007_ans_beneficiarios.parquet",
+   "tamanho": 529117,
+   "sha256": "f3d20e9c108ad2f8943da336ad0438379d0551cae07c4dd37676aad9f8dca42e",
+   "linhas": 221906
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2008",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2008/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2008/entes_municipio_mes_2008_ans_beneficiarios.parquet",
+   "tamanho": 533120,
+   "sha256": "a5a27095a10cbe09197c4b410b5d906d800d37a1a1cbdea6393299a477e7d69f",
+   "linhas": 222396
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2009",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2009/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2009/entes_municipio_mes_2009_ans_beneficiarios.parquet",
+   "tamanho": 537229,
+   "sha256": "ab1ba0483be514784c5014fdad5a5727b5e25aa721ef8cd2611930f3123ef25c",
+   "linhas": 222736
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2010",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2010/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2010/entes_municipio_mes_2010_ans_beneficiarios.parquet",
+   "tamanho": 539885,
+   "sha256": "ecc196c52b2acc9eb3b5a4c3b37f49437860f725388602a4392a8760c5bca546",
+   "linhas": 223016
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2011",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2011/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2011/entes_municipio_mes_2011_ans_beneficiarios.parquet",
+   "tamanho": 545411,
+   "sha256": "1d3c2411c40b24c5fdda84bcbb21267a31e052114e81efe36446c7ad2b5ab18b",
+   "linhas": 223176
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2012",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2012/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2012/entes_municipio_mes_2012_ans_beneficiarios.parquet",
+   "tamanho": 547955,
+   "sha256": "54477cb290eb34a10e36fbe62304ef28b099d3eaa89135eaa6c4090a37e9881f",
+   "linhas": 223276
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2013",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2013/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_mes_2013_ans_beneficiarios.parquet",
+   "tamanho": 549808,
+   "sha256": "a5b480bf5051f121f2d6165004efa9200735c7e5f04da828acb69c90266c5838",
+   "linhas": 223326
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2013",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2013/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_mes_2013_fns.parquet",
+   "tamanho": 1534625,
+   "sha256": "da2555e6f740097a922166bd8caa76f598d41cc3117d6096d1af42daa50bd0f5",
+   "linhas": 460295
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2013",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2013/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_mes_2013_pmm.parquet",
+   "tamanho": 43092,
+   "sha256": "d798c4c1e02e9958e09212f2a35594721cd7870b4dc9baae38f668f102f0444a",
+   "linhas": 53352
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2014",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2014/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_mes_2014_ans_beneficiarios.parquet",
+   "tamanho": 550915,
+   "sha256": "6a592b3495a25980f185633ce160bbf5df3c83613965a58625d831cf81589013",
+   "linhas": 223406
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2014",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2014/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_mes_2014_fns.parquet",
+   "tamanho": 1747263,
+   "sha256": "e880a5c4a078f579b9a766af11ef9affaa01559ae4b627b6462276479f029eeb",
+   "linhas": 497636
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2014",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2014/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_mes_2014_pmm.parquet",
+   "tamanho": 83459,
+   "sha256": "8587b8ebd927b99f616d0de5e37ba1fbecf8ca48d1e162127b266315772ee8f2",
+   "linhas": 427680
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2015",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2015/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_mes_2015_ans_beneficiarios.parquet",
+   "tamanho": 549239,
+   "sha256": "577d36c45eb88f0954001fb1d8e039dd9e1d7cbe2a9fa3c585d0a926cda726a4",
+   "linhas": 223446
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2015",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2015/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_mes_2015_fns.parquet",
+   "tamanho": 1800700,
+   "sha256": "4f074372e98099ff654e996bfd61e47af7f09d1aabae3a3e64e8fe1edd5923db",
+   "linhas": 497537
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2015",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2015/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_mes_2015_pmm.parquet",
+   "tamanho": 73715,
+   "sha256": "1430715bbbf6edb5812bb3a912cf09208b9f156ee556aa01542687011c9b7789",
+   "linhas": 534720
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2016",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2016/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_municipio_mes_2016_ans_beneficiarios.parquet",
+   "tamanho": 548271,
+   "sha256": "0e2678dc5ab635a4f2ecae092fda096a6821538b79f35ea9d026f528fe29de10",
+   "linhas": 223446
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2016",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2016/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_municipio_mes_2016_fns.parquet",
+   "tamanho": 1907222,
+   "sha256": "9cd7b3220b101091052cc6c8082d4d5514cbe41bf7007e98b8d900a42c119c1f",
+   "linhas": 510948
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2016",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2016/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_municipio_mes_2016_pmm.parquet",
+   "tamanho": 83258,
+   "sha256": "de3e600819a1c85980df98f2cdc7757c2786c72bb2868a1c8293d3d5550b8a37",
+   "linhas": 534720
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2017",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2017/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_mes_2017_ans_beneficiarios.parquet",
+   "tamanho": 547931,
+   "sha256": "037e373a776d2cac4b4f824b1b6991bcdc90c7e5e40326478ee00407169a61e7",
+   "linhas": 223436
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2017",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2017/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_mes_2017_fns.parquet",
+   "tamanho": 1905146,
+   "sha256": "ee1b20c222d294766f9c7962f6e42aaea1fb08e4c6e55da8a7b883de3c6bd129",
+   "linhas": 518570
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2017",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2017/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_mes_2017_pmm.parquet",
+   "tamanho": 90045,
+   "sha256": "497fa446705658c889c87630d63c2d7af49efe95c0b49449779987cf70b4ed8b",
+   "linhas": 534720
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2018",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2018/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_mes_2018_ans_beneficiarios.parquet",
+   "tamanho": 547776,
+   "sha256": "e5f5dc81d63e67a644b4b8d4606438bacb1bc163a5dd6a0cb5905d9376e46625",
+   "linhas": 223456
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2018",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2018/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_mes_2018_fns.parquet",
+   "tamanho": 2106258,
+   "sha256": "7e78c6092ac9bce79c34db01525f98317204211acb379baa67604f7366b0f751",
+   "linhas": 577801
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2018",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2018/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_mes_2018_pmm.parquet",
+   "tamanho": 79505,
+   "sha256": "292052416876f4aca0112279297affc1a19b11b19016585ad59276fa9ba8436d",
+   "linhas": 534720
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2019",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2019/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_mes_2019_ans_beneficiarios.parquet",
+   "tamanho": 549121,
+   "sha256": "86b52780fae616bb482e1c5ef18fcfaf984595d2bab7df5a1f00a80aac43970a",
+   "linhas": 223676
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2019",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2019/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_mes_2019_fns.parquet",
+   "tamanho": 1891665,
+   "sha256": "2c0ee9bc8b102c5564af08040e5eda7aa196b82884f0ac3ba20df130063c0e83",
+   "linhas": 556959
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2019",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2019/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_mes_2019_pmm.parquet",
+   "tamanho": 77567,
+   "sha256": "d1596a57e6078fadbc89f03fef6666dfe5b1171da9c03cef0e9647d3b53f72ba",
+   "linhas": 534720
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2020",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2020/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_municipio_mes_2020_ans_beneficiarios.parquet",
+   "tamanho": 549352,
+   "sha256": "ff58c1ea3e8203714c0dfa7d6df1f3c2774fa479f81890fbbf311d830cc3819f",
+   "linhas": 223716
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2020",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2020/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_municipio_mes_2020_fns.parquet",
+   "tamanho": 2203838,
+   "sha256": "3dbf4f615aaa91538f2f519dd71fba5f2a8ed75831b715323ddb8d9808b38fb3",
+   "linhas": 630428
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2020",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2020/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_municipio_mes_2020_pmm.parquet",
+   "tamanho": 77203,
+   "sha256": "875ce792cbde8433f6bc3b576a400079881a202baacd6e7e9a217ac610eee262",
+   "linhas": 534720
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2021",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2021/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_mes_2021_ans_beneficiarios.parquet",
+   "tamanho": 554325,
+   "sha256": "e451026c244d1122973b2703739e668f46afe77a97dfc06077d90637539dda43",
+   "linhas": 223745
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2021",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2021/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_mes_2021_fns.parquet",
+   "tamanho": 2157534,
+   "sha256": "a0cf06c7d79ae1d9244954eb21531e73f05d6e06f91834e6a40797b3b893e581",
+   "linhas": 596874
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2021",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2021/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_mes_2021_pmm.parquet",
+   "tamanho": 75099,
+   "sha256": "01849b1e071ab435365221aa2190e3a69bf51419d5ad3abb47c33b587b3afc74",
+   "linhas": 534720
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2022",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2022/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_mes_2022_ans_beneficiarios.parquet",
+   "tamanho": 554979,
+   "sha256": "c4961a7cf0c76f3714281767d3399b26984c7f9d37ac56eb797e0adf3cf5a37d",
+   "linhas": 223772
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2022",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2022/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_mes_2022_fns.parquet",
+   "tamanho": 2254129,
+   "sha256": "94c362d46cf52fdfa6012af15ee4801a05408a86c18458b7b9bc2e4fcfcf577f",
+   "linhas": 617399
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2022",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2022/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_mes_2022_pmm.parquet",
+   "tamanho": 87478,
+   "sha256": "a93c97426390ab1dcd568574eef056db83715a27a3e49527f1dbe15f1dbdac5b",
+   "linhas": 534720
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2023",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2023/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_mes_2023_ans_beneficiarios.parquet",
+   "tamanho": 556555,
+   "sha256": "2e83aed5d0b6de0738686278cf7d0a25b47fa4ac8397fa119d519b2b6cc50ae4",
+   "linhas": 223772
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2023",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2023/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_mes_2023_fns.parquet",
+   "tamanho": 2321005,
+   "sha256": "aa09cc243de6de556ad06eee0aec6817a756d516152d30d242704a7f01abb7c1",
+   "linhas": 619797
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2023",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2023/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_mes_2023_pmm.parquet",
+   "tamanho": 95462,
+   "sha256": "62bd5e99426e51b674e1b024aa5d319ec0dd3ea4ec0ed508b876927edf54c9b0",
+   "linhas": 534720
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2024",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2024/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_mes_2024_ans_beneficiarios.parquet",
+   "tamanho": 559637,
+   "sha256": "fdf25fc621909d6d41dcdd4ddc37b74f2f7f41493915cb92e611ca83fee49302",
+   "linhas": 223772
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2024",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2024/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_mes_2024_fns.parquet",
+   "tamanho": 2533753,
+   "sha256": "4d5195117d4429bc1ebcce159da7069a5a4e98f83ac19699c5a89694d68b18db",
+   "linhas": 678908
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2024",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2024/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_mes_2024_pmm.parquet",
+   "tamanho": 93828,
+   "sha256": "64c5e0115279512cb5c459da1ac2f40f3f4a0b2fb646b16be5c42e0c1a0b90db",
+   "linhas": 534720
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2024",
+   "chave": "provimento",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2024/provimento.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_mes_2024_provimento.parquet",
+   "tamanho": 101910,
+   "sha256": "06cded863f98d37d8273316206b49607370133f687d1b55dff0190e1e2aaa93e",
+   "linhas": 317415
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2025",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2025/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_mes_2025_ans_beneficiarios.parquet",
+   "tamanho": 554711,
+   "sha256": "67718ee0f6ee20a2004afa512e8c727f81c8ec67be34b1b9054dfe4287765b04",
+   "linhas": 223749
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2025",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2025/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_mes_2025_fns.parquet",
+   "tamanho": 2629609,
+   "sha256": "059b5eaaf04585935f1466cd69378f85c31240849435ca5c47a6b87973a674da",
+   "linhas": 682696
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2025",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2025/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_mes_2025_pmm.parquet",
+   "tamanho": 93858,
+   "sha256": "a081201b5ad00a51977aa0032ad2b7b050eb30414a09ca9700bf8d5004cf5e47",
+   "linhas": 477848
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2025",
+   "chave": "provimento",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2025/provimento.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_mes_2025_provimento.parquet",
+   "tamanho": 435029,
+   "sha256": "1b2129a81fa17a561ce523eacb9c1e204fab5804a005bd9befcbccd9090f74d3",
+   "linhas": 2484128
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2026",
+   "chave": "ans_beneficiarios",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2026/ans_beneficiarios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_municipio_mes_2026_ans_beneficiarios.parquet",
+   "tamanho": 422393,
+   "sha256": "d48eefee02c1628b1b788887bb82ceaf1e2c6daa78e7016e877eb768fed04080",
+   "linhas": 167805
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2026",
+   "chave": "fns",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2026/fns.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_municipio_mes_2026_fns.parquet",
+   "tamanho": 2499025,
+   "sha256": "4ad516ffd4c54cc7300fb4afeb001dd08e0f80df8054d9fefd390fcac9e7f526",
+   "linhas": 673946
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2026",
+   "chave": "pmm",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2026/pmm.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_municipio_mes_2026_pmm.parquet",
+   "tamanho": 131440,
+   "sha256": "137ced7b99d596700eb11f11bb06cddcfc9c1bf9596e7252412ee90239dd4ba5",
+   "linhas": 476335
+  },
+  {
+   "tabela": "entes_municipio_mes",
+   "ano": "2026",
+   "chave": "provimento",
+   "caminho": "fatos/entes_municipio_mes/ano_arquivo=2026/provimento.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_municipio_mes_2026_provimento.parquet",
+   "tamanho": 417086,
+   "sha256": "d91d2e3bbc4926baa5228284bb1b954fe26cddfa2019d5dd8cecb6be880ccabe",
+   "linhas": 2233715
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2007",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2007/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2007/entes_uf_ano_2007_capacidades.parquet",
+   "tamanho": 1899,
+   "sha256": "17ef4682c79e10573d6b312e382b12c9926ffedd860b2b41664cc1cb2426027a",
+   "linhas": 270
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2008",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2008/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2008/entes_uf_ano_2008_capacidades.parquet",
+   "tamanho": 1896,
+   "sha256": "04b2fc7aa48c05b0cf39a7a2aa97b4de4a5752113a3257bddf3a888e5bb3cfc1",
+   "linhas": 270
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2009",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2009/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2009/entes_uf_ano_2009_capacidades.parquet",
+   "tamanho": 1910,
+   "sha256": "e17cc7791dfac77f7824c6aa27baf34fc98ba7162bfec066a185a357c1cf894a",
+   "linhas": 270
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2010",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2010/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2010/entes_uf_ano_2010_capacidades.parquet",
+   "tamanho": 3542,
+   "sha256": "6ade87359aa35b6065e781d3946cf477e01ccffba0f3ed71ece60b0419554d58",
+   "linhas": 513
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2011",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2011/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2011/entes_uf_ano_2011_capacidades.parquet",
+   "tamanho": 3578,
+   "sha256": "fee813c9e09059a9a71607ec75fcb1c53df7549c70e5a900573b475e9c2864aa",
+   "linhas": 513
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2012",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2012/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2012/entes_uf_ano_2012_capacidades.parquet",
+   "tamanho": 3535,
+   "sha256": "8edf9680e875bb089c2ee82aa1562e92a72e8ae1f2f50a8aab20bc04bedc9231",
+   "linhas": 513
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2012",
+   "chave": "estadic",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2012/estadic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2012/entes_uf_ano_2012_estadic.parquet",
+   "tamanho": 2765,
+   "sha256": "5ad1fbe1fb5a7f21a96a88a3fe4f8fe9f7a2a3fbe10836746bf46e1ea9e5d554",
+   "linhas": 253
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2013",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2013/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_uf_ano_2013_capacidades.parquet",
+   "tamanho": 3569,
+   "sha256": "dc9685bd015380f7e0303682ebefcebaa5fa70deb3101292db0c76f762f3f7f3",
+   "linhas": 509
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2013",
+   "chave": "estadic",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2013/estadic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_uf_ano_2013_estadic.parquet",
+   "tamanho": 2631,
+   "sha256": "3913a5872d2cd905412ae150b0b0cac00692da79ae814ac3e27d68956bf71dc7",
+   "linhas": 397
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2014",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2014/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_uf_ano_2014_capacidades.parquet",
+   "tamanho": 3530,
+   "sha256": "7f824193dc05e569d7ea3ad6452b764ae5036f73d7537346eacf8a1418b1758c",
+   "linhas": 509
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2014",
+   "chave": "estadic",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2014/estadic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_uf_ano_2014_estadic.parquet",
+   "tamanho": 3106,
+   "sha256": "aed129ad75c3a0e1045c49aea773a75dd4fb8afe80c02d33b1ef11bfd8eea1dd",
+   "linhas": 505
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2015",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2015/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_uf_ano_2015_capacidades.parquet",
+   "tamanho": 3572,
+   "sha256": "0923a0f1046461c75f35f02ddeb8d0589841fad38ea3a91be0476e4cb24d332b",
+   "linhas": 513
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2016",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2016/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_uf_ano_2016_capacidades.parquet",
+   "tamanho": 3563,
+   "sha256": "ec8b7cf5dec99f27b805059171f9b740c9265b02e68cd684bf547d82f32b7593",
+   "linhas": 513
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2017",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2017/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_uf_ano_2017_capacidades.parquet",
+   "tamanho": 3553,
+   "sha256": "4141e4070776798e995abd73b2bc4706f09b49bea5f8aa1fd6d9d75200129b10",
+   "linhas": 513
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2017",
+   "chave": "capag",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2017/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_uf_ano_2017_capag.parquet",
+   "tamanho": 1508,
+   "sha256": "09f952c5c2e3cf9ee9bf5ccab199bb24fee4b714e8a69b619d17003f246af512",
+   "linhas": 159
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2017",
+   "chave": "estadic",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2017/estadic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_uf_ano_2017_estadic.parquet",
+   "tamanho": 2357,
+   "sha256": "fd307d6e5fcf9d954d35f507ecb0edc789630d034b4cc47bed6219be4890f94f",
+   "linhas": 191
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2018",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2018/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_uf_ano_2018_capacidades.parquet",
+   "tamanho": 4217,
+   "sha256": "8ea196640fb8e532e2a8e65e84696edee86aca8fdc819bfe9977ca018e560c49",
+   "linhas": 648
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2018",
+   "chave": "capag",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2018/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_uf_ano_2018_capag.parquet",
+   "tamanho": 1860,
+   "sha256": "f7203e3256f6b295f7514c2153db85bc785c4b7c9772142f59580b05e8a0a45b",
+   "linhas": 240
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2018",
+   "chave": "estadic",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2018/estadic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_uf_ano_2018_estadic.parquet",
+   "tamanho": 3119,
+   "sha256": "36c459297706a9b67eb3b4f64541a162f5f14c8f8da71c46f55c50ff378319cb",
+   "linhas": 509
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2019",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2019/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_uf_ano_2019_capacidades.parquet",
+   "tamanho": 4211,
+   "sha256": "d82d46a5e29875ab53a08f29854f8e5e1b780e7acd59570c447a38d05bbd0952",
+   "linhas": 648
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2019",
+   "chave": "capag",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2019/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_uf_ano_2019_capag.parquet",
+   "tamanho": 1874,
+   "sha256": "da2e613ee1588baabb462c5ae4a184549d05670324cdd0d75c42f6dfc3f9cbcc",
+   "linhas": 239
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2019",
+   "chave": "estadic",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2019/estadic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_uf_ano_2019_estadic.parquet",
+   "tamanho": 2393,
+   "sha256": "c4476a3045b695dce37356e074e6640a3d186063eb0b2776fb23a115abcbac38",
+   "linhas": 207
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2020",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2020/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_uf_ano_2020_capacidades.parquet",
+   "tamanho": 4320,
+   "sha256": "9bd435ae14339c17ae6feee3dec93eb68486a2e0a5a3e0a9136f882f5e219716",
+   "linhas": 648
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2020",
+   "chave": "capag",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2020/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_uf_ano_2020_capag.parquet",
+   "tamanho": 1657,
+   "sha256": "3f9fa0272363785de9cffd52d646f3a5ae853d42091e2201c525ddb7ee9c3745",
+   "linhas": 242
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2020",
+   "chave": "estadic",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2020/estadic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_uf_ano_2020_estadic.parquet",
+   "tamanho": 2413,
+   "sha256": "2d46fc56539cc99cc713de46469d8b18460660b1d212f1d8cc6ad3307ba9f652",
+   "linhas": 208
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2021",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2021/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_uf_ano_2021_capacidades.parquet",
+   "tamanho": 4321,
+   "sha256": "a4889f59b512888730d5379bf7a0af425205611e5261195a4aed58ee8d5a42b2",
+   "linhas": 648
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2021",
+   "chave": "capag",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2021/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_uf_ano_2021_capag.parquet",
+   "tamanho": 1572,
+   "sha256": "b599b736bd2c63309fe1d848c74fe39ca0fbe5baf4652124debb02895389a15c",
+   "linhas": 241
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2021",
+   "chave": "estadic",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2021/estadic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_uf_ano_2021_estadic.parquet",
+   "tamanho": 2795,
+   "sha256": "284facd6ad1cd35e65351653eae893796242aa64974ce40974eed6653212186d",
+   "linhas": 476
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2022",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2022/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_uf_ano_2022_capacidades.parquet",
+   "tamanho": 4375,
+   "sha256": "53f3add0da7b2fc90827391abc88de5884ce80a7a39f02c9c083902831ff20b3",
+   "linhas": 648
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2022",
+   "chave": "capag",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2022/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_uf_ano_2022_capag.parquet",
+   "tamanho": 1625,
+   "sha256": "fee1bbc2972e3c237520701140e3ab55ecb8e2e0037336b589b4d0a0601da141",
+   "linhas": 217
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2023",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2023/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_uf_ano_2023_capacidades.parquet",
+   "tamanho": 4395,
+   "sha256": "b476a20f2706c42c76af10ca3e2ec64fd608a23420b808357cf101040ef9ea47",
+   "linhas": 648
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2023",
+   "chave": "capag",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2023/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_uf_ano_2023_capag.parquet",
+   "tamanho": 1743,
+   "sha256": "a1c3efe13bf1bc640ad4c6362efed4150e726d2b0d1efb7584cbd44087c7e185",
+   "linhas": 291
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2023",
+   "chave": "estadic",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2023/estadic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_uf_ano_2023_estadic.parquet",
+   "tamanho": 2346,
+   "sha256": "de8f04f4c0855eb76bc594ef2df8662680ddbef36b9ed7088af69dc092de9454",
+   "linhas": 199
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2024",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2024/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_uf_ano_2024_capacidades.parquet",
+   "tamanho": 4409,
+   "sha256": "a4e085950565543d321ad3dfa8681c2868e385a73de089f3b49a43863a559898",
+   "linhas": 648
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2024",
+   "chave": "capag",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2024/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_uf_ano_2024_capag.parquet",
+   "tamanho": 1735,
+   "sha256": "116c0b3528952c677817542f0f0bd0721b32bd174e63205736a2c47e1dd376fa",
+   "linhas": 297
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2024",
+   "chave": "estadic",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2024/estadic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_uf_ano_2024_estadic.parquet",
+   "tamanho": 2413,
+   "sha256": "256db1d8daace11e8626fcbe68b11d5a49fd96e306c8318a0b8a03673ed40f50",
+   "linhas": 206
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2025",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2025/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_uf_ano_2025_capacidades.parquet",
+   "tamanho": 4434,
+   "sha256": "bf33cc49f0508635740903671ebf0132db2aab164214022b40959eefc017dbad",
+   "linhas": 648
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2025",
+   "chave": "capag",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2025/capag.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_uf_ano_2025_capag.parquet",
+   "tamanho": 1737,
+   "sha256": "0858eb0230b09a2d2db655db5a5eda98a7d9cbedf6b7e4675ae53217f1a65418",
+   "linhas": 297
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2025",
+   "chave": "estadic",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2025/estadic.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_uf_ano_2025_estadic.parquet",
+   "tamanho": 2423,
+   "sha256": "c70013fb5b126914439573a639460f6cc97e50f2443b12a67ecc4f34b0e0bef4",
+   "linhas": 207
+  },
+  {
+   "tabela": "entes_uf_ano",
+   "ano": "2026",
+   "chave": "capacidades",
+   "caminho": "fatos/entes_uf_ano/ano_arquivo=2026/capacidades.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_uf_ano_2026_capacidades.parquet",
+   "tamanho": 1948,
+   "sha256": "de76f886fc76ac61b29325c69ae4dcf9142f6cedcfd61ad1e6a15e3514b13495",
+   "linhas": 270
+  }
+ ],
+ "auxiliares": [
+  {
+   "nome": "entes_correcoes",
+   "caminho": "auxiliares/entes_correcoes.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-auxiliares/aux_entes_correcoes.parquet",
+   "tamanho": 2501,
+   "sha256": "84c527b5f5446815ac02e6c017f8035b8653db6f4c664d663d71df41d8cfeb5e",
+   "linhas": 12,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR",
+    "detalhe": "VARCHAR"
+   }
+  },
+  {
+   "nome": "entes_variaveis",
+   "caminho": "auxiliares/entes_variaveis.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-auxiliares/aux_entes_variaveis.parquet",
+   "tamanho": 23000,
+   "sha256": "0b42fa791d9980a99f42a83d8aa11d7455c2ba4fb5a270994d3580d5b023493d",
+   "linhas": 280,
+   "colunas": {
+    "codigo": "VARCHAR",
+    "descricao": "VARCHAR",
+    "unidade": "VARCHAR",
+    "fonte": "VARCHAR",
+    "grupo": "VARCHAR",
+    "agregacao": "VARCHAR",
+    "nota": "VARCHAR"
+   }
+  },
+  {
+   "nome": "munic_res_municipios",
+   "caminho": "auxiliares/munic_res_municipios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-auxiliares/aux_munic_res_municipios.parquet",
+   "tamanho": 136304,
+   "sha256": "d1b1c789f505635cae6f2d0648e2ff66c0a55b8dba24aae5678774f0c37c7cf9",
+   "linhas": 6200,
+   "colunas": {
+    "codigo": "INTEGER",
+    "nome": "VARCHAR",
+    "uf_codigo": "SMALLINT",
+    "uf_sigla": "VARCHAR",
+    "uf_nome": "VARCHAR",
+    "regiao_codigo": "SMALLINT",
+    "regiao_nome": "VARCHAR",
+    "capital": "BOOLEAN",
+    "regiao_saude_codigo": "INTEGER",
+    "regiao_saude_nome": "VARCHAR",
+    "macrorregiao_saude_codigo": "INTEGER",
+    "macrorregiao_saude_nome": "VARCHAR",
+    "macrorregiao_interestadual_codigo": "INTEGER",
+    "macrorregiao_interestadual_nome": "VARCHAR",
+    "regiao_metropolitana_codigo": "INTEGER",
+    "regiao_metropolitana_nome": "VARCHAR",
+    "mesorregiao_pndr_codigo": "INTEGER",
+    "mesorregiao_pndr_nome": "VARCHAR",
+    "amazonia_legal": "BOOLEAN",
+    "semiarido": "BOOLEAN",
+    "pantanal": "BOOLEAN",
+    "quilombo_situacao_codigo": "SMALLINT",
+    "quilombo_situacao_nome": "VARCHAR",
+    "indigena_situacao_codigo": "SMALLINT",
+    "indigena_situacao_nome": "VARCHAR",
+    "favela": "BOOLEAN",
+    "fronteira_situacao_codigo": "SMALLINT",
+    "fronteira_situacao_nome": "VARCHAR",
+    "populacao_2022": "INTEGER",
+    "ignorado": "BOOLEAN",
+    "ivs_faixa_codigo": "SMALLINT",
+    "ivs_faixa_nome": "VARCHAR",
+    "idhm_faixa_codigo": "SMALLINT",
+    "idhm_faixa_nome": "VARCHAR"
+   }
+  },
+  {
+   "nome": "uf_arquivo_unidades_federacao",
+   "caminho": "auxiliares/uf_arquivo_unidades_federacao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-auxiliares/aux_uf_arquivo_unidades_federacao.parquet",
+   "tamanho": 1459,
+   "sha256": "8fab821477d4b30e7909474b66b5eec9f40a0b72c5f491080387ee2c1e8224d3",
+   "linhas": 28,
+   "colunas": {
+    "codigo": "VARCHAR",
+    "codigo_ibge": "SMALLINT",
+    "nome": "VARCHAR",
+    "regiao_codigo": "SMALLINT",
+    "regiao_nome": "VARCHAR"
+   }
+  }
+ ]
+}
