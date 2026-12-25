@@ -31,6 +31,7 @@ repositório como responsável pela organização dos dados.
 | [mix](mix/) | Mix público-privado dos estabelecimentos | Ministério da Saúde (CNES, SIH, SIA) e ANS | `mix-AAAA`, `mix-auxiliares` |
 | [ressarcimento](ressarcimento/) | Ressarcimento ao SUS | Agência Nacional de Saúde Suplementar (ANS) | `ressarcimento-AAAA`, `ressarcimento-auxiliares` |
 | [entes](entes/) | Painel dos entes (municípios e Estados) | IBGE, Tesouro Nacional, Fundo Nacional de Saúde, ANS, Ministério da Saúde e outros | `entes-AAAA`, `entes-auxiliares` |
+| [painel](painel/) | Painel municipal de cruzamentos (município × ano, comparação por estrato, estudos de evento) | Derivado dos conjuntos acima (Ministério da Saúde, IBGE, ANS, Tesouro Nacional, FNS, MTE) | `painel-AAAA`, `painel-geral`, `painel-auxiliares` |
 | [drg](drg/) | DRG experimental das internações | Ministério da Saúde, DATASUS (SIH/SUS); lógica adaptada do NordDRG | `drg-AAAA`, `drg-auxiliares` |
 
 ## Atenção Primária (SIAPS)
@@ -115,7 +116,7 @@ for a in idx["arquivos"]:
         urllib.request.urlretrieve(a["url"], a["url"].rsplit("/", 1)[1])
 ```
 
-## Conjuntos montados pelo Tabulador SUS (óbitos, nascidos vivos, SRAG, vacinas, RAIS, mix, ressarcimento, entes, DRG)
+## Conjuntos montados pelo Tabulador SUS (óbitos, nascidos vivos, SRAG, vacinas, RAIS, mix, ressarcimento, entes, painel, DRG)
 
 ### Como os arquivos estão organizados
 
@@ -255,6 +256,51 @@ for a in idx["arquivos"]:
   o grupo, como agregar e notas. `provisorio = true` marca valor que ainda muda (ano incompleto, edição ainda não
   fechada).
 - O Distrito Federal é ente distrital: no território conta como município e como UF.
+
+### Painel municipal de cruzamentos — pasta [painel](painel/)
+
+- **Origem:** derivado, pelo Tabulador SUS, só de conjuntos de **acesso público** já tratados (nada vem de login ou
+  acesso restrito): internações (SIH) e produção ambulatorial (SIA) do FTP do DATASUS, CNES, APS (SIAPS), SIM,
+  SINASC, e-Gestor APS, SIOPS, Mais Médicos, RAIS (MTE), beneficiários de planos e ressarcimento (ANS), mix
+  público-privado e as variáveis do [painel dos entes](#painel-dos-entes-municípios-e-estados--pasta-entes) (IBGE,
+  Siconfi/Tesouro Nacional, Fundo Nacional de Saúde, Portal da Transparência, CAPAG, MUNIC). **2000 em diante**; cada
+  coluna começa no ano em que a fonte existe (SIH e SIA de 2008, FNS de 2013, CAPAG de 2017...). Cite o órgão de
+  origem de cada coluna e este repositório como responsável pelo cálculo.
+- **Tabelas:**
+  - `painel_municipio_ano` (release `painel-AAAA`): uma linha por `municipio` e ano. População total (IBGE) e
+    `populacao_sus` (SUS-dependente), `porte`, `quintil_pib`, `estrato`, e os agregados de todos os conjuntos com o
+    prefixo da fonte (`sih_*`, `sia_*`, `aps_*`, `leitos_*`, `equipes_*`, `cnes_*`, `sim_*`, `sinasc_*`, `rais_*`,
+    `pmm_*`, `prov_*`, `fin_*` receitas, `fns_*` repasses do Fundo Nacional de Saúde por categoria, `emendas_*`,
+    `siops_*`, `capag_*` e `cap_*` capacidades estatais, `ans_*`, `ress_*`, `mix_*`, `egestor_*`); colunas `*_real` em
+    R$ constantes (IPCA, `ipca_fator`); `meses_*` (meses com dado no ano), `provisorio` e `provisorio_fontes`. Fluxos
+    (AIH, produção, gasto, receitas) são a soma do ano; estoques (leitos, equipes, beneficiários, médicos), a média dos
+    meses com dado. Coluna sem dado no ano = nulo (não zero).
+  - `painel_comparacao_estrato` (`painel-AAAA`): município × `indicador` × `tipo_estrato`: `valor`, `numerador`,
+    `denominador`, a distribuição dos pares do estrato (`p10`, `p25`, `mediana`, `p75`, `p90`, `n_estrato`),
+    `faixa_estrato`, `razao_mediana`, `pct_pares_acima` e `pct_pares_iguais`, a mediana do porte e a nacional.
+    **Comparação só dentro do estrato** (porte × quintil de PIB per capita ou de receita corrente por habitante),
+    **sem ranking**.
+  - `painel_mediana_brasil` (`painel-AAAA`): mediana nacional de cada indicador por ano (contexto de calendário).
+  - `painel_pmm_naotratados` (`painel-geral`): estudo de evento do Programa Mais Médicos, cada município tratado ×
+    municípios do mesmo estrato ainda sem o programa (`v_*` valor, `ref_*` referência, `n_ref_*` pares, `dif_*`).
+  - `painel_cuba_mes` (`painel-geral`): estudo de evento da saída dos médicos cubanos (11/2018), município × mês
+    (`competencia`, `meses_desde_evento`), com reposição de médicos, APS, internações sensíveis e equipes sem médico;
+    `ctx_*` = mediana nacional do mês, só como contexto.
+- **Códigos:** `municipio` é o código IBGE de 6 dígitos; `porte`, `quintil_pib`, `estrato`, `tipo_estrato`,
+  `faixa_estrato` e `indicador` estão em `aux_painel_*.parquet` (`aux_painel_indicadores.parquet` traz o numerador,
+  o denominador, o fator, a unidade e notas de cada indicador); as variáveis vindas dos entes, em
+  `aux_entes_variaveis.parquet`.
+- **Dois denominadores:** as taxas aparecem pela população total e pela população **SUS-dependente** (população −
+  beneficiários de planos de assistência médica da ANS, média dos trimestres do ano). A taxa por SUS-dependente é um
+  **limite superior**: o beneficiário de plano também usa o SUS e a ANS conta vínculos (quem tem dois planos conta
+  duas vezes). A taxa verdadeira fica entre as duas.
+- **Distrito Federal:** ente distrital. No território conta como município (530010) e como UF; no governo é
+  "distrital" e fica **fora** dos estratos, das medianas, das comparações e dos alertas.
+- **Não publicado:** a lista de municípios do alerta de gasto próprio baixo (o Tabulador SUS mostra só contagens).
+- **Atenção:** é uma **derivação do Tabulador SUS, não publicação oficial** de nenhum órgão; os indicadores,
+  estratos, alertas e estudos de evento são cálculos próprios, para leitura junto do contexto local, não para
+  classificar municípios. Anos com `provisorio = true` (ano incompleto, base preliminar) mudam a cada carga; quebras
+  de série estão nas notas de `aux_painel_indicadores.parquet`.
 
 ### DRG experimental das internações — pasta [drg](drg/)
 

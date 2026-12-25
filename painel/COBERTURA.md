@@ -1,0 +1,91 @@
+# Cobertura: Painel municipal de cruzamentos
+
+> Derivado dos conjuntos públicos já tratados pelo Tabulador SUS (SIH, SIA, CNES, APS, SIM, SINASC, RAIS, e-Gestor APS, SIOPS, Mais Médicos, ressarcimento, mix e painel dos entes), agregados por município e ano, 2000 em diante (cada coluna a partir do ano em que a fonte existe). Derivação feita pelo Tabulador SUS a partir de dados de acesso público; não é publicação oficial do órgão de origem. Indicadores calculados pelo Tabulador SUS; comparação só dentro do estrato (porte × quintil), sem ranking. Anos marcados como provisórios mudam.
+
+| Tabela | Ano | Arquivos | Linhas | Tamanho |
+|---|---|---:|---:|---:|
+| `painel_comparacao_estrato` | 2000 | 1 | 75.750 | 1,1 MB |
+| `painel_comparacao_estrato` | 2001 | 1 | 75.982 | 1,2 MB |
+| `painel_comparacao_estrato` | 2002 | 1 | 87.280 | 1,9 MB |
+| `painel_comparacao_estrato` | 2003 | 1 | 87.318 | 1,9 MB |
+| `painel_comparacao_estrato` | 2004 | 1 | 87.282 | 1,9 MB |
+| `painel_comparacao_estrato` | 2005 | 1 | 120.440 | 2,5 MB |
+| `painel_comparacao_estrato` | 2006 | 1 | 120.470 | 2,5 MB |
+| `painel_comparacao_estrato` | 2007 | 1 | 142.660 | 2,9 MB |
+| `painel_comparacao_estrato` | 2008 | 1 | 198.198 | 4,3 MB |
+| `painel_comparacao_estrato` | 2009 | 1 | 198.166 | 4,1 MB |
+| `painel_comparacao_estrato` | 2010 | 1 | 216.626 | 4,6 MB |
+| `painel_comparacao_estrato` | 2011 | 1 | 216.782 | 4,6 MB |
+| `painel_comparacao_estrato` | 2012 | 1 | 216.424 | 4,6 MB |
+| `painel_comparacao_estrato` | 2013 | 1 | 316.520 | 6,9 MB |
+| `painel_comparacao_estrato` | 2014 | 1 | 327.148 | 7,5 MB |
+| `painel_comparacao_estrato` | 2015 | 1 | 327.562 | 7,4 MB |
+| `painel_comparacao_estrato` | 2016 | 1 | 362.044 | 8,2 MB |
+| `painel_comparacao_estrato` | 2017 | 1 | 363.008 | 8,1 MB |
+| `painel_comparacao_estrato` | 2018 | 1 | 363.206 | 8,1 MB |
+| `painel_comparacao_estrato` | 2019 | 1 | 363.088 | 8,1 MB |
+| `painel_comparacao_estrato` | 2020 | 1 | 362.356 | 8,1 MB |
+| `painel_comparacao_estrato` | 2021 | 1 | 363.056 | 8,0 MB |
+| `painel_comparacao_estrato` | 2022 | 1 | 363.230 | 8,1 MB |
+| `painel_comparacao_estrato` | 2023 | 1 | 363.110 | 8,0 MB |
+| `painel_comparacao_estrato` | 2024 | 1 | 395.920 | 8,7 MB |
+| `painel_comparacao_estrato` | 2025 | 1 | 396.388 | 8,6 MB |
+| `painel_comparacao_estrato` | 2026 | 1 | 302.930 | 6,1 MB |
+| `painel_cuba_mes` | geral | 1 | 173.423 | 1,6 MB |
+| `painel_mediana_brasil` | 2000 | 1 | 7 | 0,0 MB |
+| `painel_mediana_brasil` | 2001 | 1 | 7 | 0,0 MB |
+| `painel_mediana_brasil` | 2002 | 1 | 8 | 0,0 MB |
+| `painel_mediana_brasil` | 2003 | 1 | 8 | 0,0 MB |
+| `painel_mediana_brasil` | 2004 | 1 | 8 | 0,0 MB |
+| `painel_mediana_brasil` | 2005 | 1 | 11 | 0,0 MB |
+| `painel_mediana_brasil` | 2006 | 1 | 11 | 0,0 MB |
+| `painel_mediana_brasil` | 2007 | 1 | 13 | 0,0 MB |
+| `painel_mediana_brasil` | 2008 | 1 | 18 | 0,0 MB |
+| `painel_mediana_brasil` | 2009 | 1 | 18 | 0,0 MB |
+| `painel_mediana_brasil` | 2010 | 1 | 20 | 0,0 MB |
+| `painel_mediana_brasil` | 2011 | 1 | 20 | 0,0 MB |
+| `painel_mediana_brasil` | 2012 | 1 | 20 | 0,0 MB |
+| `painel_mediana_brasil` | 2013 | 1 | 29 | 0,0 MB |
+| `painel_mediana_brasil` | 2014 | 1 | 30 | 0,0 MB |
+| `painel_mediana_brasil` | 2015 | 1 | 30 | 0,0 MB |
+| `painel_mediana_brasil` | 2016 | 1 | 34 | 0,0 MB |
+| `painel_mediana_brasil` | 2017 | 1 | 34 | 0,0 MB |
+| `painel_mediana_brasil` | 2018 | 1 | 34 | 0,0 MB |
+| `painel_mediana_brasil` | 2019 | 1 | 34 | 0,0 MB |
+| `painel_mediana_brasil` | 2020 | 1 | 34 | 0,0 MB |
+| `painel_mediana_brasil` | 2021 | 1 | 34 | 0,0 MB |
+| `painel_mediana_brasil` | 2022 | 1 | 34 | 0,0 MB |
+| `painel_mediana_brasil` | 2023 | 1 | 34 | 0,0 MB |
+| `painel_mediana_brasil` | 2024 | 1 | 37 | 0,0 MB |
+| `painel_mediana_brasil` | 2025 | 1 | 37 | 0,0 MB |
+| `painel_mediana_brasil` | 2026 | 1 | 28 | 0,0 MB |
+| `painel_municipio_ano` | 2000 | 1 | 5.570 | 0,2 MB |
+| `painel_municipio_ano` | 2001 | 1 | 5.570 | 0,2 MB |
+| `painel_municipio_ano` | 2002 | 1 | 5.570 | 0,3 MB |
+| `painel_municipio_ano` | 2003 | 1 | 5.570 | 0,3 MB |
+| `painel_municipio_ano` | 2004 | 1 | 5.570 | 0,3 MB |
+| `painel_municipio_ano` | 2005 | 1 | 5.570 | 0,3 MB |
+| `painel_municipio_ano` | 2006 | 1 | 5.570 | 0,4 MB |
+| `painel_municipio_ano` | 2007 | 1 | 5.570 | 0,4 MB |
+| `painel_municipio_ano` | 2008 | 1 | 5.570 | 0,6 MB |
+| `painel_municipio_ano` | 2009 | 1 | 5.570 | 0,7 MB |
+| `painel_municipio_ano` | 2010 | 1 | 5.570 | 0,8 MB |
+| `painel_municipio_ano` | 2011 | 1 | 5.570 | 0,8 MB |
+| `painel_municipio_ano` | 2012 | 1 | 5.570 | 0,8 MB |
+| `painel_municipio_ano` | 2013 | 1 | 5.570 | 1,9 MB |
+| `painel_municipio_ano` | 2014 | 1 | 5.570 | 2,1 MB |
+| `painel_municipio_ano` | 2015 | 1 | 5.570 | 2,1 MB |
+| `painel_municipio_ano` | 2016 | 1 | 5.570 | 2,2 MB |
+| `painel_municipio_ano` | 2017 | 1 | 5.570 | 2,2 MB |
+| `painel_municipio_ano` | 2018 | 1 | 5.570 | 2,3 MB |
+| `painel_municipio_ano` | 2019 | 1 | 5.570 | 2,2 MB |
+| `painel_municipio_ano` | 2020 | 1 | 5.570 | 2,3 MB |
+| `painel_municipio_ano` | 2021 | 1 | 5.570 | 2,3 MB |
+| `painel_municipio_ano` | 2022 | 1 | 5.570 | 2,3 MB |
+| `painel_municipio_ano` | 2023 | 1 | 5.570 | 2,3 MB |
+| `painel_municipio_ano` | 2024 | 1 | 5.570 | 2,5 MB |
+| `painel_municipio_ano` | 2025 | 1 | 5.571 | 2,5 MB |
+| `painel_municipio_ano` | 2026 | 1 | 5.571 | 1,5 MB |
+| `painel_pmm_naotratados` | geral | 1 | 130.572 | 13,1 MB |
+
+Total: 83 arquivos, 7.267.963 linhas, 199,5 MB. Auxiliares (tabelas de códigos): 9 arquivos no release `painel-auxiliares`.

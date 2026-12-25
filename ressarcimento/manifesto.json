@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "ressarcimento",
  "titulo": "Ressarcimento ao SUS (ANS)",
- "gerado_em": "2026-12-25T16:55:24-03:00",
+ "gerado_em": "2026-12-25T18:27:02-03:00",
  "fonte": {
   "acesso": "público",
   "orgao": "Agência Nacional de Saúde Suplementar (ANS)",
@@ -324,6 +324,86 @@
   },
   {
    "tabela": "ans_ressarcimento_producao",
+   "ano": "2008",
+   "chave": "producao",
+   "caminho": "fatos/ans_ressarcimento_producao/ano_arquivo=2008/producao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ressarcimento-2008/ans_ressarcimento_producao_2008_producao.parquet",
+   "tamanho": 1111981,
+   "sha256": "ea1eab3210307fff245c06c1edddbc76dfff8fdaaa278bf1909d71eff8aa94fd",
+   "linhas": 89714
+  },
+  {
+   "tabela": "ans_ressarcimento_producao",
+   "ano": "2009",
+   "chave": "producao",
+   "caminho": "fatos/ans_ressarcimento_producao/ano_arquivo=2009/producao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ressarcimento-2009/ans_ressarcimento_producao_2009_producao.parquet",
+   "tamanho": 1398977,
+   "sha256": "d4a62a26d5af4ddfc9aa546bb0b74fcd66e3ba97a0381eb9e5d4683ad8c916b3",
+   "linhas": 92999
+  },
+  {
+   "tabela": "ans_ressarcimento_producao",
+   "ano": "2010",
+   "chave": "producao",
+   "caminho": "fatos/ans_ressarcimento_producao/ano_arquivo=2010/producao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ressarcimento-2010/ans_ressarcimento_producao_2010_producao.parquet",
+   "tamanho": 1427684,
+   "sha256": "ed770ed79d9b193929ad9e502a576687237cdf01bd3f0695c83df75d24c142b0",
+   "linhas": 95290
+  },
+  {
+   "tabela": "ans_ressarcimento_producao",
+   "ano": "2011",
+   "chave": "producao",
+   "caminho": "fatos/ans_ressarcimento_producao/ano_arquivo=2011/producao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ressarcimento-2011/ans_ressarcimento_producao_2011_producao.parquet",
+   "tamanho": 1456308,
+   "sha256": "163e1848b2c72ed78a078faba975a6e6938d57a553bf478eaa05eb79026f381d",
+   "linhas": 97061
+  },
+  {
+   "tabela": "ans_ressarcimento_producao",
+   "ano": "2012",
+   "chave": "producao",
+   "caminho": "fatos/ans_ressarcimento_producao/ano_arquivo=2012/producao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ressarcimento-2012/ans_ressarcimento_producao_2012_producao.parquet",
+   "tamanho": 1887447,
+   "sha256": "3ebeeb73621ea2bf8d4bc73192f55ba6f2b9fc70c12d7f346edb22a9e1b5fced",
+   "linhas": 96528
+  },
+  {
+   "tabela": "ans_ressarcimento_producao",
+   "ano": "2013",
+   "chave": "producao",
+   "caminho": "fatos/ans_ressarcimento_producao/ano_arquivo=2013/producao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ressarcimento-2013/ans_ressarcimento_producao_2013_producao.parquet",
+   "tamanho": 1718948,
+   "sha256": "85f90553f4c0c2f83dee551411a78e98fbaecea8398847c3d8b65a58e8a541ab",
+   "linhas": 77572
+  },
+  {
+   "tabela": "ans_ressarcimento_producao",
+   "ano": "2014",
+   "chave": "producao",
+   "caminho": "fatos/ans_ressarcimento_producao/ano_arquivo=2014/producao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ressarcimento-2014/ans_ressarcimento_producao_2014_producao.parquet",
+   "tamanho": 1744339,
+   "sha256": "05afa82a2609d9047dc5b76f494c4dbe808a2ab9e7a95aa3892c0e732ec67fe3",
+   "linhas": 78040
+  },
+  {
+   "tabela": "ans_ressarcimento_producao",
+   "ano": "2015",
+   "chave": "producao",
+   "caminho": "fatos/ans_ressarcimento_producao/ano_arquivo=2015/producao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ressarcimento-2015/ans_ressarcimento_producao_2015_producao.parquet",
+   "tamanho": 1659069,
+   "sha256": "e119584b220bc62db2505895f0ef31b479545e8d8840551a2339d87489a55ec5",
+   "linhas": 77071
+  },
+  {
+   "tabela": "ans_ressarcimento_producao",
    "ano": "2016",
    "chave": "producao",
    "caminho": "fatos/ans_ressarcimento_producao/ano_arquivo=2016/producao.parquet",
@@ -419,7 +499,7 @@
    "caminho": "fatos/ans_ressarcimento_producao/ano_arquivo=2025/producao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ressarcimento-2025/ans_ressarcimento_producao_2025_producao.parquet",
    "tamanho": 1815867,
-   "sha256": "6eb3c1773c6264ca2417b98d45080009e3defcddd0c07062ec2aac83a54b715a",
+   "sha256": "d51e4915e7f10ace96be620c2267cf193bdf11b9aaee976e2cc8f892cf50562c",
    "linhas": 86409
   }
  ],
@@ -428,9 +508,9 @@
    "nome": "diag_princ_cid10",
    "caminho": "auxiliares/diag_princ_cid10.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ressarcimento-auxiliares/aux_diag_princ_cid10.parquet",
-   "tamanho": 279232,
-   "sha256": "d29bd23ae4ecbd9826483a115d742339325ddda596509aded4198a412852c207",
-   "linhas": 14453,
+   "tamanho": 281685,
+   "sha256": "27a49ec327ab60eaacf1e42857693e72fda0b98bf8a9652970815158bbacc3ed",
+   "linhas": 14569,
    "colunas": {
     "codigo": "VARCHAR",
     "codigo_formatado": "VARCHAR",
@@ -478,9 +558,9 @@
    "nome": "munic_res_municipios",
    "caminho": "auxiliares/munic_res_municipios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ressarcimento-auxiliares/aux_munic_res_municipios.parquet",
-   "tamanho": 136304,
-   "sha256": "d1b1c789f505635cae6f2d0648e2ff66c0a55b8dba24aae5678774f0c37c7cf9",
-   "linhas": 6200,
+   "tamanho": 136377,
+   "sha256": "ca0c00efd61f789f768fee83ac56b25522398f23c8d895115581df7fe0718617",
+   "linhas": 6203,
    "colunas": {
     "codigo": "INTEGER",
     "nome": "VARCHAR",
@@ -610,8 +690,8 @@
    "nome": "ressarcimento_operadoras",
    "caminho": "auxiliares/ressarcimento_operadoras.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ressarcimento-auxiliares/aux_ressarcimento_operadoras.parquet",
-   "tamanho": 109488,
-   "sha256": "f519068e700e5fb3eb2d5ca6a5ce6dab93e03dfde1bd6ffb161a58c79432b26b",
+   "tamanho": 109544,
+   "sha256": "9e9de61c8810ffe624b2540d1a6e0fcad07ed197db31b729f602ddd838b482df",
    "linhas": 4188,
    "colunas": {
     "codigo": "INTEGER",

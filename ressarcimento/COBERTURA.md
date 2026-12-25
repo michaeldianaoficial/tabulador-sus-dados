@@ -29,6 +29,14 @@
 | `ans_ressarcimento` | 2023 | 1 | 601.944 | 7,5 MB |
 | `ans_ressarcimento` | 2024 | 1 | 660.353 | 8,3 MB |
 | `ans_ressarcimento` | 2025 | 1 | 703.426 | 7,6 MB |
+| `ans_ressarcimento_producao` | 2008 | 1 | 89.714 | 1,1 MB |
+| `ans_ressarcimento_producao` | 2009 | 1 | 92.999 | 1,3 MB |
+| `ans_ressarcimento_producao` | 2010 | 1 | 95.290 | 1,4 MB |
+| `ans_ressarcimento_producao` | 2011 | 1 | 97.061 | 1,4 MB |
+| `ans_ressarcimento_producao` | 2012 | 1 | 96.528 | 1,8 MB |
+| `ans_ressarcimento_producao` | 2013 | 1 | 77.572 | 1,6 MB |
+| `ans_ressarcimento_producao` | 2014 | 1 | 78.040 | 1,7 MB |
+| `ans_ressarcimento_producao` | 2015 | 1 | 77.071 | 1,6 MB |
 | `ans_ressarcimento_producao` | 2016 | 1 | 75.956 | 1,6 MB |
 | `ans_ressarcimento_producao` | 2017 | 1 | 75.508 | 1,5 MB |
 | `ans_ressarcimento_producao` | 2018 | 1 | 76.312 | 1,6 MB |
@@ -40,4 +48,4 @@
 | `ans_ressarcimento_producao` | 2024 | 1 | 82.222 | 1,8 MB |
 | `ans_ressarcimento_producao` | 2025 | 1 | 86.409 | 1,7 MB |
 
-Total: 35 arquivos, 11.189.067 linhas, 151,6 MB. Auxiliares (tabelas de códigos): 17 arquivos no release `ressarcimento-auxiliares`.
+Total: 43 arquivos, 11.893.342 linhas, 163,4 MB. Auxiliares (tabelas de códigos): 17 arquivos no release `ressarcimento-auxiliares`.

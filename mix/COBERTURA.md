@@ -7,14 +7,14 @@
 | `mix_estabelecimentos` | 2005 | 5 | 574.627 | 4,2 MB |
 | `mix_estabelecimentos` | 2006 | 12 | 1.656.056 | 12,3 MB |
 | `mix_estabelecimentos` | 2007 | 12 | 1.983.821 | 14,8 MB |
-| `mix_estabelecimentos` | 2008 | 12 | 2.157.405 | 16,1 MB |
-| `mix_estabelecimentos` | 2009 | 12 | 2.413.769 | 18,0 MB |
-| `mix_estabelecimentos` | 2010 | 12 | 2.609.574 | 19,7 MB |
-| `mix_estabelecimentos` | 2011 | 12 | 2.779.339 | 20,9 MB |
-| `mix_estabelecimentos` | 2012 | 12 | 2.935.832 | 22,8 MB |
-| `mix_estabelecimentos` | 2013 | 12 | 3.093.382 | 24,6 MB |
-| `mix_estabelecimentos` | 2014 | 12 | 3.279.781 | 26,0 MB |
-| `mix_estabelecimentos` | 2015 | 12 | 3.362.273 | 26,2 MB |
+| `mix_estabelecimentos` | 2008 | 12 | 2.157.998 | 23,8 MB |
+| `mix_estabelecimentos` | 2009 | 12 | 2.414.055 | 26,3 MB |
+| `mix_estabelecimentos` | 2010 | 12 | 2.609.675 | 28,0 MB |
+| `mix_estabelecimentos` | 2011 | 12 | 2.779.472 | 29,4 MB |
+| `mix_estabelecimentos` | 2012 | 12 | 2.935.912 | 31,5 MB |
+| `mix_estabelecimentos` | 2013 | 12 | 3.093.386 | 32,7 MB |
+| `mix_estabelecimentos` | 2014 | 12 | 3.279.781 | 34,5 MB |
+| `mix_estabelecimentos` | 2015 | 12 | 3.362.274 | 34,8 MB |
 | `mix_estabelecimentos` | 2016 | 12 | 3.513.595 | 35,2 MB |
 | `mix_estabelecimentos` | 2017 | 12 | 3.655.671 | 36,4 MB |
 | `mix_estabelecimentos` | 2018 | 12 | 3.875.237 | 37,3 MB |
@@ -27,4 +27,4 @@
 | `mix_estabelecimentos` | 2025 | 12 | 5.531.793 | 50,7 MB |
 | `mix_estabelecimentos` | 2026 | 11 | 5.380.572 | 46,8 MB |
 
-Total: 256 arquivos, 75.457.313 linhas, 664,9 MB. Auxiliares (tabelas de códigos): 19 arquivos no release `mix-auxiliares`.
+Total: 256 arquivos, 75.458.511 linhas, 731,7 MB. Auxiliares (tabelas de códigos): 19 arquivos no release `mix-auxiliares`.

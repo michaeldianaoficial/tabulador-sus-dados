@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "mix",
  "titulo": "Mix público-privado dos estabelecimentos de saúde",
- "gerado_em": "2026-12-25T17:52:22-03:00",
+ "gerado_em": "2026-12-25T18:29:50-03:00",
  "fonte": {
   "acesso": "público",
   "orgao": "Ministério da Saúde (CNES, SIH, SIA) e ANS",
@@ -365,9 +365,9 @@
    "chave": "200801",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2008/200801.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2008/mix_estabelecimentos_200801.parquet",
-   "tamanho": 1342830,
-   "sha256": "b5f915d45cdb7cdae1c3fa8755a6623a5c15fc0692a06ec5005ea63687f19491",
-   "linhas": 171877
+   "tamanho": 1937457,
+   "sha256": "4a13ab1fab9453d15e22f0237cca6ca1447c8c1db5a0a36fcab55e48f0ba1ce1",
+   "linhas": 171917
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -375,9 +375,9 @@
    "chave": "200802",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2008/200802.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2008/mix_estabelecimentos_200802.parquet",
-   "tamanho": 1352119,
-   "sha256": "56fd4a076bd33524092e323dad942acdd2291431e084521f5103bf0380e514af",
-   "linhas": 173125
+   "tamanho": 1989987,
+   "sha256": "e59c8370635949c97fa09145df5c2f7fa5bee72ccf075d0690b7a4c7852aae28",
+   "linhas": 173170
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -385,9 +385,9 @@
    "chave": "200803",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2008/200803.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2008/mix_estabelecimentos_200803.parquet",
-   "tamanho": 1361348,
-   "sha256": "23beda6f4b4564347470479ef9273b8469b3605312bd53258a6ca3549ca07790",
-   "linhas": 174169
+   "tamanho": 2024788,
+   "sha256": "2d516111cfa99b020677d704ce6fe20371b30f304d65e4a1df251a03aa1a60d0",
+   "linhas": 174208
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -395,9 +395,9 @@
    "chave": "200804",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2008/200804.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2008/mix_estabelecimentos_200804.parquet",
-   "tamanho": 1369107,
-   "sha256": "95c9fc2c989d4c7f5d9229cba40b34fcc0272b001c18e5db7c5bd4b1724d70b2",
-   "linhas": 175470
+   "tamanho": 2039252,
+   "sha256": "551a27d607ea6d706cdea38a96e152ca611f1790bf5d13817af66d86ca029f0a",
+   "linhas": 175511
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -405,9 +405,9 @@
    "chave": "200805",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2008/200805.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2008/mix_estabelecimentos_200805.parquet",
-   "tamanho": 1375791,
-   "sha256": "b061de1c79204bd34f2861c70cdcb4fbc1027d34d1595837bd7d585be01a87c0",
-   "linhas": 176495
+   "tamanho": 2055417,
+   "sha256": "1d8c662bc4dea00a3355693e9fa4002664644a81affb41a460e9b6ac3c771e6d",
+   "linhas": 176545
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -415,9 +415,9 @@
    "chave": "200806",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2008/200806.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2008/mix_estabelecimentos_200806.parquet",
-   "tamanho": 1390964,
-   "sha256": "bc8970af781dee63678e3b76d0ebff0349654d220ceeabb3d3c3d096905ab9b5",
-   "linhas": 178136
+   "tamanho": 2084073,
+   "sha256": "cdb8ac9bd00f6ec0818723e1aec7d3775aed75b1ccf9c91f2f91b924d407e410",
+   "linhas": 178180
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -425,9 +425,9 @@
    "chave": "200807",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2008/200807.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2008/mix_estabelecimentos_200807.parquet",
-   "tamanho": 1403568,
-   "sha256": "a19d275e9e7421173fbe13bd92f84af5b2d04afd4d8cbb5011fb19e3fbdbf964",
-   "linhas": 179770
+   "tamanho": 2096218,
+   "sha256": "cecf995f134307fe1b252ab28a7295b860187dac8418546baa3ea81fcd632df7",
+   "linhas": 179861
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -435,9 +435,9 @@
    "chave": "200808",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2008/200808.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2008/mix_estabelecimentos_200808.parquet",
-   "tamanho": 1419515,
-   "sha256": "032e2db1740bfe4b04110695c2f6338fc91b87ee8d9401055eb779d56cdc845d",
-   "linhas": 181706
+   "tamanho": 2117098,
+   "sha256": "a3cf8871bf3ca5e046bb98eda18987919814ba33445453acd08f9e55787c1e6c",
+   "linhas": 181720
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -445,9 +445,9 @@
    "chave": "200809",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2008/200809.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2008/mix_estabelecimentos_200809.parquet",
-   "tamanho": 1432154,
-   "sha256": "e8e2d383c15f6898663f1334ef7bee95d638cbd7cd10f99d4df53dae10bcf03b",
-   "linhas": 183452
+   "tamanho": 2122946,
+   "sha256": "8a44cbd2095160c3d0d39039e7f23bc7f5c415c98be3060b2442b118955b39af",
+   "linhas": 183492
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -455,9 +455,9 @@
    "chave": "200810",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2008/200810.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2008/mix_estabelecimentos_200810.parquet",
-   "tamanho": 1441051,
-   "sha256": "932ee47402ac7988f84f2842ee464b814739a6dff8e78dec2d76b966841d1886",
-   "linhas": 184974
+   "tamanho": 2143064,
+   "sha256": "abd1754b54e8638ba41c026b34fa500ee0ea1a6947c7a04e793b0d16db11ec07",
+   "linhas": 185033
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -465,9 +465,9 @@
    "chave": "200811",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2008/200811.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2008/mix_estabelecimentos_200811.parquet",
-   "tamanho": 1462036,
-   "sha256": "89c615ba57303e964bc48dbb54ffa8b339f60217392b5e22ec249d48ca677022",
-   "linhas": 187668
+   "tamanho": 2153117,
+   "sha256": "ae7a8498c392f674a1e1cc70c1f936ff910fdba3875e21c36853ea6c5471fc6c",
+   "linhas": 187716
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -475,9 +475,9 @@
    "chave": "200812",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2008/200812.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2008/mix_estabelecimentos_200812.parquet",
-   "tamanho": 1486924,
-   "sha256": "a2b6a223758c872b11a36ebe33f5695067e5867fb0e2b222bf9671aadac168bc",
-   "linhas": 190563
+   "tamanho": 2186785,
+   "sha256": "c15c51d6e7ecd2a0ec719ea4f93112f09427c372213e5c547c847daef150dacc",
+   "linhas": 190645
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -485,9 +485,9 @@
    "chave": "200901",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2009/200901.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2009/mix_estabelecimentos_200901.parquet",
-   "tamanho": 1518564,
-   "sha256": "a11cb058c9130660573c82422adaea0ab79dc7dda32ccfcf999f5503ec014314",
-   "linhas": 192609
+   "tamanho": 2201960,
+   "sha256": "18005fb1335208bff6baa6ee75b3a3d53da805741bdc8c0587a5a902349ffff3",
+   "linhas": 192647
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -495,9 +495,9 @@
    "chave": "200902",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2009/200902.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2009/mix_estabelecimentos_200902.parquet",
-   "tamanho": 1532390,
-   "sha256": "4feb72f7471be028632a1351c10bc727f56e2863e73e4e949f84918e6b035422",
-   "linhas": 194653
+   "tamanho": 2229763,
+   "sha256": "408f715b4e0616f8700ef434ec201e6f560a8ff458ada640315fb003911f03ec",
+   "linhas": 194684
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -505,9 +505,9 @@
    "chave": "200903",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2009/200903.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2009/mix_estabelecimentos_200903.parquet",
-   "tamanho": 1526783,
-   "sha256": "32301b80923710613a3f9e75eeb507e953d4f138484b05e0dc4af91a8623a78c",
-   "linhas": 196104
+   "tamanho": 2238154,
+   "sha256": "8bfab91ff2e786ce6889eeec11c8b1ac4d388ab76248644d1afedfe911dc4caf",
+   "linhas": 196153
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -515,9 +515,9 @@
    "chave": "200904",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2009/200904.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2009/mix_estabelecimentos_200904.parquet",
-   "tamanho": 1535839,
-   "sha256": "23f2fb50e668cd966438a465620d13ef40cac4d0a597f8a74f77de0e2a84f94b",
-   "linhas": 197836
+   "tamanho": 2261078,
+   "sha256": "b2131a1ed5686558237e60365089f28925dc543b234e49dc2d23b8ec5cf2e1c7",
+   "linhas": 197860
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -525,9 +525,9 @@
    "chave": "200905",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2009/200905.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2009/mix_estabelecimentos_200905.parquet",
-   "tamanho": 1555312,
-   "sha256": "277cf3a293421d20c5a8eaf90ebd95200d6b1d32d20f9584a9555f5143bad099",
-   "linhas": 199323
+   "tamanho": 2284826,
+   "sha256": "d893499144f76b3e0228a3d02f8fa9b393ce01305e0100bf0f2b31559520b45e",
+   "linhas": 199329
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -535,9 +535,9 @@
    "chave": "200906",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2009/200906.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2009/mix_estabelecimentos_200906.parquet",
-   "tamanho": 1557723,
-   "sha256": "9021f23dbe366a7e7ba4ba2887c5dcbd175bfd9ee338b6c6f781f6b883ff128e",
-   "linhas": 200626
+   "tamanho": 2289290,
+   "sha256": "266d5c05ab40b9c94175fe2340fefcb92589b5ac6fdc7ae8398fdb1673b739fd",
+   "linhas": 200643
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -545,9 +545,9 @@
    "chave": "200907",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2009/200907.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2009/mix_estabelecimentos_200907.parquet",
-   "tamanho": 1568059,
-   "sha256": "5a344c79f8dc07f7b4686aeefade482891c6d1e09cbd9a4e465203bc7746250e",
-   "linhas": 202140
+   "tamanho": 2313579,
+   "sha256": "b8cce3257ae473b5f0c189694004705428018e9673104004186e80b142bdc393",
+   "linhas": 202173
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -555,9 +555,9 @@
    "chave": "200908",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2009/200908.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2009/mix_estabelecimentos_200908.parquet",
-   "tamanho": 1582113,
-   "sha256": "32c7b92c89cb0880cfba92d6201a4b82aaa994aba2c5b82e8d9debcb4055603e",
-   "linhas": 203450
+   "tamanho": 2331438,
+   "sha256": "f658f42b9d3fbe97f27b6d2de4b15d10b0496c065208d766986e5fd060f8ab57",
+   "linhas": 203460
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -565,9 +565,9 @@
    "chave": "200909",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2009/200909.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2009/mix_estabelecimentos_200909.parquet",
-   "tamanho": 1591588,
-   "sha256": "dcfba8c22e37d7527f4f81575edf467098f700c71cf8c07c6457879458ef9feb",
-   "linhas": 204725
+   "tamanho": 2344457,
+   "sha256": "1952807d051d9a37c81480177190974c0117b4e20f8880c87130a64137bcc396",
+   "linhas": 204749
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -575,9 +575,9 @@
    "chave": "200910",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2009/200910.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2009/mix_estabelecimentos_200910.parquet",
-   "tamanho": 1632116,
-   "sha256": "b9c75fd828a47a2382ec2cffb77d5184297a2c98d5f57f69682dcf65a905eb85",
-   "linhas": 205925
+   "tamanho": 2345321,
+   "sha256": "94c44a8bd9f09548a9ac08cfee0138ef303751e02810d994bef50258cad0db7e",
+   "linhas": 205944
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -585,9 +585,9 @@
    "chave": "200911",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2009/200911.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2009/mix_estabelecimentos_200911.parquet",
-   "tamanho": 1640566,
-   "sha256": "2a06404b4d7783edbbcd3b8dec523e273df2a5e468f6c898538b4fcc9544b546",
-   "linhas": 207567
+   "tamanho": 2357451,
+   "sha256": "cedd426c7ff48d0fb49f289ff212ad7bcce1ad63c2a5b3696297848e14bd6e5a",
+   "linhas": 207594
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -595,9 +595,9 @@
    "chave": "200912",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2009/200912.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2009/mix_estabelecimentos_200912.parquet",
-   "tamanho": 1650376,
-   "sha256": "254aa930bfdbf187de0d2bac5df20307feddffbf6f2974c266e15e5da64e497b",
-   "linhas": 208811
+   "tamanho": 2360954,
+   "sha256": "43aff026f5c9b28ae8a20a20cf9205490f6d274f69176236761b0c6d05c0f954",
+   "linhas": 208819
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -605,9 +605,9 @@
    "chave": "201001",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2010/201001.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2010/mix_estabelecimentos_201001.parquet",
-   "tamanho": 1677593,
-   "sha256": "16f4317bb55f433957d00844f053e161a4aa56800fbf73c5ff5f5c30f9ac9757",
-   "linhas": 212224
+   "tamanho": 2367265,
+   "sha256": "f644cf2bc820306064fb2a205b7e5c61674a069a68234420b5924700b7500128",
+   "linhas": 212236
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -615,9 +615,9 @@
    "chave": "201002",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2010/201002.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2010/mix_estabelecimentos_201002.parquet",
-   "tamanho": 1662871,
-   "sha256": "4e2222eee053e07b1204b06fe9821171ae2401ec8694ab627d45f70240bedb9b",
-   "linhas": 210788
+   "tamanho": 2374883,
+   "sha256": "3da622d3840454f950970bf26f3a13646f5607e4601588811e44ade7ca8de4d4",
+   "linhas": 210796
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -625,9 +625,9 @@
    "chave": "201003",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2010/201003.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2010/mix_estabelecimentos_201003.parquet",
-   "tamanho": 1676353,
-   "sha256": "67afd604433525ac670b2e43daaa13c78b13b4e7722fcf6cf142811c7697d7ab",
-   "linhas": 212093
+   "tamanho": 2394226,
+   "sha256": "d0930c7742c1fe4dcd385f796cf8b8a68e56cb64d3ddd72787ffe24328c0a79f",
+   "linhas": 212098
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -635,9 +635,9 @@
    "chave": "201004",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2010/201004.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2010/mix_estabelecimentos_201004.parquet",
-   "tamanho": 1691435,
-   "sha256": "faa2057038c5afbd058b61d35d59ab115ce6f6c8942c9191040bc59fcbf76522",
-   "linhas": 213487
+   "tamanho": 2407723,
+   "sha256": "14248ea1863a76a87ba23102f0a0b30f919bea0086c4e577b61e1dac527be5e2",
+   "linhas": 213500
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -645,9 +645,9 @@
    "chave": "201005",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2010/201005.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2010/mix_estabelecimentos_201005.parquet",
-   "tamanho": 1707815,
-   "sha256": "494623a3c802a83191f6b936dabd51fc46375e7d20258a1d71b3784edd3c19a0",
-   "linhas": 215206
+   "tamanho": 2431581,
+   "sha256": "d795150d936553513206befdb18f4d0157a27b5af7e41eb81ae53b6bf6f7e7e3",
+   "linhas": 215212
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -655,9 +655,9 @@
    "chave": "201006",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2010/201006.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2010/mix_estabelecimentos_201006.parquet",
-   "tamanho": 1717824,
-   "sha256": "c81acfb5f95939317ca8be977cc43bd8b4d08be3d21ea54e3c4b1548387dab54",
-   "linhas": 216621
+   "tamanho": 2443373,
+   "sha256": "0cb01831cb69c98162ed553b4fb4f402285499d4e59f2af0468b3f0c49cf5bb8",
+   "linhas": 216636
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -665,9 +665,9 @@
    "chave": "201007",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2010/201007.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2010/mix_estabelecimentos_201007.parquet",
-   "tamanho": 1731867,
-   "sha256": "08d85c9d94289fdb182c2ebb280293099bf002eefa665eac36379fb3aac9b151",
-   "linhas": 218340
+   "tamanho": 2459487,
+   "sha256": "b91c3d6163758789f16b00fde81fffedd0a41b3d29efe78eac1a7237ad3bf0a7",
+   "linhas": 218353
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -675,9 +675,9 @@
    "chave": "201008",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2010/201008.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2010/mix_estabelecimentos_201008.parquet",
-   "tamanho": 1733508,
-   "sha256": "41d58f63878fd10b3e70f67055686a144079307dbdc4f6d69b2783791831e399",
-   "linhas": 219839
+   "tamanho": 2473276,
+   "sha256": "0271c513157163ae441191e160bfc7aa93e96515ed5a28290d09fec164d06f32",
+   "linhas": 219844
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -685,9 +685,9 @@
    "chave": "201009",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2010/201009.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2010/mix_estabelecimentos_201009.parquet",
-   "tamanho": 1745494,
-   "sha256": "170aaa94b7497cdff1502539c4de5c62cb876b7c87b090dc8c20637b59def89a",
-   "linhas": 221057
+   "tamanho": 2481865,
+   "sha256": "766cd6fed4ecd173990d8ca2001d2a483f10a1a166683f9ea063afe41db727b8",
+   "linhas": 221064
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -695,9 +695,9 @@
    "chave": "201010",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2010/201010.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2010/mix_estabelecimentos_201010.parquet",
-   "tamanho": 1756875,
-   "sha256": "aae6d2f669102daa6d959b40e57920a823514c9fec4353312e5f0d8c7716dc39",
-   "linhas": 222291
+   "tamanho": 2495243,
+   "sha256": "df1531c0bd629d443590a3610ea066806ad72851c65612c2c5676bb800f9be04",
+   "linhas": 222296
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -705,9 +705,9 @@
    "chave": "201011",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2010/201011.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2010/mix_estabelecimentos_201011.parquet",
-   "tamanho": 1766749,
-   "sha256": "d4ca36c8af1f12a102b3387a8042d65f299465cc8e39ac898f85dd2134c9e455",
-   "linhas": 223437
+   "tamanho": 2508672,
+   "sha256": "ce907416624bcf8dc536a9f445b513e0705892687659c62389b72dd07eb5b198",
+   "linhas": 223448
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -715,9 +715,9 @@
    "chave": "201012",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2010/201012.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2010/mix_estabelecimentos_201012.parquet",
-   "tamanho": 1774718,
-   "sha256": "4a6ba81cc332a6329fa1e912ec3c1248a594c69c61b53beca464d783ed686efe",
-   "linhas": 224191
+   "tamanho": 2511917,
+   "sha256": "094f75dc613d14ca826bd7af9c784f48ca5bf1c4f310933bf727340b6f904dc2",
+   "linhas": 224192
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -725,9 +725,9 @@
    "chave": "201101",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2011/201101.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2011/mix_estabelecimentos_201101.parquet",
-   "tamanho": 1786612,
-   "sha256": "6c54ff2a6271cc8a157dd70d0e97203a7837ecfaa27aeb2a90342df0fe966abd",
-   "linhas": 225524
+   "tamanho": 2509316,
+   "sha256": "c33cb89f4903076056d7f9e7119041b4c1ba0f63016540d130257b013103de20",
+   "linhas": 225530
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -735,9 +735,9 @@
    "chave": "201102",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2011/201102.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2011/mix_estabelecimentos_201102.parquet",
-   "tamanho": 1795966,
-   "sha256": "e385ee39232e47f90696fd8d36cebc5242d729bdfd1d4090a166a480f7eaa88c",
-   "linhas": 226666
+   "tamanho": 2530210,
+   "sha256": "5b87eb0a8dd0e53ec1052b6d34ed1322892a07e77de6033d03ea9f7099c0de16",
+   "linhas": 226710
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -745,9 +745,9 @@
    "chave": "201103",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2011/201103.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2011/mix_estabelecimentos_201103.parquet",
-   "tamanho": 1808113,
-   "sha256": "acb557ad496e28852a72a67423a16fc19c37ede0888d4150619f887307f0dcf7",
-   "linhas": 228068
+   "tamanho": 2559766,
+   "sha256": "eeb9b402ab4ee96e6563da34f56b89d2bda2cb05f6bb857a535055c2a2aa17c7",
+   "linhas": 228085
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -755,9 +755,9 @@
    "chave": "201104",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2011/201104.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2011/mix_estabelecimentos_201104.parquet",
-   "tamanho": 1813669,
-   "sha256": "9ed5b86cbc79e19479e85ff127302297fa7ba174f63a5202bfb1e314a1768fe2",
-   "linhas": 228840
+   "tamanho": 2559978,
+   "sha256": "f9750280cccad0bf1ad6284d721dc3cd17f6b3777b44e7675390f47643c894bc",
+   "linhas": 228863
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -765,9 +765,9 @@
    "chave": "201105",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2011/201105.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2011/mix_estabelecimentos_201105.parquet",
-   "tamanho": 1818794,
-   "sha256": "6821d3530ac35db15321e36dc2c39e7071a09b849d767fd5926dcd3ad20765e5",
-   "linhas": 229952
+   "tamanho": 2569394,
+   "sha256": "f69baf3a837786cf0e36d0066afeeb5c42e18dc3703a33b66393b4900285d033",
+   "linhas": 229959
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -775,9 +775,9 @@
    "chave": "201106",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2011/201106.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2011/mix_estabelecimentos_201106.parquet",
-   "tamanho": 1822817,
-   "sha256": "dd5195206a33b0dc82ef919f65797d0f4806204d76b5b6f94d7196b706a40c77",
-   "linhas": 230869
+   "tamanho": 2571702,
+   "sha256": "3cd7e3602b0247024aa6672db69467d49d90dc8a8a5f07d4602c5acd941b48af",
+   "linhas": 230873
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -785,9 +785,9 @@
    "chave": "201107",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2011/201107.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2011/mix_estabelecimentos_201107.parquet",
-   "tamanho": 1833351,
-   "sha256": "02b63f437b7085fc0b0824bbb2f2006671c30cf050ba625cb72864f46e1d4cd3",
-   "linhas": 232252
+   "tamanho": 2582141,
+   "sha256": "8abde6bb08bce69c097937a9104ab892a81c120b1ec84c05d989e6c8a87286ed",
+   "linhas": 232260
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -795,9 +795,9 @@
    "chave": "201108",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2011/201108.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2011/mix_estabelecimentos_201108.parquet",
-   "tamanho": 1832298,
-   "sha256": "2fedc6790bfdfac3e0fd841ea9a5c97b4181352192ca1d99f7dd2269cf396665",
-   "linhas": 233070
+   "tamanho": 2579517,
+   "sha256": "119f04a50522a9a4b18edc5cc81e0dac34fe2e4f31619314710e0c5073f1cb62",
+   "linhas": 233074
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -805,9 +805,9 @@
    "chave": "201109",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2011/201109.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2011/mix_estabelecimentos_201109.parquet",
-   "tamanho": 1840536,
-   "sha256": "f1cfb7f2372bfa1df463990ceedee8295f7bd340ddb342764d645bc69d18b086",
-   "linhas": 234575
+   "tamanho": 2588657,
+   "sha256": "3d1bf5d3be9bd30d7527933795b056fb46bf3ce5499febd259f8989bfa2a318b",
+   "linhas": 234578
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -815,9 +815,9 @@
    "chave": "201110",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2011/201110.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2011/mix_estabelecimentos_201110.parquet",
-   "tamanho": 1848863,
-   "sha256": "612592a5aa854b241bf3c60ae5c648f939b7ae485af2102b766f6157e0443d72",
-   "linhas": 235682
+   "tamanho": 2590902,
+   "sha256": "6dec22d2d2815d33db3ca5299f02d1f0b9bcc50ba457ce0e66436121f2bda8d0",
+   "linhas": 235688
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -825,9 +825,9 @@
    "chave": "201111",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2011/201111.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2011/mix_estabelecimentos_201111.parquet",
-   "tamanho": 1856326,
-   "sha256": "cc0f02cf45b308d528976a975b15b2695af640bfb217924927fc58b0511a2f65",
-   "linhas": 236538
+   "tamanho": 2601765,
+   "sha256": "5dc74f605f71fd3b918c2f5e7952ee26876790c6c8b238bf20a567601ce5c990",
+   "linhas": 236542
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -835,9 +835,9 @@
    "chave": "201112",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2011/201112.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2011/mix_estabelecimentos_201112.parquet",
-   "tamanho": 1852506,
-   "sha256": "5cda097c5da1abb7a0f3366173b5c00e86507418ceea14aba933944b08ae2c63",
-   "linhas": 237303
+   "tamanho": 2604118,
+   "sha256": "7feb656522e433f0eaf6cd66e8a47efc4e805239cb10776a948f7a522ea7be14",
+   "linhas": 237310
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -845,9 +845,9 @@
    "chave": "201201",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2012/201201.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2012/mix_estabelecimentos_201201.parquet",
-   "tamanho": 1871485,
-   "sha256": "1df90123a1e21a01a296fb0e0a555d56ed293f4da15fdfad2201678cad05c4c3",
-   "linhas": 238416
+   "tamanho": 2600915,
+   "sha256": "201aa397ad3fcf6b14e3e85b658d9d72fa9acdb28b81e20e3b8a47fa4a7f3f2f",
+   "linhas": 238421
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -855,9 +855,9 @@
    "chave": "201202",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2012/201202.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2012/mix_estabelecimentos_201202.parquet",
-   "tamanho": 1877115,
-   "sha256": "8754e20efefdd666c1d2e655f5915c73179870cfba77cc7d284f5a53b81d7051",
-   "linhas": 239600
+   "tamanho": 2621494,
+   "sha256": "7ef566efdc224929f7649ca3eb44699943a0024cf72256193c1f1ef34e89fb75",
+   "linhas": 239603
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -865,9 +865,9 @@
    "chave": "201203",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2012/201203.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2012/mix_estabelecimentos_201203.parquet",
-   "tamanho": 1893262,
-   "sha256": "5243bd6236456286e87e0af0272c87b113c87db8f71eaf25e63908248acc5ac2",
-   "linhas": 241210
+   "tamanho": 2645969,
+   "sha256": "c3086fbdd5c2b4d7c9ad637712385f24b2ab569aa39f2ac222330ed3b373c2b6",
+   "linhas": 241223
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -875,9 +875,9 @@
    "chave": "201204",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2012/201204.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2012/mix_estabelecimentos_201204.parquet",
-   "tamanho": 1915469,
-   "sha256": "809a498fdb6607146bddd61c364070f4debb2c056477e0f81397dbf3f0cfbeac",
-   "linhas": 241664
+   "tamanho": 2662892,
+   "sha256": "98b579e622a87429940c1a9276cfd7aa9bf6d9fbe7a81a92be896b103e428abf",
+   "linhas": 241673
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -885,9 +885,9 @@
    "chave": "201205",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2012/201205.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2012/mix_estabelecimentos_201205.parquet",
-   "tamanho": 1922101,
-   "sha256": "c7e924276655b1e99d17f32cf567a48326b4de01caa5c89633499ee1bce9a310",
-   "linhas": 242627
+   "tamanho": 2689347,
+   "sha256": "3d3c10c85115df61bb2fb1e0248719884e3c4decd2b9b5826d98a88f49a7e09b",
+   "linhas": 242632
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -895,9 +895,9 @@
    "chave": "201206",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2012/201206.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2012/mix_estabelecimentos_201206.parquet",
-   "tamanho": 2033711,
-   "sha256": "7a20762c1768e29ab9df883a9c1943ca67b2ea21ba622993c479c22fe8934282",
-   "linhas": 243952
+   "tamanho": 2799382,
+   "sha256": "84895ea731ffd9dc1ae2d873bd88ca3c42d301c24ef52b9b10c430213a9bd921",
+   "linhas": 243957
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -905,9 +905,9 @@
    "chave": "201207",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2012/201207.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2012/mix_estabelecimentos_201207.parquet",
-   "tamanho": 2040847,
-   "sha256": "86e853631bc187bc23d4cfe4630ec1e27c639310c0a20c03aa4ca0b9d699a8ed",
-   "linhas": 245419
+   "tamanho": 2809640,
+   "sha256": "67b61b0bc086de936a815eca178faf1b218c8c06cf3ec22507f0cd7659d2752c",
+   "linhas": 245430
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -915,9 +915,9 @@
    "chave": "201208",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2012/201208.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2012/mix_estabelecimentos_201208.parquet",
-   "tamanho": 2056301,
-   "sha256": "11a89838be254e56112ee4a55d34cdad07a05eed1a55fa125dcbae0477f30721",
-   "linhas": 246766
+   "tamanho": 2851194,
+   "sha256": "a99b0ae08642f0f6853907d48fd4fbecca5681772d545c4e548f327405199d85",
+   "linhas": 246771
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -925,9 +925,9 @@
    "chave": "201209",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2012/201209.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2012/mix_estabelecimentos_201209.parquet",
-   "tamanho": 2080210,
-   "sha256": "7ee4557136f752d367091ea145ac4490512646420100f895d520c5440867a366",
-   "linhas": 247671
+   "tamanho": 2861684,
+   "sha256": "621a9832f0ab48d7fc7407d18aeae9c2d4d0187d0756fafaeba650507d2f6d20",
+   "linhas": 247673
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -935,9 +935,9 @@
    "chave": "201210",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2012/201210.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2012/mix_estabelecimentos_201210.parquet",
-   "tamanho": 2079497,
-   "sha256": "6189b07bc1935b19c49046baf969d8057b519c66c1171121f1ee1f9696a6d850",
-   "linhas": 248516
+   "tamanho": 2848146,
+   "sha256": "0c6690c7244f4b3109b533baa9f47091f4a74db5d58ffa82ec3e78ad54b9a60b",
+   "linhas": 248518
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -945,9 +945,9 @@
    "chave": "201211",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2012/201211.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2012/mix_estabelecimentos_201211.parquet",
-   "tamanho": 2083639,
-   "sha256": "a438efc5459a09117b3c8adf7d3946039ee76c1a1967320f9271a16cbac8a736",
-   "linhas": 249752
+   "tamanho": 2846312,
+   "sha256": "04e09b45828ddfe8d7235293fa5476fa25792526748d22ab0423cb7aee92c822",
+   "linhas": 249759
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -955,9 +955,9 @@
    "chave": "201212",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2012/201212.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2012/mix_estabelecimentos_201212.parquet",
-   "tamanho": 2085102,
-   "sha256": "3957e60de9c90629e30194ad4b90df41ffffb7bd3fb3b9f3ab43443d8366e682",
-   "linhas": 250239
+   "tamanho": 2821176,
+   "sha256": "c2ab6e113c8edafcb1d6951a9e7836c4854b61f8196acfb0812785be8a1c6c5f",
+   "linhas": 250252
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -965,9 +965,9 @@
    "chave": "201301",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2013/201301.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2013/mix_estabelecimentos_201301.parquet",
-   "tamanho": 2084122,
-   "sha256": "9b452b8d0768f9749ea445b0ba30eb478a265ed3f89169e4314f27af265f7fb0",
-   "linhas": 250754
+   "tamanho": 2737992,
+   "sha256": "8363701c1dc42b9100a911a0a6da2e53344ada519b153e998b46b1f5040cac00",
+   "linhas": 250757
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -975,8 +975,8 @@
    "chave": "201302",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2013/201302.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2013/mix_estabelecimentos_201302.parquet",
-   "tamanho": 2088994,
-   "sha256": "14651f98b1f454cb33a850f487361d0a8e92fce0fa140332905ba829e1c0c139",
+   "tamanho": 2774742,
+   "sha256": "094781521b6ab74f2dc2dd61dd729a2de27a52e5a91a8430615094c5f3dbe169",
    "linhas": 251725
   },
   {
@@ -985,9 +985,9 @@
    "chave": "201303",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2013/201303.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2013/mix_estabelecimentos_201303.parquet",
-   "tamanho": 2101367,
-   "sha256": "8fdedd15aa475086cde6ecb6f55a9081c913eaa4c46a1bbaaee075b98a309987",
-   "linhas": 252897
+   "tamanho": 2795777,
+   "sha256": "92524101072bc27b8b57565640ac85d06f5fb6facf21b3b5d88ebb1c7e732d20",
+   "linhas": 252898
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -995,8 +995,8 @@
    "chave": "201304",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2013/201304.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2013/mix_estabelecimentos_201304.parquet",
-   "tamanho": 2122430,
-   "sha256": "c13363d277b122d06db6c9e0e5b861ec46aaac58ec18067064d5f1bf565cec9b",
+   "tamanho": 2827692,
+   "sha256": "4cdfe076c777a376a16d263db3c1ceaebc7f937b93b6342ae8870c475998f473",
    "linhas": 254336
   },
   {
@@ -1005,8 +1005,8 @@
    "chave": "201305",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2013/201305.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2013/mix_estabelecimentos_201305.parquet",
-   "tamanho": 2126110,
-   "sha256": "6abfddf1cec73b8e2214546e32f913b037ee61399b1c6d9492c2b2f8c347786b",
+   "tamanho": 2831026,
+   "sha256": "f09497858c7660c7a1a0bd88a97f0acddf1eb35446762b9e9683209f69757115",
    "linhas": 255387
   },
   {
@@ -1015,8 +1015,8 @@
    "chave": "201306",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2013/201306.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2013/mix_estabelecimentos_201306.parquet",
-   "tamanho": 2139668,
-   "sha256": "c4dd3cd8dd4781320aab57e3eba8ba78b3e6f6f8f4388c667cc94ab6efcb85e4",
+   "tamanho": 2843960,
+   "sha256": "777e28aeaaf25e044ed2c23161f07f822ccbaaf97dafc63b203a767fe0e6d8dd",
    "linhas": 256688
   },
   {
@@ -1025,8 +1025,8 @@
    "chave": "201307",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2013/201307.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2013/mix_estabelecimentos_201307.parquet",
-   "tamanho": 2149814,
-   "sha256": "c52df1e8eef6ed499001826df7364fe6f8af5aa4f60f4dbb5ff09395befeed3c",
+   "tamanho": 2859639,
+   "sha256": "f3d14d7eda3025f0050478052ea9d00912cadc85185aabca7bdda6e6a255e441",
    "linhas": 258236
   },
   {
@@ -1035,8 +1035,8 @@
    "chave": "201308",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2013/201308.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2013/mix_estabelecimentos_201308.parquet",
-   "tamanho": 2162104,
-   "sha256": "20c30486bea36e36e182b2f2a5f1692ca225154e56d2a4416fdddc7c1143b53e",
+   "tamanho": 2884154,
+   "sha256": "75f72887352cf016a7ddbd3e2e9ef9536847af4060cc9ffc0ad04438d349d30e",
    "linhas": 259938
   },
   {
@@ -1045,8 +1045,8 @@
    "chave": "201309",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2013/201309.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2013/mix_estabelecimentos_201309.parquet",
-   "tamanho": 2179488,
-   "sha256": "e471e2834f20cbf25b2da6aa26ed99723b8f0bcfd319fc00ed3a0923f1160ac6",
+   "tamanho": 2905009,
+   "sha256": "6282e446a71c5ecff0d355720af6d3752550a01a5f58b490c13bbf8bb491f589",
    "linhas": 261246
   },
   {
@@ -1055,8 +1055,8 @@
    "chave": "201310",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2013/201310.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2013/mix_estabelecimentos_201310.parquet",
-   "tamanho": 2187842,
-   "sha256": "cf73dc86d08de00ad0840830f7a0ddd5ead2c2b194b01e844085e5175be61458",
+   "tamanho": 2917174,
+   "sha256": "8df10af5eaf37bdd79c94d6de00c126a02a9745843d4c25e8cd0cea3b8973b08",
    "linhas": 262855
   },
   {
@@ -1065,8 +1065,8 @@
    "chave": "201311",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2013/201311.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2013/mix_estabelecimentos_201311.parquet",
-   "tamanho": 2207280,
-   "sha256": "cfe2b092d72536a45d0158bcd21f43df9d928389a39cd773939fc133773eda73",
+   "tamanho": 2936522,
+   "sha256": "3a9a217100baa1768006835069acdfa1edede016537e7637df827032caeb9982",
    "linhas": 264029
   },
   {
@@ -1075,8 +1075,8 @@
    "chave": "201312",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2013/201312.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2013/mix_estabelecimentos_201312.parquet",
-   "tamanho": 2215346,
-   "sha256": "ddc0b80973b3455b20599ac8c4c0a6f40230b288df07386e827ef6e266876d20",
+   "tamanho": 2932168,
+   "sha256": "9d2bc861da0f53e18816a6d954bd9dfa0760a698778d56ed689194c0ac7f5276",
    "linhas": 265291
   },
   {
@@ -1085,8 +1085,8 @@
    "chave": "201401",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2014/201401.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2014/mix_estabelecimentos_201401.parquet",
-   "tamanho": 2221489,
-   "sha256": "dcfffe55b1de54d27289f7a9d81c1d7266d437877c7f3fdcff2447597f1e8f93",
+   "tamanho": 2936935,
+   "sha256": "e84f4c01522f551e8ac7a23f002a1650c6906221ec9b908f463376a1747a8b7d",
    "linhas": 266390
   },
   {
@@ -1095,8 +1095,8 @@
    "chave": "201402",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2014/201402.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2014/mix_estabelecimentos_201402.parquet",
-   "tamanho": 2222804,
-   "sha256": "cac557abd1997ebcaa45fd743a274825965098650258e3e37919d7045ab1ec9b",
+   "tamanho": 2952586,
+   "sha256": "452f6638a4297c5c9045d1ace5dcf404c55df30d510811d7d45967790383ad3a",
    "linhas": 267234
   },
   {
@@ -1105,8 +1105,8 @@
    "chave": "201403",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2014/201403.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2014/mix_estabelecimentos_201403.parquet",
-   "tamanho": 2238872,
-   "sha256": "1e10ab328e8cf4e71c8f00fc659ffd7ce8e5cd33e6b779e7b70bb685211d1e19",
+   "tamanho": 2967344,
+   "sha256": "fa7cff831be309ce45aeffaad6cc7b79b955ee671f0a2b9d097adf017ae675a1",
    "linhas": 268480
   },
   {
@@ -1115,8 +1115,8 @@
    "chave": "201404",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2014/201404.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2014/mix_estabelecimentos_201404.parquet",
-   "tamanho": 2242111,
-   "sha256": "4931e67af5ddef0becde0839913a210ea3f9d4ad892480bd002e199afd6a9b2b",
+   "tamanho": 2982933,
+   "sha256": "ff9d90226426b28fb7cf09494ede906153901cf90217c9930621b732b7abe8fa",
    "linhas": 269717
   },
   {
@@ -1125,8 +1125,8 @@
    "chave": "201405",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2014/201405.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2014/mix_estabelecimentos_201405.parquet",
-   "tamanho": 2261628,
-   "sha256": "a23c91bf3b9e768d20b9b0ae5ef1639e0220dced1561ac10764f15b81f5f49b1",
+   "tamanho": 3006805,
+   "sha256": "d78d9124af41593952b17efe941d526057a7928611904345f2f7e80a6aae37c8",
    "linhas": 271305
   },
   {
@@ -1135,8 +1135,8 @@
    "chave": "201406",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2014/201406.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2014/mix_estabelecimentos_201406.parquet",
-   "tamanho": 2262591,
-   "sha256": "b5672bdf2cf942f9dbb9eefc4fab464a511d036f0e8abda7cf224b03d5f00eba",
+   "tamanho": 3003974,
+   "sha256": "4a3c8dfe810f3ea6132e2de80e27d7862ea2158925a96feac5d05a928af74a9a",
    "linhas": 272418
   },
   {
@@ -1145,8 +1145,8 @@
    "chave": "201407",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2014/201407.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2014/mix_estabelecimentos_201407.parquet",
-   "tamanho": 2281484,
-   "sha256": "8d5abfc227be30313f8a0af116897ee0d15fc6d96e208e1b0fe183618516d0e0",
+   "tamanho": 3030707,
+   "sha256": "a34c9b0e8b55b120b2a57382d153d140ec05f641976df1571badebf1d4be0a72",
    "linhas": 273943
   },
   {
@@ -1155,8 +1155,8 @@
    "chave": "201408",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2014/201408.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2014/mix_estabelecimentos_201408.parquet",
-   "tamanho": 2292370,
-   "sha256": "ac2444393da85a0d907ad2fd136105c131d7fa5f5f0eb6349c4d2a757adcc5f4",
+   "tamanho": 3062130,
+   "sha256": "6ed1be0963275ad5586a0a344028aeb90c1667f939b6e432094c34070b62dbb4",
    "linhas": 275240
   },
   {
@@ -1165,8 +1165,8 @@
    "chave": "201409",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2014/201409.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2014/mix_estabelecimentos_201409.parquet",
-   "tamanho": 2292695,
-   "sha256": "5424434ca1919eb78862fce22188a8ca565fbe1a313ac30aa83f69a028f46ebe",
+   "tamanho": 3062658,
+   "sha256": "641d447beb379d10bf91f230071923061baa7cd72a81b03e22eff2cad0e49312",
    "linhas": 276903
   },
   {
@@ -1175,8 +1175,8 @@
    "chave": "201410",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2014/201410.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2014/mix_estabelecimentos_201410.parquet",
-   "tamanho": 2313126,
-   "sha256": "6d7d8edb674b41a850c67a610078de24f6dac2691a51280e60880fe1223db35a",
+   "tamanho": 3081605,
+   "sha256": "50d81f03f9c2391825785a8b1806f3b47a8bc920c1a2cc9e7e72bb9cf62e419d",
    "linhas": 278321
   },
   {
@@ -1185,8 +1185,8 @@
    "chave": "201411",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2014/201411.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2014/mix_estabelecimentos_201411.parquet",
-   "tamanho": 2321331,
-   "sha256": "93a6928b13b52159a738b9d89314bd115f7cce3444ac2564d8199b77ded6d0ba",
+   "tamanho": 3094834,
+   "sha256": "3671caae127a3fe985708ef6d9eaa5bc0ca556255ac77d978d8bfe2efd6d331b",
    "linhas": 279603
   },
   {
@@ -1195,8 +1195,8 @@
    "chave": "201412",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2014/201412.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2014/mix_estabelecimentos_201412.parquet",
-   "tamanho": 2322907,
-   "sha256": "80ecaa7c9d21870e85893220f71ac2cd67c20257b02183eb8d240a21d4f6cea9",
+   "tamanho": 3042901,
+   "sha256": "4e3684a851d359c8039c7e99e78a227d6b7b97b61a7bbc547a3a7f4962dcec3a",
    "linhas": 280227
   },
   {
@@ -1205,9 +1205,9 @@
    "chave": "201501",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2015/201501.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2015/mix_estabelecimentos_201501.parquet",
-   "tamanho": 2251041,
-   "sha256": "86895895ab9b82f95cca55cf9975ce8a1472d1f886aa05176e3e9f42b4cdc857",
-   "linhas": 273079
+   "tamanho": 2970621,
+   "sha256": "c34fa130ba420cbe440b5aa7b3e330f85cf4dcb7b37a22d4bd2778efd721d2a4",
+   "linhas": 273080
   },
   {
    "tabela": "mix_estabelecimentos",
@@ -1215,8 +1215,8 @@
    "chave": "201502",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2015/201502.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2015/mix_estabelecimentos_201502.parquet",
-   "tamanho": 2252588,
-   "sha256": "251c34fe5cb9d7165746ff2056b5eca010c194da15ecd6202e1642adf31ffd83",
+   "tamanho": 2985170,
+   "sha256": "a41f7b8dd3935967f72db9508d3278db5c7e797e4d78e15bc282a796313f2627",
    "linhas": 274270
   },
   {
@@ -1225,8 +1225,8 @@
    "chave": "201503",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2015/201503.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2015/mix_estabelecimentos_201503.parquet",
-   "tamanho": 2276224,
-   "sha256": "75e731e53692e8ffbca214327bc0839a6909b5892ce0df242a0df12a9c40e448",
+   "tamanho": 3030067,
+   "sha256": "c493ec3e9995431cdc7fb26746fc2c22ce742c5e912061da5684bf324d76358f",
    "linhas": 276094
   },
   {
@@ -1235,8 +1235,8 @@
    "chave": "201504",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2015/201504.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2015/mix_estabelecimentos_201504.parquet",
-   "tamanho": 2286942,
-   "sha256": "db06db595783ddbfe582fe898815d77c877e6b149ea47d035257c28b4a9e25ad",
+   "tamanho": 3039897,
+   "sha256": "cd7d3ba3a26568c260e604a5b87820145733179f701eb98e5d0b680d1b648741",
    "linhas": 277295
   },
   {
@@ -1245,8 +1245,8 @@
    "chave": "201505",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2015/201505.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2015/mix_estabelecimentos_201505.parquet",
-   "tamanho": 2292246,
-   "sha256": "11e81363debee229fe5dbb3d41fe7a74e3a8fcd066f760e526eaf3a8cd776761",
+   "tamanho": 3045989,
+   "sha256": "360a2a5b0e95e36387204f62f62e7853c88cb5bc420726b20bd29f7e8c757361",
    "linhas": 278402
   },
   {
@@ -1255,8 +1255,8 @@
    "chave": "201506",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2015/201506.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2015/mix_estabelecimentos_201506.parquet",
-   "tamanho": 2297072,
-   "sha256": "77599ca833d0017c8361e55c2eb8ea3eda241a8595b0ebf7e33f99a6306a6f4a",
+   "tamanho": 3046061,
+   "sha256": "051857cbfdff4cd2a3d21fea4722b82621c1a25de8c9a5bb0d47ef5cf9826049",
    "linhas": 279516
   },
   {
@@ -1265,8 +1265,8 @@
    "chave": "201507",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2015/201507.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2015/mix_estabelecimentos_201507.parquet",
-   "tamanho": 2309441,
-   "sha256": "2dac9ef13fcdb1eb003329b2b6470aafac4905ad618a5074c229bb28861279fc",
+   "tamanho": 3048378,
+   "sha256": "09dcc18cbb7942956fdd34c6c0052d669e7773b4e03140373d17e27a14e46cd1",
    "linhas": 281252
   },
   {
@@ -1275,8 +1275,8 @@
    "chave": "201508",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2015/201508.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2015/mix_estabelecimentos_201508.parquet",
-   "tamanho": 2320707,
-   "sha256": "7b8b508d19f6eb93f03b3672f525f6cb218760ee1e34d6653edf4a79c191e730",
+   "tamanho": 3097241,
+   "sha256": "a77b864230bfca532e4a690f964b89706d766b35d4ddd02d52cc7f5ba07fd6f3",
    "linhas": 282613
   },
   {
@@ -1285,8 +1285,8 @@
    "chave": "201509",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2015/201509.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2015/mix_estabelecimentos_201509.parquet",
-   "tamanho": 2330549,
-   "sha256": "1e98a689bb1b71ff6c572627d299fbb9c003afc195876b7c6f4eda2dbb164916",
+   "tamanho": 3089599,
+   "sha256": "9985be3d4fd3d0483f26e617bb18e008db06afaf461f90722d8ba4a7e96f90ac",
    "linhas": 283725
   },
   {
@@ -1295,8 +1295,8 @@
    "chave": "201510",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2015/201510.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2015/mix_estabelecimentos_201510.parquet",
-   "tamanho": 2339768,
-   "sha256": "3ad64c76bb01b25d8b838b907b908a4e8b623609222c1fd69336e5d4ec5e258e",
+   "tamanho": 3099195,
+   "sha256": "d843daceeabd09b77dc510fef07b4501b2cd5898f6b6906ecd8450b3ac7b14fd",
    "linhas": 284651
   },
   {
@@ -1305,8 +1305,8 @@
    "chave": "201511",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2015/201511.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2015/mix_estabelecimentos_201511.parquet",
-   "tamanho": 2271050,
-   "sha256": "ed80d217c14fe1c688c51a94fba069e39f062ad9bcb6ebef0de0503ab853bf4f",
+   "tamanho": 3026569,
+   "sha256": "1556c6a083c86c665dce26b1c132c5631dbb2d8677f97135217e27d256d6bd04",
    "linhas": 285365
   },
   {
@@ -1315,8 +1315,8 @@
    "chave": "201512",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2015/201512.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2015/mix_estabelecimentos_201512.parquet",
-   "tamanho": 2291719,
-   "sha256": "46f246643a6d413ab0f075234797de78fbe81db0bef00912d3d2e6495b8a84cb",
+   "tamanho": 3018383,
+   "sha256": "3ca3ac8ec34ec21d7269b0077465c132d120fb5373d5e87b9124c68e179fa012",
    "linhas": 286011
   },
   {
@@ -1325,8 +1325,8 @@
    "chave": "201601",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2016/201601.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2016/mix_estabelecimentos_201601.parquet",
-   "tamanho": 3004534,
-   "sha256": "55fe047c2a6a72bf06f6f5bbc65912f2c51915bb609f39fe0c03f3c9c28d367c",
+   "tamanho": 3004607,
+   "sha256": "4517b99b32006d98b6ae6ff0f9493bb66deb3938e6b0cf73722166ffb4246b97",
    "linhas": 286826
   },
   {
@@ -1335,8 +1335,8 @@
    "chave": "201602",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2016/201602.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2016/mix_estabelecimentos_201602.parquet",
-   "tamanho": 3035497,
-   "sha256": "7bdb281e436aa138ac878c14116201d17bd16625780bbc1952bba4d2c3aeb389",
+   "tamanho": 3035448,
+   "sha256": "36769b13d9aaad0d75c5538217d2a1efb3435419166df96a09fdb82c782e5a0d",
    "linhas": 288192
   },
   {
@@ -1345,8 +1345,8 @@
    "chave": "201603",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2016/201603.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2016/mix_estabelecimentos_201603.parquet",
-   "tamanho": 3050913,
-   "sha256": "cf171046edcf84ace45110effdde39da69ba02dc83456e3aa715be4022d9462b",
+   "tamanho": 3050948,
+   "sha256": "f1e2fc69c86e1d4629e64f953cc672ca6e428a3f24cb160f676933d3c6090209",
    "linhas": 288312
   },
   {
@@ -1355,8 +1355,8 @@
    "chave": "201604",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2016/201604.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2016/mix_estabelecimentos_201604.parquet",
-   "tamanho": 3057788,
-   "sha256": "fdf6fb8cece029731836d4f9e0da7451608065bd01934fdfbdd5cfad77a05f24",
+   "tamanho": 3057772,
+   "sha256": "2f20446e6956be04acb390f3c355efdfea10b2e7e4221cf3537c1cd56aea1d78",
    "linhas": 289614
   },
   {
@@ -1366,7 +1366,7 @@
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2016/201605.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2016/mix_estabelecimentos_201605.parquet",
    "tamanho": 3076293,
-   "sha256": "145443153743ef2ebc67ebf18a1a8caca814fa25d258d547d272ab9e72e1c33b",
+   "sha256": "7223f4925b5c2b8ae434a718ba5c13bae99e8218d14619f8cdd96efbfdfd17a7",
    "linhas": 290457
   },
   {
@@ -1375,8 +1375,8 @@
    "chave": "201606",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2016/201606.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2016/mix_estabelecimentos_201606.parquet",
-   "tamanho": 3085099,
-   "sha256": "f1614eec6282c3dfcdc0f6de0593df1b794521c1a4e9b13281b3c92ae072db02",
+   "tamanho": 3085056,
+   "sha256": "f9268cb3509ecc457bfe9e2db811c590feab9ec7f0e04867549d11039e744bf9",
    "linhas": 291902
   },
   {
@@ -1385,8 +1385,8 @@
    "chave": "201607",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2016/201607.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2016/mix_estabelecimentos_201607.parquet",
-   "tamanho": 3092382,
-   "sha256": "e541b60b9ca13154a79e9997a2bcb3e354dca2522cde35268cc54bc9752bd16b",
+   "tamanho": 3092432,
+   "sha256": "1ac47fb0e910a1418cacd12a24eeb1bbe02bfaa8fd02832d120ac906eee28f9b",
    "linhas": 293648
   },
   {
@@ -1395,8 +1395,8 @@
    "chave": "201608",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2016/201608.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2016/mix_estabelecimentos_201608.parquet",
-   "tamanho": 3110567,
-   "sha256": "622f21c26e98545a233d19766af6fc3d7486d0e6b9ef9483cea619ef5a97c239",
+   "tamanho": 3110600,
+   "sha256": "d7cc00acecb488d11c1466412eec2a6e8665ebe62373f611926fc0fb0a29612a",
    "linhas": 294815
   },
   {
@@ -1405,8 +1405,8 @@
    "chave": "201609",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2016/201609.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2016/mix_estabelecimentos_201609.parquet",
-   "tamanho": 3117319,
-   "sha256": "ea87f9465670d964a1f6e8dc0799d39a187d21955ad743047d4410bcc062c9dc",
+   "tamanho": 3117332,
+   "sha256": "fa7f386e3d82f5db131ac4563ba83551482672ba2cd1acdec2ee5ff6be0e19b3",
    "linhas": 296062
   },
   {
@@ -1415,8 +1415,8 @@
    "chave": "201610",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2016/201610.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2016/mix_estabelecimentos_201610.parquet",
-   "tamanho": 3116294,
-   "sha256": "5998b747200b3dc6498ab43deedef49ab6a9df3a45ad27b211e1768f0c436971",
+   "tamanho": 3116284,
+   "sha256": "7e42cd619c5c6c379870613d2248d9da66f3425166151c0c0832d1a581b0f29d",
    "linhas": 297296
   },
   {
@@ -1425,8 +1425,8 @@
    "chave": "201611",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2016/201611.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2016/mix_estabelecimentos_201611.parquet",
-   "tamanho": 3114078,
-   "sha256": "04976ab0d224e1d1a1b785e696aafa7905a4d070958f099d7947a6b90503d92d",
+   "tamanho": 3114016,
+   "sha256": "4ad24096c997684bd278aa58a85420d7038e971db0dca3a948338f138b202fc8",
    "linhas": 298297
   },
   {
@@ -1435,8 +1435,8 @@
    "chave": "201612",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2016/201612.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2016/mix_estabelecimentos_201612.parquet",
-   "tamanho": 3094938,
-   "sha256": "8b32066088cba9be95b7471cfc79bc9895ce0c138f8f83f00703440367883958",
+   "tamanho": 3094937,
+   "sha256": "ce0cf1ac923dc992f0ec55ed71c0f3f46a0f4f2353f4f93d8a25c2ca8030ea7f",
    "linhas": 298174
   },
   {
@@ -1445,8 +1445,8 @@
    "chave": "201701",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2017/201701.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2017/mix_estabelecimentos_201701.parquet",
-   "tamanho": 3091495,
-   "sha256": "6d62402563c003d955cc9473009873e12cc283aa25314b243470c83fc90fc301",
+   "tamanho": 3091486,
+   "sha256": "bfdebddfd64059b2bd813c5c3d77acfbb93e2875da39c2fc820e7f32d0108f15",
    "linhas": 298519
   },
   {
@@ -1455,8 +1455,8 @@
    "chave": "201702",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2017/201702.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2017/mix_estabelecimentos_201702.parquet",
-   "tamanho": 3130420,
-   "sha256": "8092248f717d340a9a10084747e12a9397b433043751c1f94b20a686a8ca7e08",
+   "tamanho": 3130397,
+   "sha256": "f45eab36cb657f45802987ab1fa306dd21fccf9a3c55f71821f26857c83a3600",
    "linhas": 298119
   },
   {
@@ -1465,8 +1465,8 @@
    "chave": "201703",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2017/201703.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2017/mix_estabelecimentos_201703.parquet",
-   "tamanho": 3143183,
-   "sha256": "0dd8c143f481acf345b904ecb49e40ca4d3aea6cb0fd77dbca3cd4985c6ead49",
+   "tamanho": 3143193,
+   "sha256": "f3bf9b6eaf2ad9b14660a5831111933dc4b4ec6402a35aff2b3c9c00588becd1",
    "linhas": 298511
   },
   {
@@ -1475,8 +1475,8 @@
    "chave": "201704",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2017/201704.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2017/mix_estabelecimentos_201704.parquet",
-   "tamanho": 3155588,
-   "sha256": "64fb9cc998102d6ec111b7a64f46ab5cbd500d700fc71278d358a01922ef678e",
+   "tamanho": 3155524,
+   "sha256": "8b4e659ce2ac444087774b3faf4c6785a95b1abf9535fb3e87e883596228a9f0",
    "linhas": 300026
   },
   {
@@ -1485,8 +1485,8 @@
    "chave": "201705",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2017/201705.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2017/mix_estabelecimentos_201705.parquet",
-   "tamanho": 3180865,
-   "sha256": "8e450685dc592a303fad0b0b8aef72f31a3edc218830f248c333963b7c0f7e9d",
+   "tamanho": 3180863,
+   "sha256": "d95addf343d670854f8b61b36404f1f1c80771d43646af5bca3fd93e2dead8e3",
    "linhas": 301790
   },
   {
@@ -1495,8 +1495,8 @@
    "chave": "201706",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2017/201706.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2017/mix_estabelecimentos_201706.parquet",
-   "tamanho": 3191458,
-   "sha256": "f9e171a41f8be3fff2b4e1b1ec1368a90199225f35fe643cfe640b0af549792d",
+   "tamanho": 3191450,
+   "sha256": "3d9e207487ed09b335c5872690a8e8a6e55cd4729588379002640cbf06eda1a5",
    "linhas": 303135
   },
   {
@@ -1505,8 +1505,8 @@
    "chave": "201707",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2017/201707.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2017/mix_estabelecimentos_201707.parquet",
-   "tamanho": 3212509,
-   "sha256": "ebdc0d53c8d5ef86c7f0dfa293932c1d237ab7547203acf0afd9c0a93e0e354b",
+   "tamanho": 3212542,
+   "sha256": "b347d03e1f29de85a9cf65757b582e6935ceaf9a76a9316f46fcdcb19aec33d6",
    "linhas": 305044
   },
   {
@@ -1515,8 +1515,8 @@
    "chave": "201708",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2017/201708.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2017/mix_estabelecimentos_201708.parquet",
-   "tamanho": 3220094,
-   "sha256": "bf470d2f4f9e525392a36e1b09d0eb5d3139dc44a7abe268f55883a28839eddf",
+   "tamanho": 3220042,
+   "sha256": "21b986c6607ab62f846e1e95ff2a061d682a4d25e8ddee3900a363ed0eabd8ec",
    "linhas": 306849
   },
   {
@@ -1525,8 +1525,8 @@
    "chave": "201709",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2017/201709.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2017/mix_estabelecimentos_201709.parquet",
-   "tamanho": 3213135,
-   "sha256": "055d85e3cfc18d5d0678d8accccf0cf57256141c22e1695cea0e7a98ccd3d220",
+   "tamanho": 3213113,
+   "sha256": "7dc5d5f97561c8eb7584a235997cbaf774e089a832fa7d6464086f3f2b0d48af",
    "linhas": 308683
   },
   {
@@ -1535,8 +1535,8 @@
    "chave": "201710",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2017/201710.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2017/mix_estabelecimentos_201710.parquet",
-   "tamanho": 3215988,
-   "sha256": "05f70015505eaf7a081dc23137f9ef93d7e02a887d971091ffeb02253fffc2bf",
+   "tamanho": 3216019,
+   "sha256": "0bc8812c0b8955751804da6069de28457e642ad210119bae6df2825d0c224719",
    "linhas": 310329
   },
   {
@@ -1545,8 +1545,8 @@
    "chave": "201711",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2017/201711.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2017/mix_estabelecimentos_201711.parquet",
-   "tamanho": 3228185,
-   "sha256": "63c1da45a5d664bf6a6519d549f96b58b7769a71073d43ebaf45b145c717c130",
+   "tamanho": 3228169,
+   "sha256": "e41d2df706ddd4f6b6b6834e8b95123e29c70bce394b02848ad50c959fca2fd7",
    "linhas": 311880
   },
   {
@@ -1555,8 +1555,8 @@
    "chave": "201712",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2017/201712.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2017/mix_estabelecimentos_201712.parquet",
-   "tamanho": 3226761,
-   "sha256": "fd220a8740a7c8e2c8ad8f1312b93c86699d2b51a1ce029d8c9a87a9d2c1f08b",
+   "tamanho": 3226715,
+   "sha256": "1a97064a275939120c63b8a61bbdaa6ce914c97fc9ce0eae709c62411989da0a",
    "linhas": 312786
   },
   {
@@ -1565,8 +1565,8 @@
    "chave": "201801",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2018/201801.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2018/mix_estabelecimentos_201801.parquet",
-   "tamanho": 3181473,
-   "sha256": "13027a9ee1fc86848a861a2438712c24e16f3c0c2648239cb3452a8287e32b39",
+   "tamanho": 3181439,
+   "sha256": "a01ce21d6bb039767e9b6958a8a192f51aa9c8617465fde945572239ac334414",
    "linhas": 314187
   },
   {
@@ -1575,8 +1575,8 @@
    "chave": "201802",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2018/201802.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2018/mix_estabelecimentos_201802.parquet",
-   "tamanho": 3199240,
-   "sha256": "018dc5b274ebadad009e082196180282d3ff4779b6a31e4d328e476abd67e197",
+   "tamanho": 3199263,
+   "sha256": "87a0d6e6aa4181c68f46ccadfc510cc345de133ad3c300006f16247a08cb7e6c",
    "linhas": 315709
   },
   {
@@ -1585,8 +1585,8 @@
    "chave": "201803",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2018/201803.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2018/mix_estabelecimentos_201803.parquet",
-   "tamanho": 3221389,
-   "sha256": "e2d2640100c3c29c36dd0c2f6487cb698b8a616f51ffd996ba3c076e92a48fb8",
+   "tamanho": 3221363,
+   "sha256": "4fc8b05fc3b93a31cada92e896a9a7ed9d082c37275e7782f7364b272457142c",
    "linhas": 317050
   },
   {
@@ -1595,8 +1595,8 @@
    "chave": "201804",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2018/201804.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2018/mix_estabelecimentos_201804.parquet",
-   "tamanho": 3247526,
-   "sha256": "c0fa5cbfc325d4cd0a5ed1748b814a6ad7bfac985ae1209880c93284269ae030",
+   "tamanho": 3247525,
+   "sha256": "a239f5ba5ad39d9e3df68ba9b2a444bb5544de3ea3fd0db19c86602f35752a21",
    "linhas": 318897
   },
   {
@@ -1605,8 +1605,8 @@
    "chave": "201805",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2018/201805.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2018/mix_estabelecimentos_201805.parquet",
-   "tamanho": 3251742,
-   "sha256": "90e57bd94dda08e0a295913f7bb317babd313c7f9b967a9da69424faec55cac8",
+   "tamanho": 3251791,
+   "sha256": "6b3dce9b4d96f2bd685cb91e2494bb1a7a6528cfd6a28f5868cbd4f3935d5f1d",
    "linhas": 320680
   },
   {
@@ -1615,8 +1615,8 @@
    "chave": "201806",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2018/201806.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2018/mix_estabelecimentos_201806.parquet",
-   "tamanho": 3259601,
-   "sha256": "507b3e34838c602bc06e593775196af809bfbaf0ae7c57a0c812ab0012f59e75",
+   "tamanho": 3259606,
+   "sha256": "b5f268051c6a6db440112d6d9f7f64bdadc16153cfce833bd0ebdd4dfbc27d9b",
    "linhas": 322349
   },
   {
@@ -1625,8 +1625,8 @@
    "chave": "201807",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2018/201807.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2018/mix_estabelecimentos_201807.parquet",
-   "tamanho": 3281575,
-   "sha256": "73b225cf7c239c6f5f25deb5976da92d6b4dc8d80e21bd7ffdb52bced5b7c4d9",
+   "tamanho": 3281584,
+   "sha256": "84961920c61aaeb6d651c4ff393dcbe5dd319c36027b7ebe774086c79138c728",
    "linhas": 324218
   },
   {
@@ -1635,8 +1635,8 @@
    "chave": "201808",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2018/201808.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2018/mix_estabelecimentos_201808.parquet",
-   "tamanho": 3296764,
-   "sha256": "1a7c01e1806a87d6d2a25dfb1920ae81aebe7bb98c57134a17e2d5e422b2f17a",
+   "tamanho": 3296680,
+   "sha256": "8035d150a3cd1250e347fb0bf92db09555902d7831461dbff5518750e42bbbc4",
    "linhas": 325505
   },
   {
@@ -1645,8 +1645,8 @@
    "chave": "201809",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2018/201809.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2018/mix_estabelecimentos_201809.parquet",
-   "tamanho": 3288610,
-   "sha256": "7868d70aef07195786458059eacbcb5076e65412d091a0491f4e42e097feca3b",
+   "tamanho": 3288661,
+   "sha256": "c046dfc1d56b39cf89fe5e7a213ea9a5b094a5e4f81632b676f60100cdf8a5cc",
    "linhas": 327042
   },
   {
@@ -1655,8 +1655,8 @@
    "chave": "201810",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2018/201810.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2018/mix_estabelecimentos_201810.parquet",
-   "tamanho": 3305982,
-   "sha256": "b39282fe22932aa21161fa798d71de5d60de722c2f7120b00f0f23885646ad80",
+   "tamanho": 3305965,
+   "sha256": "231a90eb11b0dd40774f9e57d2e3d3fa73474eeb1dd1b1c0ec16d5fb48b4b746",
    "linhas": 328632
   },
   {
@@ -1665,8 +1665,8 @@
    "chave": "201811",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2018/201811.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2018/mix_estabelecimentos_201811.parquet",
-   "tamanho": 3305471,
-   "sha256": "888f12fdb029d9644a8dce06ff73443622fc7c79af554f814664c8de68c8adeb",
+   "tamanho": 3305473,
+   "sha256": "9fc24d80cf6dbc402fc3c9fca820dc6c83ece3d8544876d524855b0f13ae3dd8",
    "linhas": 329910
   },
   {
@@ -1675,8 +1675,8 @@
    "chave": "201812",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2018/201812.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2018/mix_estabelecimentos_201812.parquet",
-   "tamanho": 3290910,
-   "sha256": "cc1bff0d30b7071d13e40a99d17bbe3a5aeb982428bfafd5273b9b24eb59214f",
+   "tamanho": 3290832,
+   "sha256": "9e1064a74cbddce17c13eb0d2749677d57e35a4175b1e2be09bd16a764c657ba",
    "linhas": 331058
   },
   {
@@ -1685,8 +1685,8 @@
    "chave": "201901",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2019/201901.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2019/mix_estabelecimentos_201901.parquet",
-   "tamanho": 3306591,
-   "sha256": "a728c8d262123c361c0fa2236a5fe66c276165103a78fcfed6c0fb3795070704",
+   "tamanho": 3306656,
+   "sha256": "fa44f4c43eb189d2568766b0cc49f6601e178d23a8bbe02cd6b4e7e4554aa4b2",
    "linhas": 332412
   },
   {
@@ -1695,8 +1695,8 @@
    "chave": "201902",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2019/201902.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2019/mix_estabelecimentos_201902.parquet",
-   "tamanho": 3340342,
-   "sha256": "5bb5fe77a172855d2505f329ff2934e362425cbaa1888dbe9647c40e8061e782",
+   "tamanho": 3340326,
+   "sha256": "7e695f9317c46aa3576102a80ee5b4c3994427e556ca31793f1b7b1d2e62c913",
    "linhas": 334072
   },
   {
@@ -1705,8 +1705,8 @@
    "chave": "201903",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2019/201903.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2019/mix_estabelecimentos_201903.parquet",
-   "tamanho": 3363755,
-   "sha256": "73e186f59aa6554ae03589345d7e514edf3ad08792e3b125bbd679571998201e",
+   "tamanho": 3363734,
+   "sha256": "dda321b3e81d73eb2d30866d2f08851a1c58f3c4a1eec82a52f890b2838b9c63",
    "linhas": 335552
   },
   {
@@ -1715,8 +1715,8 @@
    "chave": "201904",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2019/201904.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2019/mix_estabelecimentos_201904.parquet",
-   "tamanho": 3366138,
-   "sha256": "4118d70a38fd8d4f1cd13c5b7d65fbf81196c63aa9bbc92ad7af6f8872983622",
+   "tamanho": 3366096,
+   "sha256": "1316f7302fbee38c84ed0212af1abdf49b562cfa122a1119bad2849e83ef1faf",
    "linhas": 337003
   },
   {
@@ -1725,8 +1725,8 @@
    "chave": "201905",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2019/201905.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2019/mix_estabelecimentos_201905.parquet",
-   "tamanho": 3398592,
-   "sha256": "f9c3d88a7adb915cdaa38917364da09f485325370e66ca5b9f8faf3b71dd85d4",
+   "tamanho": 3398557,
+   "sha256": "33d7f9c6ec9c3426123513f688bb4c2e91a3b431644cbf2d40e464d967edf6ba",
    "linhas": 338602
   },
   {
@@ -1735,8 +1735,8 @@
    "chave": "201906",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2019/201906.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2019/mix_estabelecimentos_201906.parquet",
-   "tamanho": 3404317,
-   "sha256": "75b6ce60fa422942982d10b63e1b992770c96daeb4cf8dc3820a1c57b0676821",
+   "tamanho": 3404310,
+   "sha256": "824d5c6012d6e3b18cd88e3cd554e6dd6ceb589f53fd01f7ee5fd08b50daa719",
    "linhas": 338699
   },
   {
@@ -1745,8 +1745,8 @@
    "chave": "201907",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2019/201907.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2019/mix_estabelecimentos_201907.parquet",
-   "tamanho": 3408565,
-   "sha256": "0d77ac9557398bfcc5bed928e18f43412aaf98e84186401641bd55756055d8b0",
+   "tamanho": 3408591,
+   "sha256": "5c7b7ceec0d9bbe6065c488a3d01477aec2054eeebfef1d1e09837057c555ac1",
    "linhas": 340539
   },
   {
@@ -1755,8 +1755,8 @@
    "chave": "201908",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2019/201908.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2019/mix_estabelecimentos_201908.parquet",
-   "tamanho": 3425339,
-   "sha256": "096f1a39f6dab6d76abd93357a84c0385c37097506d9c6527527b3e3ac8638b7",
+   "tamanho": 3425330,
+   "sha256": "7b27cd12e80d3c891a822a4c0a4f950059353bc43e4819d9e0e88bfe949d0c19",
    "linhas": 340115
   },
   {
@@ -1765,8 +1765,8 @@
    "chave": "201909",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2019/201909.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2019/mix_estabelecimentos_201909.parquet",
-   "tamanho": 3433693,
-   "sha256": "fcae549b6feff203ba8ab1ed7578863d089776df2109c3574f3f68684b77d7b6",
+   "tamanho": 3433665,
+   "sha256": "0c94d8a75f268120a0eeb9f5a6fb1d1b068d047a0084898a1dfe1bb8aa5281d5",
    "linhas": 342240
   },
   {
@@ -1775,8 +1775,8 @@
    "chave": "201910",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2019/201910.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2019/mix_estabelecimentos_201910.parquet",
-   "tamanho": 3444353,
-   "sha256": "33674242df59f4ca58ecc5eb3195971d0f19b7de0babd77d3ea392f85020e523",
+   "tamanho": 3444285,
+   "sha256": "f5da312bccccf666924155d60ceb1dbba7b2624a8ad38360eb7c7e2175977453",
    "linhas": 344093
   },
   {
@@ -1785,8 +1785,8 @@
    "chave": "201911",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2019/201911.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2019/mix_estabelecimentos_201911.parquet",
-   "tamanho": 3464951,
-   "sha256": "6c2205eb08daae3e070f7f9d12233b6abbebb89d803c7120b3ee8fdd5e9fe9cc",
+   "tamanho": 3465019,
+   "sha256": "f7c0c5f8c9cdf79a1d5a0e7146fdb7f75c60e2a236d42873989c230c228500c2",
    "linhas": 345606
   },
   {
@@ -1795,8 +1795,8 @@
    "chave": "201912",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2019/201912.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2019/mix_estabelecimentos_201912.parquet",
-   "tamanho": 3420517,
-   "sha256": "69f617dc3829c0f01eedb7ba62df6814468629a462cbe9c7b70f1758a6a0bed4",
+   "tamanho": 3420505,
+   "sha256": "e5ae99419844ee5e973351d5126d052b9b985b16a3779f585324052cb0639fe4",
    "linhas": 345017
   },
   {
@@ -1805,8 +1805,8 @@
    "chave": "202001",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2020/202001.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2020/mix_estabelecimentos_202001.parquet",
-   "tamanho": 3359366,
-   "sha256": "f78542b77f648e0bfd5b8f6170487ff343018ba0c5abb9d56332858867e2a373",
+   "tamanho": 3359375,
+   "sha256": "6cf3ce8d340157286bc97bea9738195608bf20de3e622f47d5e7bc477c4eff8b",
    "linhas": 337862
   },
   {
@@ -1815,8 +1815,8 @@
    "chave": "202002",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2020/202002.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2020/mix_estabelecimentos_202002.parquet",
-   "tamanho": 3289603,
-   "sha256": "0eff2cc5dcfa855f0566ae002ce5ed5838fb7fd250863a1685eb29f5d789885b",
+   "tamanho": 3289623,
+   "sha256": "e62adbbcfb40a54283893426a92869f8509c29d20164089a95de7cf55675e372",
    "linhas": 328015
   },
   {
@@ -1825,8 +1825,8 @@
    "chave": "202003",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2020/202003.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2020/mix_estabelecimentos_202003.parquet",
-   "tamanho": 3237175,
-   "sha256": "2fea41e284584bd67c52157af93778f5a1ebaf113e826d465b34e650c4e39a24",
+   "tamanho": 3237201,
+   "sha256": "4b2084208625bca4d580e61aea073e58aeec1ca0044dd03569127ab0db7be3f0",
    "linhas": 320095
   },
   {
@@ -1836,7 +1836,7 @@
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2020/202004.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2020/mix_estabelecimentos_202004.parquet",
    "tamanho": 3180635,
-   "sha256": "04ae4ae2b655266292742b476f2ffd2814e71299aab597ca5707f59951aa5c83",
+   "sha256": "c53db0acbdf2f37ea40ec43f6dc902ab3b1d029ed8e4d49d17529b8493a3e87c",
    "linhas": 321637
   },
   {
@@ -1845,8 +1845,8 @@
    "chave": "202005",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2020/202005.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2020/mix_estabelecimentos_202005.parquet",
-   "tamanho": 3218527,
-   "sha256": "247a56be53b742e413e27d3c85cfac2d886d8c1e9f4e675e8d4024132eb072d4",
+   "tamanho": 3218522,
+   "sha256": "1d2f549c94d3b4fcd844323b5ab9e05d8b5a92f853a5556b627d2ee83b26a271",
    "linhas": 323624
   },
   {
@@ -1855,8 +1855,8 @@
    "chave": "202006",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2020/202006.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2020/mix_estabelecimentos_202006.parquet",
-   "tamanho": 3202276,
-   "sha256": "b54efdb104bb7687ea1117ef4504c60125bd0295c590694f682d7634ccd35a2a",
+   "tamanho": 3202292,
+   "sha256": "c3cf2eda4fc5081a04912076ecabb2b65bbe0339768a4faadf4035ca14b2d3e0",
    "linhas": 318372
   },
   {
@@ -1865,8 +1865,8 @@
    "chave": "202007",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2020/202007.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2020/mix_estabelecimentos_202007.parquet",
-   "tamanho": 3251500,
-   "sha256": "5edffa19d8ce78176323312a2d6422d49cdd6fdc35ac23c6262f13fd6ff9d600",
+   "tamanho": 3251539,
+   "sha256": "b3afecf96d7b6570d68288b6e5e8476013169f0da53d16db409d3e8d63370bef",
    "linhas": 322057
   },
   {
@@ -1875,8 +1875,8 @@
    "chave": "202008",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2020/202008.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2020/mix_estabelecimentos_202008.parquet",
-   "tamanho": 3293494,
-   "sha256": "9bb53abdee30270e774f84abb566d9d2d5b362137b295df0eb933a3d82be94d4",
+   "tamanho": 3293472,
+   "sha256": "b1820572eefedaf40e35f2c0a292778ce61a189db2369f44522d0f44e2635dd3",
    "linhas": 324289
   },
   {
@@ -1885,8 +1885,8 @@
    "chave": "202009",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2020/202009.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2020/mix_estabelecimentos_202009.parquet",
-   "tamanho": 3328841,
-   "sha256": "8f29fb231016d4ed6c27356f28c816909a307d4c1b6c2d70705aa947341f693d",
+   "tamanho": 3328891,
+   "sha256": "c06e7fefe13f4ee78eecc9265db6858ccda0e9a6b2a3d3329877b91595981b97",
    "linhas": 326257
   },
   {
@@ -1895,8 +1895,8 @@
    "chave": "202010",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2020/202010.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2020/mix_estabelecimentos_202010.parquet",
-   "tamanho": 3344067,
-   "sha256": "8f7dd33de786776775cab9040876c7a54029f7234382594e9dee77bf58e269b2",
+   "tamanho": 3344065,
+   "sha256": "955850211aba487632262cec842a05a197a7ddb07e16954dd411ecb0de8a0713",
    "linhas": 328697
   },
   {
@@ -1905,8 +1905,8 @@
    "chave": "202011",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2020/202011.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2020/mix_estabelecimentos_202011.parquet",
-   "tamanho": 3368373,
-   "sha256": "88d4fa11465ef7caa52c8663b37a822037f7e7a69aafd4b75051c1175d79ca19",
+   "tamanho": 3368404,
+   "sha256": "44a0c440798f37a0db7dcaff7513052b57c6b27cad977e18f5b00a9d72f6fc70",
    "linhas": 330652
   },
   {
@@ -1915,8 +1915,8 @@
    "chave": "202012",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2020/202012.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2020/mix_estabelecimentos_202012.parquet",
-   "tamanho": 3351711,
-   "sha256": "736c7821abaa2958bbc88ba9219747aa6aab18e35eb8ee57c01cc863f0ed6c15",
+   "tamanho": 3351698,
+   "sha256": "b8db9e5da69e66877f8cbb533db90a79c3d7c06ef543fe05612e3de85051961f",
    "linhas": 332192
   },
   {
@@ -1925,8 +1925,8 @@
    "chave": "202101",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2021/202101.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2021/mix_estabelecimentos_202101.parquet",
-   "tamanho": 3375690,
-   "sha256": "a3c0476b20edd783e69897a88466eaf50edcd56f7f50e052d288584e0b5348d2",
+   "tamanho": 3375616,
+   "sha256": "b1c78e572928e3cfc39460dd07a70e66b4d4216af8328e4a74477680750f424b",
    "linhas": 334702
   },
   {
@@ -1935,8 +1935,8 @@
    "chave": "202102",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2021/202102.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2021/mix_estabelecimentos_202102.parquet",
-   "tamanho": 3425828,
-   "sha256": "06fab46f05c39c4ee7db4d3095c7e5e794e45e3c7d208b762d89c5e7afda529a",
+   "tamanho": 3425831,
+   "sha256": "925de34ce7c8a95161a7f2b9441eec64f17363435693ba83a924dbea88a45c95",
    "linhas": 338646
   },
   {
@@ -1945,8 +1945,8 @@
    "chave": "202103",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2021/202103.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2021/mix_estabelecimentos_202103.parquet",
-   "tamanho": 3460206,
-   "sha256": "23cf0cc0283661feafbab6fd5e4c509590ebdbf950de4dd4c5182b638211e02c",
+   "tamanho": 3460173,
+   "sha256": "a22944f67231f1f6938c891cd338d7d494a50e677521725b26ff3eeaf78bed50",
    "linhas": 342050
   },
   {
@@ -1955,8 +1955,8 @@
    "chave": "202104",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2021/202104.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2021/mix_estabelecimentos_202104.parquet",
-   "tamanho": 3482350,
-   "sha256": "3a7bc28e47258c3085d2817f8e37314d102bdbab0414e4efd60d766f45409e90",
+   "tamanho": 3482403,
+   "sha256": "6fdb0e14918afbc1b4607793c17d7fe2d9215ff14118f4090e9cfb22f0b3831a",
    "linhas": 345513
   },
   {
@@ -1965,8 +1965,8 @@
    "chave": "202105",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2021/202105.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2021/mix_estabelecimentos_202105.parquet",
-   "tamanho": 3515236,
-   "sha256": "12d3c07f680060f7a101aab86a89bbac5d45cb95ca286a8e87c292bc79937e8d",
+   "tamanho": 3515194,
+   "sha256": "bb9be8104198399c7c84463fed8e3cafe8bd762c8d3ee21ba28de83795602b53",
    "linhas": 348768
   },
   {
@@ -1975,8 +1975,8 @@
    "chave": "202106",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2021/202106.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2021/mix_estabelecimentos_202106.parquet",
-   "tamanho": 3540851,
-   "sha256": "e6926f2e278d091e91a05a2e6e64e2152dc4d8e7a77a77351bc023bc8089f17f",
+   "tamanho": 3540813,
+   "sha256": "934286c2d08ab3583dafcae32cf39ef3d1a272a63e30a7d1658d5225271f2e0e",
    "linhas": 351241
   },
   {
@@ -1985,8 +1985,8 @@
    "chave": "202107",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2021/202107.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2021/mix_estabelecimentos_202107.parquet",
-   "tamanho": 3585246,
-   "sha256": "834de43ea219b9ef91000e8b4a2e5fedcc91cb827d79ca15e71c72c1e93217c6",
+   "tamanho": 3585250,
+   "sha256": "795ab9d5ff69c770b3a205956475c9fef5f7205cfc6e7938af5670c848021192",
    "linhas": 354427
   },
   {
@@ -1995,8 +1995,8 @@
    "chave": "202108",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2021/202108.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2021/mix_estabelecimentos_202108.parquet",
-   "tamanho": 3589119,
-   "sha256": "17e98a5f1cbac9e81f68f08002702e7fc45e76b9171b39d3c85d788eb3539ee5",
+   "tamanho": 3589121,
+   "sha256": "27f752c9dabddcfd30f6a5a66eed329e1e7c34629c286c9e80922af4aa98b26c",
    "linhas": 357071
   },
   {
@@ -2005,8 +2005,8 @@
    "chave": "202109",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2021/202109.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2021/mix_estabelecimentos_202109.parquet",
-   "tamanho": 3607276,
-   "sha256": "70c06d067e51795410229bebc794dae4618db7e856cc75a19ac7a4e883c19d0a",
+   "tamanho": 3607246,
+   "sha256": "9e86d08c85c8e1ea69749dc113ba6eb9d66e9a66f1a76faf1e7118b97018745c",
    "linhas": 359268
   },
   {
@@ -2015,8 +2015,8 @@
    "chave": "202110",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2021/202110.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2021/mix_estabelecimentos_202110.parquet",
-   "tamanho": 3625016,
-   "sha256": "d244ec01393f1766f9f4ebdc2f2446a021b7d9a438f43983380d867c9c9ea646",
+   "tamanho": 3624971,
+   "sha256": "3c78bd542dd54d236a2b1433497431ef2eb0dff271f5d79f5a57406d8aa761b2",
    "linhas": 361464
   },
   {
@@ -2025,8 +2025,8 @@
    "chave": "202111",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2021/202111.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2021/mix_estabelecimentos_202111.parquet",
-   "tamanho": 3639248,
-   "sha256": "901b7b8ba21a7800e40013edadfeaf1d402ec6432db16bfab03681b94f2fb2e0",
+   "tamanho": 3639194,
+   "sha256": "2135aed2b2d9645a707dc8769acaded531bfd6f01dc5a9318c22d3a056e2324a",
    "linhas": 363679
   },
   {
@@ -2035,8 +2035,8 @@
    "chave": "202112",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2021/202112.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2021/mix_estabelecimentos_202112.parquet",
-   "tamanho": 3652706,
-   "sha256": "f6d4574703d9e70687b8057028c0a64037605acc985038a572910a79f6fd83bf",
+   "tamanho": 3652667,
+   "sha256": "2fd7ffb86466dee93834bad9f88bce90b22b719ae51757398b31fa7eda29bdfb",
    "linhas": 364917
   },
   {
@@ -2045,8 +2045,8 @@
    "chave": "202201",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2022/202201.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2022/mix_estabelecimentos_202201.parquet",
-   "tamanho": 3668908,
-   "sha256": "25d6c19e38e71baea7ea4a5379361cbeec88d2bd98a85f95cadb04f53871a1fc",
+   "tamanho": 3668934,
+   "sha256": "b7e24e987d76cce5695cc7ce6017ac88d0b5a0d833fee625fd79aad7247ead2e",
    "linhas": 366754
   },
   {
@@ -2055,8 +2055,8 @@
    "chave": "202202",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2022/202202.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2022/mix_estabelecimentos_202202.parquet",
-   "tamanho": 3682217,
-   "sha256": "433f3f0f5d4dd13a1df862ec41aa8af545a6b4b522b1d5b5d01b6a7c1db1fd44",
+   "tamanho": 3682218,
+   "sha256": "25953ccdf09816347f9708457f80304d5bc5f3fdb0aa5a081d4971867254ea12",
    "linhas": 368900
   },
   {
@@ -2065,8 +2065,8 @@
    "chave": "202203",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2022/202203.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2022/mix_estabelecimentos_202203.parquet",
-   "tamanho": 3714220,
-   "sha256": "bc1dcafaa6f07f9068ba8ec0f3d5b7044a9d5498c70cfec2005ee792bc0424e6",
+   "tamanho": 3714200,
+   "sha256": "efd33699abb172ca44d6c36ada1a8d4d202228ba2f0ef49b9604fedce3350d3a",
    "linhas": 370945
   },
   {
@@ -2075,8 +2075,8 @@
    "chave": "202204",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2022/202204.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2022/mix_estabelecimentos_202204.parquet",
-   "tamanho": 3734231,
-   "sha256": "e43c29a84303c40ff4fffcec651a6f2a2b8ca38812a95f68dcd3c03f6f8fd217",
+   "tamanho": 3734236,
+   "sha256": "f32c764ce1ce310a3bda3d561727419a793609560056fa53826e886303d7749e",
    "linhas": 372919
   },
   {
@@ -2085,8 +2085,8 @@
    "chave": "202205",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2022/202205.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2022/mix_estabelecimentos_202205.parquet",
-   "tamanho": 3751411,
-   "sha256": "8530e23f7dcdf1bb1cadc86fb6c1fc0faf27b02c827e8f738ecf369e8141f143",
+   "tamanho": 3751428,
+   "sha256": "5e213df71579058b2618a3ffd628c7c8972058932a8dd51c38e86884014ab6b1",
    "linhas": 375335
   },
   {
@@ -2095,8 +2095,8 @@
    "chave": "202206",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2022/202206.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2022/mix_estabelecimentos_202206.parquet",
-   "tamanho": 3756951,
-   "sha256": "7ca1c003768550b0e0debe7ba223e6701e2d29154a5bf212d6461633ac677bec",
+   "tamanho": 3757008,
+   "sha256": "2b502333652df23d2008bc6e888dbc5dbbd09ff8b41961554f9b14ec02a820a8",
    "linhas": 377050
   },
   {
@@ -2105,8 +2105,8 @@
    "chave": "202207",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2022/202207.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2022/mix_estabelecimentos_202207.parquet",
-   "tamanho": 3786513,
-   "sha256": "12459d5c5ca2a1ff6830faca57ee809e513163599117ecc99c5cf8d79aaa431c",
+   "tamanho": 3786481,
+   "sha256": "cb1a0c70f466eab083910a874c24ecc6d7f63d1610c3367ff1569013b8bf0ed8",
    "linhas": 378836
   },
   {
@@ -2115,8 +2115,8 @@
    "chave": "202208",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2022/202208.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2022/mix_estabelecimentos_202208.parquet",
-   "tamanho": 3821792,
-   "sha256": "e8a3e1ea2481821ed4cbb3ac386ecc7f5b0707e0889303db03e819cda74d575f",
+   "tamanho": 3821803,
+   "sha256": "26334294042326b832f9fbebca846e6d0863c8b9136d8fec98e96bdbd3ac0149",
    "linhas": 381278
   },
   {
@@ -2125,8 +2125,8 @@
    "chave": "202209",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2022/202209.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2022/mix_estabelecimentos_202209.parquet",
-   "tamanho": 3821672,
-   "sha256": "4fa8e00047ecbf7b983b92e622128d71d282e2c9b890063b6136e8b1089cb7d7",
+   "tamanho": 3821732,
+   "sha256": "97eabaa10326f504c72425507ae7fff2c183457eab3f4dc79ad0ed630c32aa0e",
    "linhas": 383576
   },
   {
@@ -2135,8 +2135,8 @@
    "chave": "202210",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2022/202210.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2022/mix_estabelecimentos_202210.parquet",
-   "tamanho": 3849382,
-   "sha256": "f6bc4c46b7c47a50275338e092745ad9c57fdc99ef35474aff35d1bd7d438b12",
+   "tamanho": 3849335,
+   "sha256": "ddd134807bfaf78d645e362f09ca0e5938e8d76514be6d67ebdc1459c73b7ec3",
    "linhas": 385745
   },
   {
@@ -2145,8 +2145,8 @@
    "chave": "202211",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2022/202211.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2022/mix_estabelecimentos_202211.parquet",
-   "tamanho": 3853208,
-   "sha256": "6f2d6040afc5704cb17a450b100ec0dd6d226565e8a83ecd2e1a52e8af1b9389",
+   "tamanho": 3853230,
+   "sha256": "5710300784a883bd89a9f83880b701af4f6f8dac87c284392dd98cf0e3321f30",
    "linhas": 387210
   },
   {
@@ -2155,8 +2155,8 @@
    "chave": "202212",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2022/202212.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2022/mix_estabelecimentos_202212.parquet",
-   "tamanho": 3846619,
-   "sha256": "797ece288e7a52b5f207625aca4010a08e727ad7d7264f4eed692cd5c8eefe52",
+   "tamanho": 3846626,
+   "sha256": "372f4d502581c357b4b57a72e6481606a47576df77373f5e9ce4c7b2b9881c94",
    "linhas": 388398
   },
   {
@@ -2165,8 +2165,8 @@
    "chave": "202301",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2023/202301.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2023/mix_estabelecimentos_202301.parquet",
-   "tamanho": 3842005,
-   "sha256": "ca9a721d933a3805f99aa8578350bfcf25e9ac0fbfce68309d3da9184fcc2242",
+   "tamanho": 3842033,
+   "sha256": "5fd151330ade5104bd1a5149cdeaf9d1c2109c17c1d356cd655abfb19bd12e5e",
    "linhas": 387216
   },
   {
@@ -2175,8 +2175,8 @@
    "chave": "202302",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2023/202302.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2023/mix_estabelecimentos_202302.parquet",
-   "tamanho": 3843775,
-   "sha256": "0565f7f9c4aeb1d3f79240dafc95a9522b0580e6a7c50c94a3930b1f3ba01291",
+   "tamanho": 3843774,
+   "sha256": "ee35ca5badfbd2099f1efa6062dc33d5dda9bf5f8e614227440d9eea7014141f",
    "linhas": 387055
   },
   {
@@ -2185,8 +2185,8 @@
    "chave": "202303",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2023/202303.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2023/mix_estabelecimentos_202303.parquet",
-   "tamanho": 3880107,
-   "sha256": "d1ec695c8a214b5e8c3198db4fad3189e00f48af9480d8de375a1253dcec76c4",
+   "tamanho": 3880112,
+   "sha256": "759ee56165f72d85ce7eb01b81a8d8ba085dea099570f7817cebd3f75ecc433c",
    "linhas": 388249
   },
   {
@@ -2195,8 +2195,8 @@
    "chave": "202304",
    "caminho": "fatos/mix_estabelecimentos/ano_arquivo=2023/202304.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-2023/mix_estabelecimentos_202304.parquet",
-   "tamanho": 3864451,
-   "sha256": "321d4056a2849be9e6211164c36ccc049235998a251415984327babd9b5fa0ec",
+   "tamanho": 3864399,
+   "sha256": "704baa29ba9fa8674678ad7ad05d3e2e8f6cea0cdd5ece2410f0fa36ae0a7ce3",
    "linhas": 390434
   },
   {
@@ -2806,9 +2806,9 @@
    "nome": "munic_res_municipios",
    "caminho": "auxiliares/munic_res_municipios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/mix-auxiliares/aux_munic_res_municipios.parquet",
-   "tamanho": 136304,
-   "sha256": "d1b1c789f505635cae6f2d0648e2ff66c0a55b8dba24aae5678774f0c37c7cf9",
-   "linhas": 6200,
+   "tamanho": 136377,
+   "sha256": "ca0c00efd61f789f768fee83ac56b25522398f23c8d895115581df7fe0718617",
+   "linhas": 6203,
    "colunas": {
     "codigo": "INTEGER",
     "nome": "VARCHAR",
