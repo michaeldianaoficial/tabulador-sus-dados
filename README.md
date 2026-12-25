@@ -1,20 +1,47 @@
 # Tabulador SUS: dados
 
-Dados prontos para o [Tabulador SUS](https://github.com/michaeldianaoficial/tabulador-sus) e para quem precisar:
-os conjuntos da **Atenção Primária à Saúde (SIAPS)**, agregados por município e competência, em Parquet.
+Dados prontos para o [Tabulador SUS](https://github.com/michaeldianaoficial/tabulador-sus) e para quem precisar, em
+Parquet. Cada conjunto tem uma pasta neste repositório com o índice (`manifesto.json`) e, na maioria, a cobertura
+(`COBERTURA.md`); os arquivos de dados ficam como anexos dos releases.
 
 > [!IMPORTANT]
-> **Origem: acesso público.** Todos os dados deste repositório foram baixados do **acesso público** do SIAPS:
-> o painel público [Práticas assistenciais](https://siaps.saude.gov.br/publico/praticas-assistenciais) do
-> Ministério da Saúde e a API pública que o alimenta (`apisiaps.saude.gov.br/api/public/praticas-assistenciais`).
-> Nada aqui veio de login, credencial ou acesso restrito. Não há dado de pessoa: só contagens agregadas por
-> município, competência e as categorias de cada tabela.
+> **Origem: acesso público.** Todos os dados deste repositório foram baixados de fontes de **acesso público**
+> (FTP do DATASUS, OpenDataSUS, dados abertos da ANS, do IBGE, do Tesouro Nacional, do Fundo Nacional de Saúde, do
+> Ministério do Trabalho e Emprego, painéis públicos do Ministério da Saúde). Nada veio de login, credencial ou acesso
+> restrito. **Não há identificação de pessoa:** sem nome, CPF, Cartão Nacional de Saúde (CNS), número de declaração ou
+> de AIH, endereço, data de nascimento nem data completa de evento. Alguns conjuntos (óbitos, nascidos vivos, SRAG,
+> DRG) têm uma linha por registro, como os microdados públicos de onde vêm, mas só com as datas reduzidas a mês ou
+> semana; os demais são contagens e somas agregadas.
 
-Estes arquivos são uma derivação feita pelo Tabulador SUS, não uma publicação oficial do Ministério da Saúde. Ao
-usá-los, cite como fonte o Ministério da Saúde (SIAPS, painel público Práticas assistenciais) e este repositório
-como responsável pela organização dos dados.
+Estes arquivos são uma **derivação feita pelo Tabulador SUS, não uma publicação oficial** do Ministério da Saúde nem
+dos outros órgãos de origem. Ao usá-los, cite como fonte o órgão de origem de cada conjunto (indicado abaixo) e este
+repositório como responsável pela organização dos dados.
 
-## Conjuntos
+| Pasta | Conjunto | Fonte de origem | Releases |
+|---|---|---|---|
+| [aps](aps/) | Atenção Primária (SIAPS): atendimentos, procedimentos, visitas | Ministério da Saúde, painel público do SIAPS | `aps-AAAA`, `aps-catalogos` |
+| [cnes](cnes/) | CNES: leitos, habilitações, equipamentos, serviços, estabelecimentos, equipes, profissionais | Ministério da Saúde, DATASUS | `cnes-AAAA`, `cnes-auxiliares`, `cnes-cadastro` |
+| [egestor](egestor/) | e-Gestor APS: pagamento, validação de equipes, suspensões, homologação | Ministério da Saúde, relatórios públicos do e-Gestor APS | `egestor-AAAA` |
+| [siops](siops/) | SIOPS: orçamentos públicos em saúde | Ministério da Saúde, consulta pública do SIOPS | `siops-AAAA`, `siops-referencias` |
+| [sim](sim/) | Óbitos (SIM) | Ministério da Saúde, DATASUS | `sim-AAAA`, `sim-auxiliares` |
+| [sinasc](sinasc/) | Nascidos vivos (SINASC) | Ministério da Saúde, DATASUS | `sinasc-AAAA`, `sinasc-auxiliares` |
+| [srag](srag/) | Síndrome respiratória aguda grave (SIVEP-Gripe) | Ministério da Saúde, OpenDataSUS | `srag-AAAA`, `srag-auxiliares` |
+| [sipni](sipni/) | Doses de vacina aplicadas (SI-PNI) | Ministério da Saúde, OpenDataSUS | `sipni-AAAA`, `sipni-auxiliares` |
+| [rais](rais/) | Vínculos de profissionais de saúde (RAIS) | Ministério do Trabalho e Emprego, PDET | `rais-AAAA`, `rais-auxiliares` |
+| [mix](mix/) | Mix público-privado dos estabelecimentos | Ministério da Saúde (CNES, SIH, SIA) e ANS | `mix-AAAA`, `mix-auxiliares` |
+| [ressarcimento](ressarcimento/) | Ressarcimento ao SUS | Agência Nacional de Saúde Suplementar (ANS) | `ressarcimento-AAAA`, `ressarcimento-auxiliares` |
+| [entes](entes/) | Painel dos entes (municípios e Estados) | IBGE, Tesouro Nacional, Fundo Nacional de Saúde, ANS, Ministério da Saúde e outros | `entes-AAAA`, `entes-auxiliares` |
+| [drg](drg/) | DRG experimental das internações | Ministério da Saúde, DATASUS (SIH/SUS); lógica adaptada do NordDRG | `drg-AAAA`, `drg-auxiliares` |
+
+## Atenção Primária (SIAPS)
+
+Os conjuntos da **Atenção Primária à Saúde (SIAPS)**, agregados por município e competência. Origem: o painel
+público [Práticas assistenciais](https://siaps.saude.gov.br/publico/praticas-assistenciais) do Ministério da Saúde e
+a API pública que o alimenta (`apisiaps.saude.gov.br/api/public/praticas-assistenciais`). Só contagens agregadas por
+município, competência e as categorias de cada tabela. Cite como fonte o Ministério da Saúde (SIAPS, painel público
+Práticas assistenciais).
+
+### Tabelas
 
 Cada arquivo tem a coluna `competencia` (DATE, 1º dia do mês), as colunas da tabela e `quantidade` (BIGINT).
 
@@ -28,7 +55,7 @@ Cada arquivo tem a coluna `competencia` (DATE, 1º dia do mês), as colunas da t
 
 A cobertura atual (competências, linhas e tamanho por tabela e ano) está em [aps/COBERTURA.md](aps/COBERTURA.md).
 
-### Códigos
+#### Códigos
 
 | Coluna | Códigos |
 |---|---|
@@ -43,7 +70,7 @@ A cobertura atual (competências, linhas e tamanho por tabela e ano) está em [a
 Os nomes dos capítulos e códigos CID-10/CIAP2, do SIGTAP e das categorias estão no catálogo do SIAPS,
 `catalogos.json` (release [aps-catalogos](../../releases/tag/aps-catalogos)).
 
-### Como os números foram obtidos
+#### Como os números foram obtidos
 
 - O painel não tem microdados: cada consulta devolve uma tabela cruzada de uma competência, com filtros. Cada
   tabela daqui é a soma de um laço dessas consultas, por município.
@@ -55,7 +82,7 @@ Os nomes dos capítulos e códigos CID-10/CIAP2, do SIGTAP e das categorias est�
 - **Período:** de abril de 2013 (primeira competência da API pública) em diante. Os anos de 2013 a 2015 estão
   sendo publicados; a cobertura de cada ano está em [aps/COBERTURA.md](aps/COBERTURA.md).
 
-## Arquivos
+### Arquivos
 
 - Um release por ano, `aps-AAAA`, com um anexo por tabela e competência: `<tabela>_<AAAAMM>.parquet`.
 - [aps/manifesto.json](aps/manifesto.json): índice com endereço, tamanho, SHA-256, linhas e quantidade de cada
@@ -63,7 +90,7 @@ Os nomes dos capítulos e códigos CID-10/CIAP2, do SIGTAP e das categorias est�
 - Atualização automática: quando uma competência fecha, os arquivos dela entram no release do ano e o índice é
   atualizado.
 
-## Como usar
+### Como usar
 
 **No Tabulador SUS:** em *Gerenciar dados*, marque *Atenção Primária (SIAPS)* e o período. A sincronização baixa
 deste repositório o que faltar.
@@ -86,6 +113,205 @@ idx = json.load(urllib.request.urlopen(
 for a in idx["arquivos"]:
     if a["tabela"] == "od_faixa_sexo" and a["competencia"].startswith("2025"):
         urllib.request.urlretrieve(a["url"], a["url"].rsplit("/", 1)[1])
+```
+
+## Conjuntos montados pelo Tabulador SUS (óbitos, nascidos vivos, SRAG, vacinas, RAIS, mix, ressarcimento, entes, DRG)
+
+### Como os arquivos estão organizados
+
+- **Um release por conjunto e ano**, `<conjunto>-AAAA`, com um anexo Parquet por arquivo do armazém do Tabulador SUS:
+  `<tabela>_<AAAA>_<arquivo>.parquet` (por exemplo, `sim_obitos_2024_SP.parquet`: óbitos de residentes em São Paulo
+  em 2024; `sipni_doses_2025-03.parquet`: doses de março de 2025).
+- **Tabelas de códigos** (as "auxiliares") no release `<conjunto>-auxiliares`, como `aux_<nome>.parquet`, quase
+  sempre com as colunas `codigo` e `descricao`. Os nomes dos municípios, regiões de saúde e UFs estão em
+  `aux_munic_res_municipios.parquet`; a CID-10 em `aux_diag_princ_cid10.parquet`; as ocupações (CBO) em
+  `aux_sp_pf_cbo_ocupacoes.parquet`.
+- **Índice** `<conjunto>/manifesto.json`: fonte, tabelas com as colunas e os tipos, e cada arquivo com endereço,
+  caminho no armazém, tamanho, SHA-256 e linhas. **Cobertura** (anos, arquivos, linhas e tamanho):
+  `<conjunto>/COBERTURA.md`.
+- **Códigos comuns:** `municipio*` é o código IBGE de 6 dígitos; `cnes` é o código do estabelecimento no CNES (nome e
+  cadastro no release [cnes-cadastro](../../releases/tag/cnes-cadastro)); `uf_arquivo` é a sigla da UF do arquivo
+  de origem. Nos campos de categoria, **97** = não se aplica (o campo não existia no formulário daquele ano), **98** =
+  em branco e **99** = ignorado ou fora do domínio. Campos `lista_*` são listas de códigos (ver a auxiliar de mesmo nome).
+- **Atualização:** os anos recentes de SIM, SINASC, SRAG e SI-PNI são preliminares na origem e mudam; o índice
+  sempre aponta para o arquivo mais novo (compare o SHA-256 para baixar só o que mudou).
+
+### Óbitos (SIM) — pasta [sim](sim/)
+
+- **Origem:** Sistema de Informações sobre Mortalidade, arquivos públicos de declarações de óbito do FTP do DATASUS
+  (`ftp.datasus.gov.br/dissemin/publicos/SIM`), finais e preliminares, **1996 em diante**. Cite: Ministério da Saúde,
+  DATASUS, SIM.
+- **Tabela `sim_obitos`:** uma linha por declaração de óbito (não fetais por UF de residência; fetais e de residentes
+  no exterior em arquivos próprios), com as várias versões da declaração (1996, 2006, 2011, 2014) num esquema comum.
+- **Colunas principais:** `tipo_obito` (1 fetal, 2 não fetal), `municipio_residencia`, `municipio_ocorrencia`,
+  `local_ocorrencia`, `cnes`, `obito_mes` (mês do óbito, dia 1), `obito_mes_epi` e `obito_semana_epi` (semana
+  epidemiológica AAAASS), `idade` com `cod_idade` (unidade: 1 horas, 2 dias, 3 meses, 4 anos), `sexo` (`M`, `F`,
+  `I` ignorado), `raca_cor`, `ocupacao` (CBO), `causa_basica` (CID-10), `causa_capitulo`, `causas_mencionadas`
+  (códigos CID-10 das linhas do atestado), `lista_grupos_causas`, escolaridade, dados da gestação e do parto nos
+  óbitos fetais e infantis, investigação (`investigado`, `dias_ate_investigacao`) e `dias_ate_recebimento`.
+- **Não publicado** (nem está no armazém): data de nascimento, data e hora do óbito, número da declaração, CRM do
+  médico, nome do estabelecimento e texto do atestado.
+
+### Nascidos vivos (SINASC) — pasta [sinasc](sinasc/)
+
+- **Origem:** Sistema de Informações sobre Nascidos Vivos, arquivos públicos do FTP do DATASUS
+  (`ftp.datasus.gov.br/dissemin/publicos/SINASC`), **1996 em diante**. Cite: Ministério da Saúde, DATASUS, SINASC.
+- **Tabela `sinasc_nascimentos`:** uma linha por declaração de nascido vivo, por UF de residência da mãe.
+- **Colunas principais:** `municipio_residencia`, `municipio_nascimento`, `cnes`, `nascimento_mes` (**só mês e
+  ano**), `sexo`, `raca_cor`, `peso_g`, `apgar1`, `apgar5`, `semanas_gestacao` e `gestacao_faixa`, `tipo_parto`,
+  `grupo_robson`, `consultas_prenatal`, `mes_inicio_prenatal`, `kotelchuck`, `anomalias` (CID-10) e `lista_anomalias`,
+  e dados da mãe (`idade_mae`, `escolaridade_mae`, `ocupacao_mae`, `paridade`, gestações e partos anteriores).
+- **Não publicado:** data e hora do nascimento, data de nascimento da mãe, data da última menstruação, datas da
+  declaração e do cadastro, lote e número da declaração.
+
+### Síndrome respiratória aguda grave (SRAG) — pasta [srag](srag/)
+
+- **Origem:** microdados públicos de SRAG hospitalizada e óbitos por SRAG do SIVEP-Gripe no OpenDataSUS
+  ([dadosabertos.saude.gov.br](https://dadosabertos.saude.gov.br/), conjunto "SRAG 2019 a 2026"), **2019 em
+  diante**. Cite: Ministério da Saúde, OpenDataSUS, SIVEP-Gripe.
+- **Tabela `srag_casos`:** uma linha por ficha, pelo ano epidemiológico dos primeiros sintomas.
+- **Colunas principais:** `municipio_residencia`, `municipio_notificacao`, `municipio_internacao`,
+  `cnes_internacao` (achado pelo nome do hospital no cadastro do CNES; `cnes_casamento` diz como), 
+  `sintomas_semana_epi` e `sintomas_mes_epi`, `idade_anos`, `sexo`, `raca_cor`, `gestante`, vacinas
+  (`vacina_gripe`, `vacina_covid`, `doses_covid`, `fabricante_covid`), `hospitalizado`, `uti`,
+  `suporte_ventilatorio`, exames e resultados, `classificacao_final`, `evolucao`, `lista_sintomas`,
+  `lista_fatores_risco` (item × 10 + situação: 1 sim, 2 não, 9 ignorado), `lista_agentes` (vírus detectados) e
+  intervalos em dias contados dos primeiros sintomas (`dias_sintomas_*`, `dias_uti`...).
+- **Não publicado:** número da notificação, nome, CPF, CNS, nome da mãe, data de nascimento, endereço, CEP, telefone,
+  lote de vacina, nomes de profissional, laboratório ou unidade e texto livre. **Nenhuma data com dia**: só a semana
+  epidemiológica dos sintomas; as outras datas ficam como intervalos. Os anos recentes são "banco vivo".
+
+### Doses de vacina aplicadas (SI-PNI) — pasta [sipni](sipni/)
+
+- **Origem:** "Doses aplicadas pelo Programa Nacional de Imunizações (PNI)", OpenDataSUS (microdados da Rede Nacional
+  de Dados em Saúde, RNDS), **2024 em diante**, agregados. Cite: Ministério da Saúde, OpenDataSUS, SI-PNI/RNDS.
+- **Foco:** cruzar com os outros conjuntos e saber **qual sistema registra as doses** (não é a cobertura vacinal).
+- **Tabelas** (um arquivo por mês em `sipni_doses` e `sipni_doses_residencia`; um por ano nos perfis):
+  - `sipni_doses`: `mes`, `municipio`, `cnes`, `sistema_origem` (instalação do sistema na RNDS), `tipo_sistema`
+    (1 PEC do e-SUS APS conectado, 2 via SISAB, 3 SI-PNI, 4 sistema próprio ou de terceiros, 9 sem informação),
+    `vacina`, `dose`, `estrategia`, `origem_registro`, `idade` (limite inferior de uma faixa fina; 999 ignorada),
+    `sexo`; medidas `doses`, `doses_com_data_rnds`, `dias_ate_rnds`, `doses_rnds_1d`, `doses_rnds_7d`,
+    `doses_registro_tardio` (entrada na RNDS mais de 30 dias depois);
+  - `sipni_doses_residencia`: doses por `municipio_residencia` × `municipio` do estabelecimento × vacina × dose ×
+    idade × tipo do sistema;
+  - `sipni_perfil_cnes` e `sipni_perfil_municipio`: doses por tipo de sistema e o perfil de registro de cada
+    estabelecimento e município no mês (`pec_desde`: primeiro mês com o PEC conectado).
+- **Não publicado:** identificador do paciente e do documento, CPF, CNS, nome, data de nascimento, raça/cor, CEP e
+  lote. Só contagens.
+
+### Vínculos de profissionais de saúde (RAIS) — pasta [rais](rais/)
+
+- **Origem:** microdados públicos de vínculos da Relação Anual de Informações Sociais no FTP do PDET
+  (`ftp.mtps.gov.br/pdet/microdados/RAIS`), **2010 em diante**, só ocupações de saúde (CBO), em qualquer atividade
+  econômica. Cite: Ministério do Trabalho e Emprego, RAIS.
+- **Tabela `rais_vinculos_saude`:** somas por `municipio` (do estabelecimento) × `cbo` × `cnae_classe` ×
+  `natureza_juridica` × `tipo_vinculo` × `sexo` × `faixa_etaria` × `raca_cor` × `escolaridade` × `faixa_horas` ×
+  `faixa_remuneracao`; medidas `vinculos`, `vinculos_ativos` (em 31/12), remuneração de dezembro e média em R$
+  nominais (`val_rem_*`) e horas contratadas. Um arquivo por UF (até 2017) ou região (desde 2018).
+- **Não publicado:** CNPJ, CPF, PIS, nome e data de nascimento (a versão pública da RAIS já não os traz).
+
+### Mix público-privado dos estabelecimentos — pasta [mix](mix/)
+
+- **Origem:** derivado de conjuntos públicos: cadastro e leitos do CNES e produção do SIH e do SIA (FTP do DATASUS),
+  rede hospitalar dos planos de saúde (ANS, dados abertos, produtos e prestadores hospitalares) e ressarcimento ao SUS
+  (ANS); **08/2005 em diante**. Cite: Ministério da Saúde (CNES, SIH, SIA) e ANS.
+- **Tabela `mix_estabelecimentos`:** uma linha por estabelecimento (`cnes`) e mês (`competencia`): tipo de unidade,
+  natureza jurídica, gestão, `convenios` atendidos, `classe_mix` (1 só SUS, 2 SUS e mercado, 3 sem SUS), leitos
+  existentes e SUS por grupo, AIH e APAC aprovadas e valores, operadoras e planos que têm o estabelecimento na rede,
+  atendimentos a beneficiários de planos identificados no SUS (`abi_*`) e ressarcimento.
+- **Atenção:** a produção do SIH e do SIA só aparece nos meses que esses conjuntos tinham no armazém quando o mix foi
+  montado; os demais meses ganham os valores quando forem recalculados e republicados.
+
+### Ressarcimento ao SUS — pasta [ressarcimento](ressarcimento/)
+
+- **Origem:** dados abertos da ANS ([dadosabertos.ans.gov.br/FTP/PDA](https://dadosabertos.ans.gov.br/FTP/PDA/)):
+  beneficiários identificados no SUS (ABI) e ressarcimento ao SUS por operadora e plano, **2001 em diante**, e o
+  cadastro de operadoras ativas e canceladas. Cite: Agência Nacional de Saúde Suplementar (ANS).
+- **Tabelas:**
+  - `ans_ressarcimento`: atendimentos do SUS (AIH desde 2001, APAC desde 2012) a beneficiários de planos, agregados
+    por `competencia` (de processamento), `tipo_atendimento`, `cnes`, `procedimento` (SIGTAP), `cid` (categoria CID-10),
+    `faixa_etaria`, `sexo`, `uf_beneficiario`, `operadora` (registro na ANS), modalidade, segmentação, contratação,
+    época do contrato e situações da análise e da cobrança; medidas `atendimentos`, `dias_permanencia`,
+    `valor_atendimento` (tabela SUS × 1,5), `valor_cobrado`, `valor_pago`;
+  - `ans_ressarcimento_producao`: produção SUS e atendimentos identificados por estabelecimento e mês (2016 em diante).
+- **Não publicado:** identificador do atendimento, número da AIH, plano, idade exata e datas. A operadora (pessoa
+  jurídica) aparece pelo registro na ANS; o nome está em `aux_ressarcimento_operadoras.parquet`.
+
+### Painel dos entes (municípios e Estados) — pasta [entes](entes/)
+
+- **Origem:** só fontes públicas, citadas variável a variável na coluna `fonte` de `aux_entes_variaveis.parquet`:
+  PIB dos municípios (IBGE, SIDRA 5938); receitas declaradas ao Siconfi (Tesouro Nacional, 2013–2017) e ao SIOPS
+  (2018 em diante); repasses fundo a fundo e emendas (consulta pública do Fundo Nacional de Saúde e Portal da
+  Transparência); CAPAG (Tesouro Transparente); MUNIC e ESTADIC (IBGE); Programa Mais Médicos (dados abertos do
+  Ministério da Saúde); beneficiários de planos (ANS); e indicadores de capacidade e de provimento de médicos
+  calculados com o CNES, a RAIS, o SIOPS e o e-Gestor APS.
+- **Tabelas, em formato longo** (uma linha por ente × período × variável; um arquivo por fonte e ano):
+  - `entes_municipio_ano`: `municipio`, `variavel`, `valor`, `provisorio`; nas receitas (`siconfi_dca` e
+    `siops_receitas`) também `valor_declarado` (o que o município declarou) e `correcao` (código em
+    `aux_entes_correcoes.parquet`: 0 sem correção; os demais dizem qual fonte oficial substituiu o valor declarado);
+  - `entes_municipio_mes`: o mesmo, com `mes` (FNS, Mais Médicos, provimento, beneficiários de planos);
+  - `entes_uf_ano`: `uf` (código IBGE de 2 dígitos), `variavel`, `valor`, `provisorio` (capacidades, CAPAG, ESTADIC).
+- **Variáveis:** `aux_entes_variaveis.parquet` traz, para cada código de `variavel`, a descrição, a unidade, a fonte,
+  o grupo, como agregar e notas. `provisorio = true` marca valor que ainda muda (ano incompleto, edição ainda não
+  fechada).
+- O Distrito Federal é ente distrital: no território conta como município e como UF.
+
+### DRG experimental das internações — pasta [drg](drg/)
+
+> [!WARNING]
+> **Adaptação experimental baseada na lógica NordDRG da Noruega (Helsedirektoratet). Não é o NordDRG oficial.** As
+> tabelas norueguesas do NordDRG não são redistribuídas aqui (a licença não permite): a lógica foi reimplementada
+> pelo Tabulador SUS com equivalências brasileiras próprias. Lista oficial dos DRG e definições:
+> [Helsedirektoratet, DRG-systemet](https://www.helsedirektoratet.no/tilskudd-og-finansiering/finansiering/innsatsstyrt-finansiering-isf/drg-systemet).
+
+- **Origem dos dados:** AIH do SIH/SUS (arquivos públicos RD e SP do FTP do DATASUS), **2024 e 2025** (anos
+  disponíveis). Cite: Ministério da Saúde, DATASUS, SIH/SUS; lógica adaptada do NordDRG (Helsedirektoratet,
+  Noruega); agrupamento e pesos do Tabulador SUS.
+- **Objetivo:** comparar a complexidade dos casos (índice de case-mix, gravidade, grande grupo) entre hospitais,
+  municípios e regiões; não serve para pagar nem para comparar valores.
+- **Tabela `drg_aih`:** uma linha por AIH normal: `competencia`, `uf_arquivo`, `cnes`, `munic_mov`, `munic_res`,
+  `sexo` (1 masculino, 3 feminino), `idade_anos`, `car_int` (caráter), `proc_rea` (SIGTAP), `diag_princ` (CID-10),
+  `tipo_aih` (1 clínica, 2 obstétrica, 3 cirúrgica, 4 doação de órgãos), `situacao_drg` (1 agrupada pela lógica
+  nórdica; 2 agrupada pelo procedimento; 3 cirúrgica sem equivalência do procedimento; 4 não agrupável; 5 episódio
+  incompleto; 6 doação de órgãos — **só 1 e 2 entram no índice**), `drg`, `mdc` (grande grupo), `gravidade` e
+  `gravidade_sem_uti` (0, 1, 2), marcadores (`cc_cid`, `cc_procedimento`, `uti`, `dialise`, `transfusao`, `nutricao`,
+  `cirurgia_secundaria`), `selo_sigtap`, `adaptacao_br`, `dias`, `dias_uti`, `obito`, `val_tot`, `val_uti`.
+  Sem número da AIH, nome, CNS, CPF nem datas (só a competência).
+- **Pesos brasileiros** (release `drg-auxiliares`, prefixo `drg__pesos__brasil_2024_2025_v1__`): calculados com o
+  SIH de 2024–2025, **versão "Brasil 2024–2025 v1"**, congelados (não mudam a cada carga):
+  - `drgs.parquet`: peso e dias esperados por DRG (sem o peso norueguês);
+  - `celulas.parquet`: peso e dias esperados por DRG × esquema (com e sem UTI) × nível de gravidade;
+  - `obito_esperado.parquet`: óbito esperado por DRG × esquema × nível × faixa etária;
+  - `versao.json`: anos, fator da UTI (um dia de UTI = 6,1 dias de enfermaria), mínimo por célula, médias e o fator
+    nacional de dias.
+- **Nomes em português:** `drg__nomes_pt.csv` e `aux_drg_drgs.parquet` (coluna `descricao`) são **tradução do
+  Tabulador SUS**, não nomes oficiais. Os nomes originais (inglês e norueguês) e os pesos noruegueses foram retirados
+  da cópia publicada.
+- **Limitações:** cirurgias cujo procedimento SIGTAP não tem equivalência na classificação nórdica ficam **fora do
+  índice** (`situacao_drg` = 3); a **gravidade é brasileira e fica fora da lógica** NordDRG (marcadores do SIH, sem
+  diagnóstico inventado); a CID-10 brasileira foi convertida para a norueguesa por uma tabela de equivalência
+  própria; algumas adaptações (parto, intoxicações, UTI neonatal, suporte ventilatório) estão marcadas em
+  `adaptacao_br`. Resultado experimental, sujeito a revisão.
+
+### Como usar
+
+**No DuckDB**, lendo direto do GitHub:
+
+```sql
+INSTALL httpfs; LOAD httpfs;
+SELECT causa_capitulo, count(*) AS obitos
+FROM read_parquet('https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/sim-2024/sim_obitos_2024_SP.parquet')
+GROUP BY ALL ORDER BY obitos DESC;
+```
+
+**Em Python**, baixando um conjunto inteiro pelo índice:
+
+```python
+import json, urllib.request
+idx = json.load(urllib.request.urlopen(
+    "https://raw.githubusercontent.com/michaeldianaoficial/tabulador-sus-dados/main/sinasc/manifesto.json"))
+for a in idx["arquivos"] + idx["auxiliares"]:
+    urllib.request.urlretrieve(a["url"], a["url"].rsplit("/", 1)[1])
 ```
 
 Dúvidas ou problemas nos dados: abra uma *issue* neste repositório.
