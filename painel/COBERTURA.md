@@ -4,6 +4,7 @@
 
 | Tabela | Ano | Arquivos | Linhas | Tamanho |
 |---|---|---:|---:|---:|
+| `painel_alerta_gasto` | geral | 1 | 71.440 | 1,3 MB |
 | `painel_comparacao_estrato` | 2000 | 1 | 75.750 | 1,1 MB |
 | `painel_comparacao_estrato` | 2001 | 1 | 75.982 | 1,2 MB |
 | `painel_comparacao_estrato` | 2002 | 1 | 87.280 | 1,9 MB |
@@ -88,4 +89,4 @@
 | `painel_municipio_ano` | 2026 | 1 | 5.571 | 1,5 MB |
 | `painel_pmm_naotratados` | geral | 1 | 130.572 | 13,1 MB |
 
-Total: 83 arquivos, 7.267.963 linhas, 199,5 MB. Auxiliares (tabelas de códigos): 9 arquivos no release `painel-auxiliares`.
+Total: 84 arquivos, 7.339.403 linhas, 200,8 MB. Auxiliares (tabelas de códigos): 9 arquivos no release `painel-auxiliares`.

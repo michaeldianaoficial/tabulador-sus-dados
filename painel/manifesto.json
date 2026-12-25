@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "painel",
  "titulo": "Painel municipal de cruzamentos",
- "gerado_em": "2026-12-25T18:26:21-03:00",
+ "gerado_em": "2026-12-25T18:51:58-03:00",
  "fonte": {
   "acesso": "público",
   "orgao": "vários (IBGE, ANS, Ministério da Saúde, Tesouro Nacional, Fundo Nacional de Saúde, Ministério do Trabalho e Emprego)",
@@ -298,9 +298,35 @@
     "ano_arquivo": "SMALLINT"
    },
    "colunas_retiradas": []
+  },
+  "painel_alerta_gasto": {
+   "rotulo": "Alerta de gasto próprio baixo e abaixo do piso de 15% (município × ano, todos os anos): sinal estatístico para olhar de perto, não prova de irregularidade",
+   "colunas": {
+    "municipio": "INTEGER",
+    "ano_arquivo": "SMALLINT",
+    "receita_corrente_hab": "DOUBLE",
+    "quintil_rc": "SMALLINT",
+    "estrato_rc": "SMALLINT",
+    "n_estrato_rc": "INTEGER",
+    "mediana_gasto_proprio_rc": "DOUBLE",
+    "razao_gasto_proprio_rc": "DOUBLE",
+    "alerta_gasto_proprio": "BOOLEAN",
+    "abaixo_piso_asps": "BOOLEAN"
+   },
+   "colunas_retiradas": []
   }
  },
  "arquivos": [
+  {
+   "tabela": "painel_alerta_gasto",
+   "ano": "geral",
+   "chave": "alertas",
+   "caminho": "fatos/painel_alerta_gasto/alertas.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-geral/painel_alerta_gasto_geral_alertas.parquet",
+   "tamanho": 1370299,
+   "sha256": "d6640c95f3b15f31b52d519ea50bcace39b9918a4845f55642b3cc5bb303fd47",
+   "linhas": 71440
+  },
   {
    "tabela": "painel_comparacao_estrato",
    "ano": "2000",

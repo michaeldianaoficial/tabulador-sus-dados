@@ -286,6 +286,8 @@ for a in idx["arquivos"]:
   - `painel_cuba_mes` (`painel-geral`): estudo de evento da saída dos médicos cubanos (11/2018), município × mês
     (`competencia`, `meses_desde_evento`), com reposição de médicos, APS, internações sensíveis e equipes sem médico;
     `ctx_*` = mediana nacional do mês, só como contexto.
+  - `painel_alerta_gasto` (`painel-geral`): **alertas de gasto em saúde**, município × ano (2013 em diante), um
+    arquivo com todos os anos. Veja o quadro abaixo antes de usar.
 - **Códigos:** `municipio` é o código IBGE de 6 dígitos; `porte`, `quintil_pib`, `estrato`, `tipo_estrato`,
   `faixa_estrato` e `indicador` estão em `aux_painel_*.parquet` (`aux_painel_indicadores.parquet` traz o numerador,
   o denominador, o fator, a unidade e notas de cada indicador); as variáveis vindas dos entes, em
@@ -296,7 +298,32 @@ for a in idx["arquivos"]:
   duas vezes). A taxa verdadeira fica entre as duas.
 - **Distrito Federal:** ente distrital. No território conta como município (530010) e como UF; no governo é
   "distrital" e fica **fora** dos estratos, das medianas, das comparações e dos alertas.
-- **Não publicado:** a lista de municípios do alerta de gasto próprio baixo (o Tabulador SUS mostra só contagens).
+- **Alertas de gasto em saúde (`painel_alerta_gasto`):**
+
+  > [!IMPORTANT]
+  > **Alerta é um sinal estatístico para olhar de perto, não é prova de irregularidade.** Ele mostra que o número
+  > declarado ficou longe do esperado para municípios parecidos. A explicação pode ser um erro de declaração, uma
+  > forma diferente de contabilizar, um ano atípico ou uma situação local; só a análise do caso diz qual é.
+
+  - **Duas regras, independentes:**
+    1. `alerta_gasto_proprio`: o gasto próprio em saúde por habitante (recursos do próprio município aplicados em
+       ações e serviços públicos de saúde, declarados ao SIOPS) ficou **abaixo de 70% da mediana** dos municípios do
+       mesmo estrato **em 2 anos seguidos**. O estrato junta municípios do mesmo porte e do mesmo quintil de **receita
+       corrente por habitante** (Siconfi, Tesouro Nacional); estratos pequenos se juntam ao quintil vizinho, e só há
+       alerta em estrato com 10 municípios ou mais. Por isso o primeiro ano com alerta possível é 2014.
+    2. `abaixo_piso_asps`: o município aplicou em saúde **menos de 15% da receita de impostos e transferências
+       constitucionais** no ano (indicador 3.2 do SIOPS; piso da Lei Complementar 141/2012).
+  - **Colunas:** `municipio`, `ano_arquivo`, `receita_corrente_hab`, `quintil_rc`, `estrato_rc`, `n_estrato_rc`
+    (municípios no estrato), `mediana_gasto_proprio_rc` (mediana do estrato, R$ por habitante),
+    `razao_gasto_proprio_rc` (gasto do município ÷ mediana), `alerta_gasto_proprio`, `abaixo_piso_asps`.
+  - **Fontes:** SIOPS (Ministério da Saúde: gasto próprio e percentual aplicado), Siconfi (Tesouro Nacional: receita
+    corrente) e IBGE (população). Todas de acesso público.
+  - **Ressalvas:** os valores são os **declarados** pelos municípios; declaração atrasada, retificada ou com erro de
+    preenchimento muda o resultado, e um ano ainda aberto (`provisorio` no painel) pode mudar na próxima carga.
+    Receitas com erro evidente de declaração vêm corrigidas pelo Tabulador SUS (o valor declarado e o código da
+    correção ficam no [painel dos entes](#painel-dos-entes-municípios-e-estados--pasta-entes)). O Distrito Federal
+    fica fora. Contagens por ano: de cerca de 320 a 660 municípios com alerta de gasto próprio (2014–2025) e de 5 a
+    52 abaixo do piso. O Tabulador SUS, no painel, mostra só as contagens.
 - **Atenção:** é uma **derivação do Tabulador SUS, não publicação oficial** de nenhum órgão; os indicadores,
   estratos, alertas e estudos de evento são cálculos próprios, para leitura junto do contexto local, não para
   classificar municípios. Anos com `provisorio = true` (ano incompleto, base preliminar) mudam a cada carga; quebras
