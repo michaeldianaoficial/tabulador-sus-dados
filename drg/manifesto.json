@@ -1,22 +1,22 @@
 {
  "formato": 1,
  "conjunto": "drg",
- "titulo": "DRG experimental das internações do SUS",
- "gerado_em": "2026-12-26T07:47:28-03:00",
+ "titulo": "Complexidade das internações do SUS (agrupador adaptado)",
+ "gerado_em": "2026-12-26T08:39:44-03:00",
  "fonte": {
   "acesso": "público (internações) e tradução própria",
-  "orgao": "Ministério da Saúde, DATASUS (SIH/SUS); lógica adaptada do NordDRG (Helsedirektoratet, Noruega)",
-  "descricao": "Adaptação experimental baseada na lógica NordDRG da Noruega (Helsedirektoratet), aplicada às AIH do SIH/SUS (FTP público do DATASUS), 2008 a 2025 (mesma lógica em todos os anos). Não é o NordDRG oficial. Pesos brasileiros congelados (SIH 2024–2025, versão v1) e nomes dos DRG traduzidos para o português pelo Tabulador SUS. Funil de mortalidade por estabelecimento e ano: experimental, não é ranking nem medida isolada de qualidade.",
+  "orgao": "Ministério da Saúde, DATASUS (SIH/SUS); lógica pública de agrupamento da Noruega (NordDRG, Helsedirektoratet), adaptada",
+  "descricao": "Adaptação experimental, feita pelo Tabulador SUS, da lógica pública de agrupamento da Noruega (NordDRG, Helsedirektoratet), pelo método de grupos de diagnóstico relacionados (DRG), aplicada às AIH do SIH/SUS (FTP público do DATASUS), 2008 a 2025 (mesma lógica em todos os anos). Não é o NordDRG oficial. Pesos congelados \"pesos SUS 2024–2025 v1\" (SIH 2024–2025) e nomes dos grupos traduzidos para o português pelo Tabulador SUS. Funil de mortalidade por estabelecimento e ano: experimental, não é ranking nem medida isolada de qualidade.",
   "lista_oficial": "https://www.helsedirektoratet.no/tilskudd-og-finansiering/finansiering/innsatsstyrt-finansiering-isf/drg-systemet",
   "ftp": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIHSUS/",
   "privacidade": "Sem número da AIH, nome, CNS, CPF nem datas (só a competência).",
-  "aviso": "Derivação experimental do Tabulador SUS; não é publicação oficial do Ministério da Saúde nem do Helsedirektoratet. As tabelas norueguesas do NordDRG não são redistribuídas."
+  "aviso": "Derivação experimental do Tabulador SUS; não é publicação oficial do Ministério da Saúde nem do Helsedirektoratet, e não tem ligação com produtos comerciais de DRG. As tabelas norueguesas do NordDRG não são redistribuídas."
  },
  "repositorio": "https://github.com/michaeldianaoficial/tabulador-sus-dados",
  "particao": "caminho relativo ao armazém do Tabulador SUS (fatos/<tabela>/ano_arquivo=AAAA/<arquivo>.parquet)",
  "tabelas": {
   "drg_aih": {
-   "rotulo": "Internações (AIH normais) com o DRG, o grande grupo (MDC), a gravidade e os marcadores",
+   "rotulo": "Internações (AIH normais) com o grupo do agrupador, o grande grupo (MDC), a gravidade e os marcadores",
    "colunas": {
     "uf_arquivo": "VARCHAR",
     "competencia": "DATE",
@@ -5484,8 +5484,8 @@
    "nome": "drg/pesos/brasil_2024_2025_v1/versao.json",
    "caminho": "drg/pesos/brasil_2024_2025_v1/versao.json",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__pesos__brasil_2024_2025_v1__versao.json",
-   "tamanho": 472,
-   "sha256": "3f5adda960c4dd3ef6b9e2653155841f6baedde3c23f866b93fec1ead394f5f1",
+   "tamanho": 508,
+   "sha256": "22fec069a63c971a786fda2e0e6c0828dccd79d53d67e2ed5a4dc97b5c290679",
    "linhas": null
   },
   {

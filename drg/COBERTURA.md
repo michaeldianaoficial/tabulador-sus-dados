@@ -1,6 +1,6 @@
-# Cobertura: DRG experimental das internações do SUS
+# Cobertura: Complexidade das internações do SUS (agrupador adaptado)
 
-> Adaptação experimental baseada na lógica NordDRG da Noruega (Helsedirektoratet), aplicada às AIH do SIH/SUS (FTP público do DATASUS), 2008 a 2025 (mesma lógica em todos os anos). Não é o NordDRG oficial. Pesos brasileiros congelados (SIH 2024–2025, versão v1) e nomes dos DRG traduzidos para o português pelo Tabulador SUS. Funil de mortalidade por estabelecimento e ano: experimental, não é ranking nem medida isolada de qualidade. Derivação experimental do Tabulador SUS; não é publicação oficial do Ministério da Saúde nem do Helsedirektoratet. As tabelas norueguesas do NordDRG não são redistribuídas.
+> Adaptação experimental, feita pelo Tabulador SUS, da lógica pública de agrupamento da Noruega (NordDRG, Helsedirektoratet), pelo método de grupos de diagnóstico relacionados (DRG), aplicada às AIH do SIH/SUS (FTP público do DATASUS), 2008 a 2025 (mesma lógica em todos os anos). Não é o NordDRG oficial. Pesos congelados "pesos SUS 2024–2025 v1" (SIH 2024–2025) e nomes dos grupos traduzidos para o português pelo Tabulador SUS. Funil de mortalidade por estabelecimento e ano: experimental, não é ranking nem medida isolada de qualidade. Derivação experimental do Tabulador SUS; não é publicação oficial do Ministério da Saúde nem do Helsedirektoratet, e não tem ligação com produtos comerciais de DRG. As tabelas norueguesas do NordDRG não são redistribuídas.
 
 | Tabela | Ano | Arquivos | Linhas | Tamanho |
 |---|---|---:|---:|---:|

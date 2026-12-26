@@ -9,11 +9,11 @@ Parquet. Cada conjunto tem uma pasta neste repositório com o índice (`manifest
 > apenas por consulta (APIs, painéis e relatórios públicos do SIAPS, do e-Gestor APS, do SIOPS, do Fundo Nacional
 > de Saúde e outros), sem arquivo de disseminação para baixar, publicados aqui para que cada instalação do Tabulador
 > SUS não precise repetir as consultas nos servidores do governo; e (2) **calculados** pelo Tabulador SUS a partir de
-> fontes públicas (painel dos entes, painel municipal de cruzamentos, DRG e tipologias). **Não há cópia de microdados
+> fontes públicas (painel dos entes, painel municipal de cruzamentos, complexidade das internações e tipologias). **Não há cópia de microdados
 > de arquivos de disseminação** (SIM, SINASC, SIH, SIA, SI-PNI, SRAG, RAIS etc.): o Tabulador SUS baixa esses
 > arquivos direto das fontes oficiais. Nada veio de login, credencial ou acesso restrito. **Não há identificação de
 > pessoa:** sem nome, CPF, Cartão Nacional de Saúde (CNS), número de AIH, endereço, data de nascimento nem data
-> completa de evento. O DRG tem uma linha por internação, só com a competência; os demais são contagens, somas e
+> completa de evento. A complexidade das internações tem uma linha por internação, só com a competência; os demais são contagens, somas e
 > indicadores agregados.
 
 Estes arquivos são uma **derivação feita pelo Tabulador SUS, não uma publicação oficial** do Ministério da Saúde nem
@@ -28,7 +28,7 @@ repositório como responsável pela organização dos dados.
 | [siops](siops/) | SIOPS: orçamentos públicos em saúde | Ministério da Saúde, consulta pública do SIOPS | `siops-AAAA`, `siops-referencias` |
 | [entes](entes/) | Painel dos entes (municípios e Estados) | IBGE, Tesouro Nacional, Fundo Nacional de Saúde, ANS, Ministério da Saúde e outros | `entes-AAAA`, `entes-auxiliares` |
 | [painel](painel/) | Painel municipal de cruzamentos (município × ano, comparação por estrato, estudos de evento) | Derivado dos conjuntos acima (Ministério da Saúde, IBGE, ANS, Tesouro Nacional, FNS, MTE) | `painel-AAAA`, `painel-geral`, `painel-auxiliares` |
-| [drg](drg/) | DRG experimental das internações | Ministério da Saúde, DATASUS (SIH/SUS); lógica adaptada do NordDRG | `drg-AAAA`, `drg-auxiliares` |
+| [drg](drg/) | Complexidade das internações (agrupador adaptado) | Ministério da Saúde, DATASUS (SIH/SUS); lógica pública de agrupamento da Noruega (NordDRG), adaptada | `drg-AAAA`, `drg-auxiliares` |
 | [tipologias](tipologias/) | Tipologias: grupos de comparação de municípios e hospitais (classificação própria, não oficial) | Derivado de fontes públicas (IBGE, Tesouro Nacional, ANS, Ministério da Saúde: CNES, SIH, e-Gestor APS) | `tipologias-AAAA`, `tipologias-auxiliares` |
 
 ## Atenção Primária (SIAPS)
@@ -113,13 +113,13 @@ for a in idx["arquivos"]:
         urllib.request.urlretrieve(a["url"], a["url"].rsplit("/", 1)[1])
 ```
 
-## Conjuntos calculados pelo Tabulador SUS (entes, painel, DRG, tipologias)
+## Conjuntos calculados pelo Tabulador SUS (entes, painel, complexidade das internações, tipologias)
 
 ### Como os arquivos estão organizados
 
 - **Um release por conjunto e ano**, `<conjunto>-AAAA`, com um anexo Parquet por arquivo do armazém do Tabulador SUS:
   `<tabela>_<AAAA>_<arquivo>.parquet` (por exemplo, `drg_aih_2024_SP.parquet`: internações de 2024 do arquivo de
-  São Paulo agrupadas em DRG).
+  São Paulo agrupadas pelo agrupador adaptado).
 - **Tabelas de códigos** (as "auxiliares") no release `<conjunto>-auxiliares`, como `aux_<nome>.parquet`, quase
   sempre com as colunas `codigo` e `descricao`. Os nomes dos municípios, regiões de saúde e UFs estão em
   `aux_munic_res_municipios.parquet`; a CID-10 em `aux_diag_princ_cid10.parquet`; as ocupações (CBO) em
@@ -225,10 +225,13 @@ for a in idx["arquivos"]:
   classificar municípios. Anos com `provisorio = true` (ano incompleto, base preliminar) mudam a cada carga; quebras
   de série estão nas notas de `aux_painel_indicadores.parquet`.
 
-### DRG experimental das internações — pasta [drg](drg/)
+### Complexidade das internações (agrupador adaptado) — pasta [drg](drg/)
 
 > [!WARNING]
-> **Adaptação experimental baseada na lógica NordDRG da Noruega (Helsedirektoratet). Não é o NordDRG oficial.** As
+> **Adaptação experimental, feita pelo Tabulador SUS, da lógica pública de agrupamento da Noruega (NordDRG,
+> Helsedirektoratet), pelo método de grupos de diagnóstico relacionados (DRG). Não é o NordDRG oficial e não tem
+> ligação com produtos comerciais de DRG.** O nome da pasta, das tabelas (`drg_*`) e dos releases (`drg-AAAA`) é
+> só técnico. As
 > tabelas norueguesas do NordDRG não são redistribuídas aqui (a licença não permite): a lógica foi reimplementada
 > pelo Tabulador SUS com equivalências brasileiras próprias. Lista oficial dos DRG e definições:
 > [Helsedirektoratet, DRG-systemet](https://www.helsedirektoratet.no/tilskudd-og-finansiering/finansiering/innsatsstyrt-finansiering-isf/drg-systemet).
@@ -246,8 +249,8 @@ for a in idx["arquivos"]:
   `gravidade_sem_uti` (0, 1, 2), marcadores (`cc_cid`, `cc_procedimento`, `uti`, `dialise`, `transfusao`, `nutricao`,
   `cirurgia_secundaria`), `selo_sigtap`, `adaptacao_br`, `dias`, `dias_uti`, `obito`, `val_tot`, `val_uti`.
   Sem número da AIH, nome, CNS, CPF nem datas (só a competência).
-- **Pesos brasileiros** (release `drg-auxiliares`, prefixo `drg__pesos__brasil_2024_2025_v1__`): calculados com o
-  SIH de 2024–2025, **versão "Brasil 2024–2025 v1"**, congelados (não mudam a cada carga):
+- **Pesos do SUS** (release `drg-auxiliares`, prefixo `drg__pesos__brasil_2024_2025_v1__`): calculados com o
+  SIH de 2024–2025, **versão "pesos SUS 2024–2025 v1"** (pasta técnica `brasil_2024_2025_v1`), congelados (não mudam a cada carga):
   - `drgs.parquet`: peso e dias esperados por DRG (sem o peso norueguês);
   - `celulas.parquet`: peso e dias esperados por DRG × esquema (com e sem UTI) × nível de gravidade;
   - `obito_esperado.parquet`: óbito esperado por DRG × esquema × nível × faixa etária;
@@ -262,7 +265,7 @@ for a in idx["arquivos"]:
   própria; algumas adaptações (parto, intoxicações, UTI neonatal, suporte ventilatório) estão marcadas em
   `adaptacao_br`. Resultado experimental, sujeito a revisão.
 - **Anos anteriores a 2024 (ressalvas):** a lógica e os pesos são os mesmos, então o índice mede a mudança do perfil
-  dos casos frente a 2024–2025 (índice de complexidade Brasil, com terapia intensiva: 0,80 em 2008, 0,85 a 0,88 em
+  dos casos frente a 2024–2025 (índice de complexidade do país, com terapia intensiva: 0,80 em 2008, 0,85 a 0,88 em
   2011–2014, 0,89 em 2015, 0,91 a 0,92 em 2016–2019, 1,03 em 2020 e 1,09 em 2021 com a covid-19, 1,01 em
   2022–2023, 1,00 em 2024–2025). Mais cirurgias ficam fora do índice nos anos antigos (23% das AIH cirúrgicas em
   2008, 19% em 2014–2016, 15–16% em 2023–2025), sobretudo
@@ -284,13 +287,13 @@ for a in idx["arquivos"]:
   > [!WARNING]
   > **Experimental.** O funil **não é ranking** nem medida de qualidade isolada: compara os óbitos de cada hospital
   > com os esperados para o perfil dos seus casos, e o que sai dos limites é um sinal para olhar de perto (pode ser
-  > perfil de casos que o DRG não capta, transferências, registro, cuidados de fim de vida, epidemia...). Como todo
+  > perfil de casos que o agrupador não capta, transferências, registro, cuidados de fim de vida, epidemia...). Como todo
   > este conjunto, usa uma adaptação experimental baseada na lógica NordDRG, não o NordDRG oficial.
 
   - Uma linha por estabelecimento (`cnes`) × ano (`ano_arquivo`) × `esquema` (`com_uti`: nível de gravidade
     contando a terapia intensiva; `sem_uti`: sem contar, porque a UTI também reflete a oferta de leitos).
   - `obitos` (observados) e `obitos_esperados` (soma, AIH a AIH, da taxa nacional de óbito do DRG × nível de
-    gravidade × faixa etária, dos pesos "Brasil 2024–2025 v1").
+    gravidade × faixa etária, dos pesos "pesos SUS 2024–2025 v1").
   - **Fora da conta:** os DRG definidos pelo tipo de alta (óbito ou transferência), em que observado = esperado por
     construção, e as AIH fora do índice.
   - **Mínimo de 20 óbitos esperados no ano:** abaixo disso, `classe` = 0 (sem comparação).
