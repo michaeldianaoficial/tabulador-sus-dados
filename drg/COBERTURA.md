@@ -22,5 +22,6 @@
 | `drg_aih` | 2023 | 27 | 13.215.246 | 142,7 MB |
 | `drg_aih` | 2024 | 27 | 14.037.828 | 152,2 MB |
 | `drg_aih` | 2025 | 27 | 14.513.314 | 158,6 MB |
+| `drg_aih` | 2026 | 27 | 11.059.953 | 121,6 MB |
 
-Total: 486 arquivos, 212.428.043 linhas, 2197,6 MB. Auxiliares (tabelas de códigos): 23 arquivos no release `drg-auxiliares`.
+Total: 513 arquivos, 223.487.996 linhas, 2319,2 MB. Auxiliares (tabelas de códigos): 24 arquivos no release `drg-auxiliares`.
