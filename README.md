@@ -33,6 +33,7 @@ repositório como responsável pela organização dos dados.
 | [entes](entes/) | Painel dos entes (municípios e Estados) | IBGE, Tesouro Nacional, Fundo Nacional de Saúde, ANS, Ministério da Saúde e outros | `entes-AAAA`, `entes-auxiliares` |
 | [painel](painel/) | Painel municipal de cruzamentos (município × ano, comparação por estrato, estudos de evento) | Derivado dos conjuntos acima (Ministério da Saúde, IBGE, ANS, Tesouro Nacional, FNS, MTE) | `painel-AAAA`, `painel-geral`, `painel-auxiliares` |
 | [drg](drg/) | DRG experimental das internações | Ministério da Saúde, DATASUS (SIH/SUS); lógica adaptada do NordDRG | `drg-AAAA`, `drg-auxiliares` |
+| [tipologias](tipologias/) | Tipologias: grupos de comparação de municípios e hospitais (classificação própria, não oficial) | Derivado de fontes públicas (IBGE, Tesouro Nacional, ANS, Ministério da Saúde: CNES, SIH, e-Gestor APS) | `tipologias-AAAA`, `tipologias-auxiliares` |
 
 ## Atenção Primária (SIAPS)
 
@@ -116,7 +117,7 @@ for a in idx["arquivos"]:
         urllib.request.urlretrieve(a["url"], a["url"].rsplit("/", 1)[1])
 ```
 
-## Conjuntos montados pelo Tabulador SUS (óbitos, nascidos vivos, SRAG, vacinas, RAIS, mix, ressarcimento, entes, painel, DRG)
+## Conjuntos montados pelo Tabulador SUS (óbitos, nascidos vivos, SRAG, vacinas, RAIS, mix, ressarcimento, entes, painel, DRG, tipologias)
 
 ### Como os arquivos estão organizados
 
@@ -403,6 +404,108 @@ for a in idx["arquivos"]:
     = média dos z² (aparados a 10% nas pontas) dos hospitais com 20 ou mais óbitos esperados, por ano e esquema
     (mínimo 1); limites O/E = 1 ± k √(phi ÷ E), k = 1,96 e 3,09. Em 2020–2021 (covid-19) o `phi` é muito maior (31 a
     85, contra 13 a 20 nos outros anos) e os limites ficam bem mais largos.
+
+### Tipologias: grupos de comparação de municípios e hospitais — pasta [tipologias](tipologias/)
+
+> [!IMPORTANT]
+> **Derivação do Tabulador SUS, não classificação oficial** do Ministério da Saúde, do IBGE nem de outro órgão. Os
+> grupos **não medem desempenho nem qualidade da gestão, não são tipos naturais e não formam ranking**: servem para
+> escolher com quem comparar. As diferenças dentro do grupo apontam onde vale olhar de perto.
+
+- **Metodologia completa:** documento *Grupos de comparação de municípios e hospitais no SUS (tipologias) —
+  metodologia*, versão 2026.1 (`docs/tipologias_metodologia.md` do [Tabulador SUS](https://github.com/michaeldianaoficial/tabulador-sus)).
+  Como essa versão do código ainda não está no repositório público, a cópia está aqui, em
+  [tipologias/METODOLOGIA.md](tipologias/METODOLOGIA.md), com os parâmetros do modelo (centróides, P99 dos vizinhos,
+  margem de fronteira) em [tipologias/modelo_2026.1.json](tipologias/modelo_2026.1.json).
+- **Origem dos dados de entrada:** só fontes de **acesso público**, já tratadas pelo Tabulador SUS: população,
+  área, urbanização (Censo 2022), rural-urbano (2017) e REGIC 2018 (IBGE); receitas declaradas ao Siconfi (Tesouro
+  Nacional) e IPCA; beneficiários de planos (ANS); leitos, cadastro e habilitações do CNES e internações do SIH/SUS
+  (FTP do DATASUS); regiões e macrorregiões de saúde (Ministério da Saúde); estrato do IED da APS (e-Gestor APS). Os
+  grupos são cálculo próprio. Cite essas fontes e este repositório como responsável pela classificação.
+- **Versão 2026.1, ano-base 2025.** Os centróides são fixos na versão: em cada ano, o município (ou o hospital
+  geral) vai para o centróide mais próximo, sobre o escore z do próprio ano. Todas as linhas trazem a coluna
+  `versao`. Uma versão nova sai uma vez por ano, depois do fechamento do SIH do ano, e refaz a série inteira.
+- **Camadas:** 0 = estratos oficiais ao lado, como filtro (porte, porte × PIB, rural-urbano, REGIC, região e
+  macrorregião de saúde, UF, IED); 1 = tipologias A e B (uma partição de cada, por ano); 2 = os 20 municípios mais
+  parecidos (vizinhos).
+- **Tipologia A — Contexto SUS (6 grupos, 301 a 306):** condições de partida para o SUS, sem nada que a gestão
+  produza. Variáveis: porte (ln da população), densidade, % urbana, % com 60 anos ou mais, dependência do SUS (fração
+  sem plano), receita corrente por habitante (R$ constantes, média de 3 anos), autonomia tributária e distância à
+  sede da região de saúde. Grupos: 301 muito pequenos, mais idosos e com receita alta; 302 extensos, pouco povoados e
+  distantes da sede; 303 pequenos e médios urbanizados, com alguma cobertura de planos; 304 pouco urbanizados, com
+  receita baixa e quase sem planos; 305 urbanos e densos perto da sede; 306 sedes de região de saúde.
+- **Tipologia B — Contexto SUS e rede hospitalar (7 grupos, 401 a 407):** as variáveis da A mais leitos SUS por mil
+  e atração hospitalar (internações ocorridas ÷ internações dos residentes, média de 3 anos). Para ler internação,
+  ocupação e fluxo. Grupos: 401 muito pequenos, idosos, sem leitos SUS; 402 pequenos pouco urbanizados, sem leitos;
+  403 pequenos urbanizados sem leitos, perto da sede; 404 pequenos com hospital local e muitos leitos; 405 interior
+  pouco urbanizado com hospital, longe da sede; 406 urbanos e densos fora da sede, com hospital; 407 sedes de região
+  de saúde (referência hospitalar).
+- **Hospitais:** estabelecimentos do CNES com leito de internação em dezembro (7.462 em 2025), em dois universos
+  (presta internação SUS ou não). Regras em ordem (hospital-dia, psiquiátrico, cuidados prolongados, maternidade,
+  infantil, especializados em câncer, coração e outras áreas, pequenos hospitais com parto, cirúrgicos ou clínicos)
+  e, para os gerais, agrupamento em 5 grupos (31 clínico sem UTI, 32 cirúrgico com UTI, 33 com parto, 34 de alta
+  complexidade concentrada, 35 de referência) pelo porte, % de leitos de UTI, habilitações, % cirúrgico, % de alta
+  complexidade, amplitude do perfil e % obstétrico. Grupos 41 (1 a 49 AIH no ano), 42 (leito SUS sem internação) e
+  51 a 59 (sem atendimento SUS, só estrutura). Nomes e regras em `aux_painel_hospital_grupos.parquet`.
+  - **Mínimo de 50 AIH no ano** para ter perfil; abaixo de 365 AIH (menos de 1 internação por dia), a marca
+    `volume_baixo`, sem tirar o hospital do grupo.
+  - **Regra dos 2 anos:** o grupo publicado (`grupo`) só muda quando o novo grupo é observado em 2 anos seguidos
+    (2020 e 2021 não confirmam nem quebram); `grupo_ano` é o observado no ano e `em_transicao` marca a diferença.
+    Mudar de universo (deixar de prestar SUS, ficar sem produção) entra direto.
+- **Vizinhos:** os 20 municípios mais parecidos de cada um, na distância do escore z do ano-base, em três escopos
+  (`escopo`: 1 Brasil, 2 mesma UF, 3 mesma macrorregião de saúde), com a marca `sem_pares_proximos` quando a
+  distância média passa do P99. Nos hospitais, os 15 mais parecidos dentro do mesmo bloco (gerais, pequenos ou o
+  próprio grupo). Os vizinhos são do ano-base e servem a todos os anos.
+- **Distrito Federal fora:** território comparável a município, mas governo distrital. Fica fora do ajuste, da
+  padronização e das comparações, com os grupos 300 e 400; os vizinhos que aparecem para ele são só informativos.
+- **Sede que atrai menos:** a sede da região de saúde é o município mais populoso da região (não o que mais interna,
+  para a A não usar produção do SIH). Na tipologia B, a sede com atração abaixo de 1 recebe a marca
+  `sede_atrai_menos`: é sede pela população, mas não é a referência hospitalar da região (ex.: Águas Lindas de Goiás).
+  107 de 439 sedes em 2025. Na A, a coluna é nula.
+- **Tabelas** (releases `tipologias-AAAA`):
+  - `painel_tipologia_municipio` (2016 a 2019 e 2022 a 2025: anos com receita declarada para 95% dos municípios,
+    sem 2020 e 2021): `municipio` × `tipologia` (1 = A, 2 = B), `grupo`, `distancia_centroide`, `grupo_segundo`,
+    `margem`, marcas `fronteira` (margem abaixo do P10: o grupo pode mudar com pouco), `sem_pares_proximos`,
+    `imputado` (variável faltante preenchida pela mediana da região), `sede_regiao`, `atracao`, `sede_atrai_menos`, e
+    a camada 0 ao lado (`porte`, `rural_urbano`, `regic_nivel`, `regiao_saude`, `macrorregiao`, `ied`).
+  - `painel_tipologia_vizinhos` (`tipologias-2025`): `municipio`, `tipologia`, `escopo`, `ordem`, `vizinho`,
+    `distancia`, `mesmo_grupo`, `distancia_media_brasil`, `sem_pares_proximos`.
+  - `painel_tipologia_hospital` (2008 a 2025): `cnes`, `munic`, `tipo_unidade`, `esfera`, `universo`, `grupo`,
+    `grupo_funcional`, `grupo_ano`, `em_transicao`, `distancia_centroide`, `margem`, `aih`, `volume_baixo`, leitos,
+    habilitações, partos, o perfil (% cirúrgico, de alta complexidade, obstétrico, de fora, de UTI), permanência, %
+    de óbito, valor médio e `publico_fora_sus`. Nome e cadastro do hospital: release
+    [cnes-cadastro](../../releases/tag/cnes-cadastro).
+  - `painel_tipologia_hospital_vizinhos` (`tipologias-2025`): `cnes`, `ordem`, `vizinho`, `distancia`,
+    `distancia_media`, `sem_pares_proximos`.
+  - `painel_hospital_comparacao` (2008 a 2025): hospital × `indicador` × `tipo` (1 = grupo, 2 = vizinhos): `valor`
+    ao lado do `p10` ao `p90` dos pares, `n_pares`, `poucos_pares`, `faixa`, `razao_mediana`, `pct_pares_acima`. Só
+    hospitais com 50 AIH ou mais; sem ranking.
+  - No Tabulador SUS, `painel_comparacao_estrato` ganhou as referências 3 e 4 (grupo da A e da B) e 5 e 6 (os 20
+    mais parecidos na A e na B). A cópia do [painel municipal](#painel-municipal-de-cruzamentos--pasta-painel)
+    publicada aqui ainda tem só as referências 1 e 2; as novas entram na próxima publicação do painel.
+- **Códigos** (release `tipologias-auxiliares`): `aux_painel_tipologias`, `aux_painel_tipologia_grupos` (nome e
+  leitura de cada grupo), `aux_painel_tipologia_escopos`, `aux_painel_hospital_*` (grupos, grupos funcionais,
+  universos, esferas, indicadores, tipos de comparação), `aux_painel_rural_urbano`, `aux_painel_regic`,
+  `aux_painel_ied`, `aux_painel_portes`, `aux_estabelecimentos_tipos_unidade` e os municípios.
+- **Indicadores bloqueados** (`aux_painel_tipologia_bloqueios.parquet`, `regra` = `bloqueado` ou `aviso`): o que
+  forma o grupo não é comparado dentro dele. Na A, cobertura de planos e receita corrente por habitante; na B,
+  também leitos SUS por mil e % de internações fora (espelho da atração). Nos hospitais, o perfil que forma o grupo
+  (% cirúrgico, de alta complexidade, obstétrico) não é comparado.
+- **Limitações:**
+  - **Sem grupos naturais:** a silhueta fica em cerca de 0,2; os grupos cortam um contínuo e quem está na fronteira
+    (cerca de 10%) pode mudar com pouco. Use a marca `fronteira` e os vizinhos.
+  - **Dependência da padronização:** a solução é robusta à winsorização e à inicialização, mas muda com a forma de
+    padronizar (ARI de 0,40 a 0,84 contra a amplitude, a robusta ou os postos). O escore z foi escolhido antes da
+    análise, como na ONS.
+  - Sede pela população pode não ser a referência real (regiões metropolitanas, Entorno do DF): veja
+    `sede_atrai_menos`.
+  - Hospitais: leitos do CNES podem estar desatualizados; mortalidade bruta, sem ajuste de risco; um hospital que
+    fecha e reabre com outro CNES quebra a série (a lista de possíveis trocas, para revisão manual, **não é
+    publicada**).
+  - Antes de 2016 não há grupos de municípios; os vizinhos são os do ano-base também nos anos antigos.
+  - Grupos estáveis no bootstrap (Jaccard médio de 0,92 na A, 0,95 na B e 0,82 nos hospitais gerais) e no tempo
+    (cerca de 2% dos municípios mudam de grupo por ano), com concordância só moderada com as classificações oficiais
+    (ARI de 0,08 a 0,24): os grupos não as repetem.
 
 ### Como usar
 
