@@ -337,7 +337,7 @@ for a in idx["arquivos"]:
 > pelo Tabulador SUS com equivalências brasileiras próprias. Lista oficial dos DRG e definições:
 > [Helsedirektoratet, DRG-systemet](https://www.helsedirektoratet.no/tilskudd-og-finansiering/finansiering/innsatsstyrt-finansiering-isf/drg-systemet).
 
-- **Origem dos dados:** AIH do SIH/SUS (arquivos públicos RD e SP do FTP do DATASUS), **2015 a 2025**, todos os
+- **Origem dos dados:** AIH do SIH/SUS (arquivos públicos RD e SP do FTP do DATASUS), **2008 a 2025**, todos os
   anos com a mesma lógica (NordDRG 2026 adaptada) e os mesmos pesos congelados. Cite: Ministério da Saúde, DATASUS, SIH/SUS; lógica adaptada do NordDRG (Helsedirektoratet,
   Noruega); agrupamento e pesos do Tabulador SUS.
 - **Objetivo:** comparar a complexidade dos casos (índice de case-mix, gravidade, grande grupo) entre hospitais,
@@ -366,17 +366,22 @@ for a in idx["arquivos"]:
   própria; algumas adaptações (parto, intoxicações, UTI neonatal, suporte ventilatório) estão marcadas em
   `adaptacao_br`. Resultado experimental, sujeito a revisão.
 - **Anos anteriores a 2024 (ressalvas):** a lógica e os pesos são os mesmos, então o índice mede a mudança do perfil
-  dos casos frente a 2024–2025 (índice de complexidade Brasil, com terapia intensiva: 0,89 em 2015, 0,91 a 0,92 em
-  2016–2019, 1,03 em 2020 e 1,09 em 2021 com a covid-19, 1,01 em 2022–2023, 1,00 em 2024–2025). Mais cirurgias
-  ficam fora do índice nos anos antigos (19% das AIH cirúrgicas em 2015–2016, 15–16% em 2023–2025), sobretudo
+  dos casos frente a 2024–2025 (índice de complexidade Brasil, com terapia intensiva: 0,80 em 2008, 0,85 a 0,88 em
+  2011–2014, 0,89 em 2015, 0,91 a 0,92 em 2016–2019, 1,03 em 2020 e 1,09 em 2021 com a covid-19, 1,01 em
+  2022–2023, 1,00 em 2024–2025). Mais cirurgias ficam fora do índice nos anos antigos (23% das AIH cirúrgicas em
+  2008, 19% em 2014–2016, 15–16% em 2023–2025), sobretudo
   cirurgias múltiplas e de politraumatizado (grupo 04.15 do SIGTAP), que não têm equivalência; códigos do SIGTAP que
   só existem nos anos antigos quase não pesam (0,4% dessas AIH em 2016). A terapia intensiva registrada cresceu (6,2% das
-  AIH em 2015, 9% em 2024), o que pesa no índice com UTI; compare também o índice sem UTI. Os diagnósticos
-  secundários (`diagsec1`…`diagsec9`) existem a partir de 01/2015 e são menos preenchidos nos primeiros anos (18% das
-  AIH em 2015, 22–23% em 2020–2025).
-- **2008 a 2014 não publicados:** até 2014 o SIH tinha um único campo de diagnóstico secundário (`DIAG_SECUN`), que o
-  Tabulador SUS ainda não carrega; sem ele não há complicação por diagnóstico, e o índice cai cerca de 4% de 12/2014
-  para 01/2015 só por isso (quebra de série). Esses anos entram quando o campo for carregado.
+  AIH em 2015, 9% em 2024; 4,3% em 2008), o que pesa no índice com UTI; compare também o índice sem UTI.
+- **Diagnóstico secundário antes e depois de 2015:** até 12/2014 o SIH tinha **um só** campo de diagnóstico
+  secundário (`DIAG_SECUN`); de 01/2015 em diante são nove (`DIAGSEC1`…`DIAGSEC9`). O agrupamento usa os dois (sem
+  repetir o mesmo CID). A proporção de AIH com algum secundário é contínua (11% em 2008, 16% em 2014, 17% em 12/2014 e
+  em 01/2015, 22–23% em 2020–2025), mas a partir de 2015 uma parte das AIH tem mais de um, e a complicação pelo
+  diagnóstico aparece um pouco mais (1,8% das AIH em 2014, 2,7% em 2015). De 12/2014 para 01/2015 o índice sobe
+  cerca de 2% (com UTI, 0,889 → 0,908; sem UTI, 0,962 → 0,979), perto da alta sazonal de janeiro (12/2013 → 01/2014:
+  +1,7%); no ano, 2014 → 2015 sobe 1,8% com UTI e 2,4% sem UTI, contra cerca de 1% ao ano em 2011–2014. Considere
+  uma pequena quebra (perto de 1 ponto percentual) na virada de 2014 para 2015. Antes da carga do `DIAG_SECUN`
+  (versão anterior deste conjunto) a quebra era de cerca de 4%, e 2008–2014 não eram publicados.
 - **Funil de mortalidade** (release `drg-auxiliares`: `drg__funil.parquet`; rótulos das classes em
   `aux_drg_funil.parquet`):
 
