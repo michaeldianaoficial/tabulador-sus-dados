@@ -168,14 +168,22 @@ for a in idx["arquivos"]:
     prefixo da fonte (`sih_*`, `sia_*`, `aps_*`, `leitos_*`, `equipes_*`, `cnes_*`, `sim_*`, `sinasc_*`, `rais_*`,
     `pmm_*`, `prov_*`, `fin_*` receitas, `fns_*` repasses do Fundo Nacional de Saúde por categoria, `emendas_*`,
     `siops_*`, `capag_*` e `cap_*` capacidades estatais, `ans_*`, `ress_*`, `mix_*`, `egestor_*`); colunas `*_real` em
-    R$ constantes (IPCA, `ipca_fator`); `meses_*` (meses com dado no ano), `provisorio` e `provisorio_fontes`. Fluxos
+    R$ de dezembro do último ano fechado (deflator único: média do IPCA do ano, `ipca_fator`); `meses_*` (meses com
+    dado no ano), `provisorio` e `provisorio_fontes` (com a UF cujo SIM ou SINASC só está completo até um mês anterior),
+    `situacao_sim` e `situacao_sinasc` (1 definitivo, 2 preliminar, 3 incompleto) e `sim_subregistro` (óbitos abaixo de
+    60% da mediana dos outros anos com a mediana ≥ 30, ou internações com óbito acima dos óbitos no hospital: possível
+    sub-registro). Desde 26/12/2026: médicos do CNES no padrão (SUS, sem residentes, dezembro) com o ETP e os
+    residentes ao lado, leitos SUS operantes (estabelecimentos com 12 AIH ou mais), internações fora da região e da
+    macrorregião de saúde, óbitos esperados pela idade (SMR), vacinação (pentavalente D1/D3, BCG), vigilância de SRAG
+    (internados, óbitos por covid, hospitais silenciosos) e vínculos da RAIS com declaração centralizada. Fluxos
     (AIH, produção, gasto, receitas) são a soma do ano; estoques (leitos, equipes, beneficiários, médicos), a média dos
     meses com dado. Coluna sem dado no ano = nulo (não zero).
   - `painel_comparacao_estrato` (`painel-AAAA`): município × `indicador` × `tipo_estrato`: `valor`, `numerador`,
     `denominador`, a distribuição dos pares do estrato (`p10`, `p25`, `mediana`, `p75`, `p90`, `n_estrato`),
     `faixa_estrato`, `razao_mediana`, `pct_pares_acima` e `pct_pares_iguais`, a mediana do porte e a nacional.
     **Comparação só dentro do estrato** (porte × quintil de PIB per capita ou de receita corrente por habitante),
-    **sem ranking**.
+    **sem ranking**. `instavel` = menos de 20 eventos esperados (sem faixa nem pares) e `anualizado` = ano incompleto
+    anualizado. Mortalidade infantil padrão: `mortalidade_infantil_eb` (trienal, Bayes empírico pela região de saúde).
   - `painel_mediana_brasil` (`painel-AAAA`): mediana nacional de cada indicador por ano (contexto de calendário).
   - `painel_pmm_naotratados` (`painel-geral`): estudo de evento do Programa Mais Médicos, cada município tratado ×
     municípios do mesmo estrato ainda sem o programa (`v_*` valor, `ref_*` referência, `n_ref_*` pares, `dif_*`).
@@ -205,21 +213,32 @@ for a in idx["arquivos"]:
     1. `alerta_gasto_proprio`: o gasto próprio em saúde por habitante (recursos do próprio município aplicados em
        ações e serviços públicos de saúde, declarados ao SIOPS) ficou **abaixo de 70% da mediana** dos municípios do
        mesmo estrato **em 2 anos seguidos**. O estrato junta municípios do mesmo porte e do mesmo quintil de **receita
-       corrente por habitante** (Siconfi, Tesouro Nacional); estratos pequenos se juntam ao quintil vizinho, e só há
-       alerta em estrato com 10 municípios ou mais. Por isso o primeiro ano com alerta possível é 2014.
+       vinculável por habitante** (impostos e transferências constitucionais, a base do piso da Lei Complementar
+       141/2012 e denominador do indicador 3.2 do SIOPS); estratos pequenos se juntam ao quintil vizinho, e só há
+       alerta em estrato com 10 municípios ou mais. Por isso o primeiro ano com alerta possível é 2014. Comparar o
+       gasto próprio por habitante entre municípios de mesma receita vinculável é, na prática, comparar o percentual
+       aplicado. **Mudança em 26/12/2026:** até então o estrato era a receita corrente bruta, que contém o próprio SUS
+       da União, o Fundeb e as transferências especiais (quem recebia mais da União subia de quintil e era comparado
+       com pares "mais ricos"); em 2024, 924 municípios ficavam abaixo de 70% dos pares num ano pela receita corrente,
+       contra 390 pela receita vinculável.
     2. `abaixo_piso_asps`: o município aplicou em saúde **menos de 15% da receita de impostos e transferências
        constitucionais** no ano (indicador 3.2 do SIOPS; piso da Lei Complementar 141/2012).
-  - **Colunas:** `municipio`, `ano_arquivo`, `receita_corrente_hab`, `quintil_rc`, `estrato_rc`, `n_estrato_rc`
-    (municípios no estrato), `mediana_gasto_proprio_rc` (mediana do estrato, R$ por habitante),
-    `razao_gasto_proprio_rc` (gasto do município ÷ mediana), `alerta_gasto_proprio`, `abaixo_piso_asps`.
-  - **Fontes:** SIOPS (Ministério da Saúde: gasto próprio e percentual aplicado), Siconfi (Tesouro Nacional: receita
-    corrente) e IBGE (população). Todas de acesso público.
+  - **Colunas:** `municipio`, `ano_arquivo`, `porte`, `regiao_saude` (região de saúde, regionalização vigente em
+    2026), `receita_vinculavel_hab` (base do estrato), `receita_corrente_hab` (contexto), `pct_aplicado_asps` (% da
+    receita vinculável aplicado em saúde, indicador 3.2), `quintil_rv`, `estrato_rv`, `n_estrato_rv` (municípios no
+    estrato), `mediana_gasto_proprio_rv` (mediana do estrato, R$ por habitante), `razao_gasto_proprio_rv` (gasto do
+    município ÷ mediana), `anos_seguidos_abaixo` (anos seguidos, até este, abaixo de 70% da mediana),
+    `alerta_gasto_proprio`, `abaixo_piso_asps`.
+  - **Fontes:** SIOPS (Ministério da Saúde: gasto próprio, receita vinculável e percentual aplicado), receitas do
+    painel dos entes (Siconfi e SIOPS: receita corrente, só contexto) e IBGE (população). Todas de acesso público.
   - **Ressalvas:** os valores são os **declarados** pelos municípios; declaração atrasada, retificada ou com erro de
     preenchimento muda o resultado, e um ano ainda aberto (`provisorio` no painel) pode mudar na próxima carga.
     Receitas com erro evidente de declaração vêm corrigidas pelo Tabulador SUS (o valor declarado e o código da
     correção ficam no [painel dos entes](#painel-dos-entes-municípios-e-estados--pasta-entes)). O Distrito Federal
-    fica fora. Contagens por ano: de cerca de 320 a 660 municípios com alerta de gasto próprio (2014–2025) e de 5 a
-    52 abaixo do piso. O Tabulador SUS, no painel, mostra só as contagens.
+    fica fora. Contagens por ano: de 164 a 222 municípios com alerta de gasto próprio (2014–2025; 216 em 2024) e de 5
+    a 53 abaixo do piso. Um alerta isolado num porte pequeno pode ser regressão à média (ano atípico) ou gasto feito
+    por consórcio; leia junto de `anos_seguidos_abaixo` e do `pct_aplicado_asps`. O Tabulador SUS, no painel, mostra só
+    as contagens.
 - **Atenção:** é uma **derivação do Tabulador SUS, não publicação oficial** de nenhum órgão; os indicadores,
   estratos, alertas e estudos de evento são cálculos próprios, para leitura junto do contexto local, não para
   classificar municípios. Anos com `provisorio = true` (ano incompleto, base preliminar) mudam a cada carga; quebras
@@ -302,6 +321,10 @@ for a in idx["arquivos"]:
     = média dos z² (aparados a 10% nas pontas) dos hospitais com 20 ou mais óbitos esperados, por ano e esquema
     (mínimo 1); limites O/E = 1 ± k √(phi ÷ E), k = 1,96 e 3,09. Em 2020–2021 (covid-19) o `phi` é muito maior (31 a
     85, contra 13 a 20 nos outros anos) e os limites ficam bem mais largos.
+- **Funil frente ao grupo** (release `drg-auxiliares`: `drg__funil_grupo.parquet`, desde 26/12/2026; padrão para
+  comparar hospitais): esquema `sem_uti`, O/E do hospital ÷ O/E do seu grupo da tipologia de hospitais no ano
+  (`razao_oe_grupo`), com o O/E absoluto ao lado (`razao_oe`), `phi` do grupo e `classe_grupo` (mesmas classes);
+  abaixo de 20 óbitos esperados no ano, junta 3 anos (`janela` = 3).
 
 ### Tipologias: grupos de comparação de municípios e hospitais — pasta [tipologias](tipologias/)
 
@@ -311,10 +334,10 @@ for a in idx["arquivos"]:
 > escolher com quem comparar. As diferenças dentro do grupo apontam onde vale olhar de perto.
 
 - **Metodologia completa:** documento *Grupos de comparação de municípios e hospitais no SUS (tipologias) —
-  metodologia*, versão 2026.1 (`docs/tipologias_metodologia.md` do [Tabulador SUS](https://github.com/michaeldianaoficial/tabulador-sus)).
+  metodologia*, versão 2026.2 (`docs/tipologias_metodologia.md` do [Tabulador SUS](https://github.com/michaeldianaoficial/tabulador-sus)).
   Como essa versão do código ainda não está no repositório público, a cópia está aqui, em
   [tipologias/METODOLOGIA.md](tipologias/METODOLOGIA.md), com os parâmetros do modelo (centróides, P99 dos vizinhos,
-  margem de fronteira) em [tipologias/modelo_2026.1.json](tipologias/modelo_2026.1.json).
+  margem de fronteira) em [tipologias/modelo_2026.2.json](tipologias/modelo_2026.2.json).
 - **Origem dos dados de entrada:** só fontes de **acesso público**, já tratadas pelo Tabulador SUS: população,
   área, urbanização (Censo 2022), rural-urbano (2017) e REGIC 2018 (IBGE); receitas declaradas ao Siconfi (Tesouro
   Nacional) e IPCA; beneficiários de planos (ANS); leitos, cadastro e habilitações do CNES e internações do SIH/SUS
