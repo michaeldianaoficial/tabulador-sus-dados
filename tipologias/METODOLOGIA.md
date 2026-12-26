@@ -2,13 +2,45 @@
 
 > [!NOTE]
 > Cópia do documento `docs/tipologias_metodologia.md` do [Tabulador SUS](https://github.com/michaeldianaoficial/tabulador-sus),
-> versão 2026.1, publicada junto com os dados (26/12/2026) porque essa versão do código ainda não está no repositório
+> versão 2026.2, publicada junto com os dados (26/12/2026) porque essa versão do código ainda não está no repositório
 > público. Os nomes de módulos e funções citados (`tabsus/...`, `tools/...`) são do código do Tabulador SUS. As
 > tabelas aparecem como `painel.<tabela>` no painel e como `painel_<tabela>` neste repositório. A lista de possíveis
 > trocas de CNES (seção 4.5) é só para revisão manual e **não é publicada** aqui. Os parâmetros do modelo (centróides,
-> P99 dos vizinhos e margem de fronteira) estão em [modelo_2026.1.json](modelo_2026.1.json).
+> P99 dos vizinhos e margem de fronteira) estão em [modelo_2026.2.json](modelo_2026.2.json).
 
-Versão 2026.1 · ano-base 2025 · decisões aprovadas em 25/12/2026 · Tabulador SUS (`tabsus/tipologias.py`, `tabsus/tipologias_modelo.py`, `tools/tipologias_ajustar.py`)
+Versão 2026.2 · ano-base 2025 · decisões aprovadas em 25/12/2026 (2026.1) e 26/12/2026 (2026.2, U-1) · Tabulador SUS (`tabsus/tipologias.py`, `tabsus/tipologias_modelo.py`, `tools/tipologias_ajustar.py`)
+
+## Versão 2026.2 (26/12/2026, decisão U-1 da equipe completa)
+
+Três mudanças numa única versão nova, ajustada de novo no mesmo ano-base (2025), com o mesmo método e os mesmos k:
+
+1. **Partos com 6 códigos** (`tabsus.dimensoes.PARTOS_SIH`: 03.10.01.003-9, 03.10.01.004-7, 03.10.01.005-5,
+   04.11.01.002-6, 04.11.01.003-4, 04.11.01.004-2). A regra anterior (prefixos 0310 e 0411) contava a curetagem
+   pós-abortamento e a sutura de lacerações (04.11.02): 1.861.802 contra 1.687.467 partos (+10,3%). Muda o
+   `h_obstetrico` dos hospitais, a regra dos pequenos hospitais com parto e o `pct_obstetrico`.
+2. **Leito SUS operante na B** (`x_leitos_sus`): leitos SUS (média dos meses do ano) só dos estabelecimentos com 12 AIH
+   ou mais no ano (coluna `leitos_sus_operantes` do painel). Tira os "leitos de papel" (19.767 leitos SUS em CNES sem
+   nenhuma AIH em 2024; em 434 municípios, todos os leitos estavam nessa situação e 65 deles caíam em grupos "com
+   hospital"). O indicador `leitos_sus_mil` do painel também passou a ser o operante (o cadastrado fica em
+   `leitos_sus_cad_mil`).
+3. **Internação, ICSAP, % no privado e fuga bloqueadas na B** (seção 6): a B explica 5 vezes mais a ICSAP que a A
+   (η² de 0,15 contra 0,03), e o leito operante usa a própria produção (circularidade maior). Esses indicadores são
+   comparados na A ou nos vizinhos da A.
+
+Todas as AIH dos cálculos passam pelo filtro único `tabsus.dimensoes.filtro_rd()` (aprovadas, tipo 1, sem longa
+permanência; antes `ident <> 5`).
+
+Resultado do ajuste: a A não muda (mesmos tamanhos: 1.132, 588, 1.464, 1.510, 445, 431). Na B, os centróides ficam
+praticamente iguais (diferença máxima de 0,18 desvio-padrão no `x_leitos_sus`) e os tamanhos passam de 749, 914, 723,
+979, 1.147, 624 e 434 para 770, 917, 755, 942, 1.133, 620 e 433: os nomes continuam valendo. Nos hospitais gerais
+(k = 5), os perfis dos grupos se mantêm (pequeno sem UTI, cirúrgico, obstétrico, alta complexidade, grande), mas os
+tamanhos mudam de 485, 307, 476, 66 e 384 para 578, 276, 307, 70 e 501: o obstétrico fica mais nítido (centróide do
+`h_obstetrico` de 1,09 para 1,60) sem a curetagem e a sutura.
+
+**Comparação de hospitais (U-11):** o padrão passa a ser o O/E de óbito sem terapia intensiva **relativo ao grupo**
+(O/E do hospital ÷ O/E do grupo no ano), no funil de Spiegelhalter com o φ do grupo; abaixo de 20 óbitos esperados no
+ano, junta 3 anos; o O/E absoluto fica ao lado (`drg/funil_grupo.parquet`; dimensão "Mortalidade do estabelecimento
+frente ao grupo" do conjunto de complexidade das internações).
 
 ## Decisões aprovadas (25/12/2026)
 
@@ -67,7 +99,7 @@ Cada ano usa os dados do próprio ano. As variáveis de fluxo usam a média da j
 | Receita corrente por habitante | ln, em R$ constantes, média de 3 anos | Tesouro Nacional (Siconfi) e IPCA | Base fiscal (Lima, 2007; Cruz et al., 2022) |
 | Autonomia tributária | ln(1 + 100 × receita tributária própria ÷ receita corrente) | Siconfi | Dependência de transferências (Cruz et al., 2022) |
 | Distância à sede da região de saúde | ln(1 + km entre os centróides) | Regiões de saúde do Ministério da Saúde e malha do IBGE | Acesso à média complexidade (Oliveira, Travassos e Carvalho, 2004) |
-| **Só na B:** leitos SUS por mil | ln(1 + leitos SUS por mil habitantes), dezembro | CNES | Oferta hospitalar local |
+| **Só na B:** leitos SUS operantes por mil | ln(1 + leitos SUS operantes por mil habitantes): média dos meses, só estabelecimentos com 12 AIH ou mais no ano (versão 2026.2) | CNES e SIH | Oferta hospitalar local que funciona |
 | **Só na B:** atração | ln(AIH por ocorrência ÷ AIH por residência), média de 3 anos, mínimo 0,01 | SIH | Papel do município na rede hospitalar (Oliveira, Travassos e Carvalho, 2004) |
 
 **Sede da região de saúde** é o município mais populoso da região. Não é o que mais interna, para que a tipologia A não use produção do SIH. As duas definições coincidem em 86,5% das regiões. O agrupamento quase não muda: o ARI entre os dois resultados é de 0,94 na A e 0,96 na B. O rótulo correto é "município mais populoso da região de saúde", não "polo assistencial". Há sedes pela população que não são referência hospitalar, como Águas Lindas de Goiás, no Entorno do DF.
@@ -387,7 +419,7 @@ A lista é só um ponto de partida: um mesmo CNES antigo pode aparecer com mais 
 
 Fatos: `painel.tipologia_municipio`, `painel.tipologia_vizinhos`, `painel.tipologia_hospital`, `painel.tipologia_hospital_vizinhos`, `painel.hospital_comparacao`, `painel.hospital_trocas_cnes` (lista para revisão), e os tipos de referência 3 a 6 em `painel.comparacao_estrato`.
 
-Todas as linhas trazem a coluna `versao` (hoje, 2026.1). A assinatura das entradas (painel municipal, população por idade, CNES de dezembro, SIH, e-Gestor, referências, e o conteúdo de `tipologias.py` e `tipologias_modelo.py`) decide quando refazer. Se o ano-base da versão não tiver dados classificáveis, a sincronização falha e avisa, sem refazer nada. Os vizinhos de anos-base antigos são apagados. Os desempates de distância são arredondados a 9 casas e resolvidos pelo código, para o resultado não depender da ordem do cálculo paralelo.
+Todas as linhas trazem a coluna `versao` (hoje, 2026.2). A assinatura das entradas (painel municipal, população por idade, CNES de dezembro, SIH, e-Gestor, referências, e o conteúdo de `tipologias.py` e `tipologias_modelo.py`) decide quando refazer. Se o ano-base da versão não tiver dados classificáveis, a sincronização falha e avisa, sem refazer nada. Os vizinhos de anos-base antigos são apagados. Os desempates de distância são arredondados a 9 casas e resolvidos pelo código, para o resultado não depender da ordem do cálculo paralelo.
 
 **Atualização anual** (decisão de 25/12/2026). Uma vez por ano sai uma nova versão, com novo ano-base, depois do fechamento do SIH do ano: pela regra M+6, a competência de dezembro do ano Y só conta a partir de 1º de junho de Y+1. A sincronização (`painel_municipio.sincronizar` → `tipologias.sincronizar`) confere isso a cada rodada (`tipologias.ano_base_pendente`): quando o ano seguinte ao ano-base já fechou e é classificável (receita declarada para 95% dos municípios e SIH carregado), registra um aviso no painel (menu ⋯ › Avisos) com o comando do ajuste. Até o ajuste, os grupos seguem na versão em vigor, aplicada a todos os anos. Passos da nova versão:
 1. `python -I tools/tipologias_ajustar.py --versao AAAA.N --ano-base Y --ka 6 --kb 7 --kh 5` (precisa de numpy e scikit-learn; grava `tabsus/tipologias_modelo.py`);
@@ -403,7 +435,7 @@ Tabela `sih_aux.painel_tipologia_bloqueios`. **Bloqueado:** o indicador não é 
 | Tipologia | Bloqueados | Com aviso de leitura |
 |---|---|---|
 | A | cobertura de planos; receita corrente por habitante | gasto próprio por habitante (total e por SUS-dependente); despesa com saúde por habitante; % aplicado em saúde; dependência de transferências; internações e leitos por SUS-dependente; % de internações fora; ressarcimento; mortalidade geral |
-| B | os da A, mais leitos SUS por mil (total e por SUS-dependente) e % de internações fora (espelho da atração) | os da A, mais internações por mil, internações sensíveis à APS, % de internações no privado e médicos por mil |
+| B | os da A, mais leitos SUS por mil (total e por SUS-dependente), % de internações fora (do município, da região e da macrorregião: espelho da atração) e, desde a versão 2026.2, internações por mil (total e por SUS-dependente), internações sensíveis à APS (taxa e %) e % de internações no privado | os da A, mais médicos por mil, equipes da APS por 10 mil e custeio federal da APS por habitante (efeito da regra de financiamento) |
 
 Se o painel ganhar indicadores de internações por ocorrência ou de produção hospitalar, eles entram no bloqueio da B.
 
