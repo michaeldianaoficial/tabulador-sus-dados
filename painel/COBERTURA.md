@@ -21,16 +21,16 @@
 | `painel_comparacao_estrato` | 2013 | 1 | 316.520 | 6,9 MB |
 | `painel_comparacao_estrato` | 2014 | 1 | 327.148 | 7,5 MB |
 | `painel_comparacao_estrato` | 2015 | 1 | 327.562 | 7,4 MB |
-| `painel_comparacao_estrato` | 2016 | 1 | 362.044 | 8,2 MB |
-| `painel_comparacao_estrato` | 2017 | 1 | 363.008 | 8,1 MB |
-| `painel_comparacao_estrato` | 2018 | 1 | 363.206 | 8,1 MB |
-| `painel_comparacao_estrato` | 2019 | 1 | 363.088 | 8,1 MB |
+| `painel_comparacao_estrato` | 2016 | 1 | 1.008.851 | 29,6 MB |
+| `painel_comparacao_estrato` | 2017 | 1 | 1.011.256 | 29,6 MB |
+| `painel_comparacao_estrato` | 2018 | 1 | 1.011.664 | 29,5 MB |
+| `painel_comparacao_estrato` | 2019 | 1 | 1.011.284 | 29,6 MB |
 | `painel_comparacao_estrato` | 2020 | 1 | 362.356 | 8,1 MB |
 | `painel_comparacao_estrato` | 2021 | 1 | 363.056 | 8,0 MB |
-| `painel_comparacao_estrato` | 2022 | 1 | 363.230 | 8,1 MB |
-| `painel_comparacao_estrato` | 2023 | 1 | 363.110 | 8,0 MB |
-| `painel_comparacao_estrato` | 2024 | 1 | 395.920 | 8,7 MB |
-| `painel_comparacao_estrato` | 2025 | 1 | 396.388 | 8,6 MB |
+| `painel_comparacao_estrato` | 2022 | 1 | 1.011.712 | 29,5 MB |
+| `painel_comparacao_estrato` | 2023 | 1 | 1.011.360 | 29,1 MB |
+| `painel_comparacao_estrato` | 2024 | 1 | 1.109.791 | 31,4 MB |
+| `painel_comparacao_estrato` | 2025 | 1 | 1.111.184 | 31,2 MB |
 | `painel_comparacao_estrato` | 2026 | 1 | 302.930 | 6,1 MB |
 | `painel_cuba_mes` | geral | 1 | 173.423 | 1,6 MB |
 | `painel_mediana_brasil` | 2000 | 1 | 7 | 0,0 MB |
@@ -89,4 +89,4 @@
 | `painel_municipio_ano` | 2026 | 1 | 5.571 | 1,5 MB |
 | `painel_pmm_naotratados` | geral | 1 | 130.572 | 13,1 MB |
 
-Total: 84 arquivos, 7.339.403 linhas, 200,8 MB. Auxiliares (tabelas de códigos): 9 arquivos no release `painel-auxiliares`.
+Total: 84 arquivos, 12.656.511 linhas, 374,3 MB. Auxiliares (tabelas de códigos): 22 arquivos no release `painel-auxiliares`.
