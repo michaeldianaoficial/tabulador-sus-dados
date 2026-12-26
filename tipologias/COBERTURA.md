@@ -51,4 +51,4 @@
 | `painel_tipologia_municipio` | 2025 | 1 | 11.142 | 0,2 MB |
 | `painel_tipologia_vizinhos` | 2025 | 1 | 665.304 | 5,6 MB |
 
-Total: 46 arquivos, 1.888.666 linhas, 38,1 MB. Auxiliares (tabelas de códigos): 17 arquivos no release `tipologias-auxiliares`.
+Total: 46 arquivos, 1.888.666 linhas, 38,1 MB. Auxiliares (tabelas de códigos): 18 arquivos no release `tipologias-auxiliares`.
