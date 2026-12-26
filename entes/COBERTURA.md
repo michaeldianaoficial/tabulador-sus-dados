@@ -23,9 +23,9 @@
 | `entes_municipio_ano` | 2016 | 5 | 394.600 | 2,0 MB |
 | `entes_municipio_ano` | 2017 | 7 | 525.861 | 2,5 MB |
 | `entes_municipio_ano` | 2018 | 7 | 612.041 | 2,8 MB |
-| `entes_municipio_ano` | 2019 | 7 | 551.107 | 2,7 MB |
+| `entes_municipio_ano` | 2019 | 7 | 551.140 | 2,7 MB |
 | `entes_municipio_ano` | 2020 | 6 | 522.657 | 2,6 MB |
-| `entes_municipio_ano` | 2021 | 7 | 606.195 | 2,8 MB |
+| `entes_municipio_ano` | 2021 | 7 | 606.213 | 2,8 MB |
 | `entes_municipio_ano` | 2022 | 6 | 492.939 | 2,5 MB |
 | `entes_municipio_ano` | 2023 | 7 | 551.985 | 2,8 MB |
 | `entes_municipio_ano` | 2024 | 6 | 557.271 | 2,8 MB |
@@ -44,16 +44,16 @@
 | `entes_municipio_mes` | 2010 | 1 | 223.016 | 0,5 MB |
 | `entes_municipio_mes` | 2011 | 1 | 223.176 | 0,5 MB |
 | `entes_municipio_mes` | 2012 | 1 | 223.276 | 0,5 MB |
-| `entes_municipio_mes` | 2013 | 3 | 736.973 | 2,0 MB |
+| `entes_municipio_mes` | 2013 | 3 | 736.940 | 2,0 MB |
 | `entes_municipio_mes` | 2014 | 3 | 1.148.722 | 2,3 MB |
-| `entes_municipio_mes` | 2015 | 3 | 1.255.703 | 2,3 MB |
+| `entes_municipio_mes` | 2015 | 3 | 1.255.688 | 2,3 MB |
 | `entes_municipio_mes` | 2016 | 3 | 1.269.114 | 2,4 MB |
 | `entes_municipio_mes` | 2017 | 3 | 1.276.726 | 2,4 MB |
 | `entes_municipio_mes` | 2018 | 3 | 1.335.977 | 2,6 MB |
-| `entes_municipio_mes` | 2019 | 3 | 1.315.355 | 2,4 MB |
+| `entes_municipio_mes` | 2019 | 3 | 1.315.585 | 2,4 MB |
 | `entes_municipio_mes` | 2020 | 3 | 1.388.864 | 2,7 MB |
-| `entes_municipio_mes` | 2021 | 3 | 1.355.339 | 2,7 MB |
-| `entes_municipio_mes` | 2022 | 3 | 1.375.891 | 2,8 MB |
+| `entes_municipio_mes` | 2021 | 3 | 1.355.459 | 2,7 MB |
+| `entes_municipio_mes` | 2022 | 3 | 1.375.875 | 2,7 MB |
 | `entes_municipio_mes` | 2023 | 3 | 1.378.289 | 2,8 MB |
 | `entes_municipio_mes` | 2024 | 4 | 1.754.815 | 3,1 MB |
 | `entes_municipio_mes` | 2025 | 4 | 3.868.421 | 3,5 MB |
@@ -79,4 +79,4 @@
 | `entes_uf_ano` | 2025 | 3 | 1.152 | 0,0 MB |
 | `entes_uf_ano` | 2026 | 1 | 270 | 0,0 MB |
 
-Total: 205 arquivos, 34.047.019 linhas, 80,9 MB. Auxiliares (tabelas de códigos): 4 arquivos no release `entes-auxiliares`.
+Total: 205 arquivos, 34.047.356 linhas, 80,8 MB. Auxiliares (tabelas de códigos): 4 arquivos no release `entes-auxiliares`.

@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "entes",
  "titulo": "Painel dos entes (municípios e Estados)",
- "gerado_em": "2026-12-26T07:58:01-03:00",
+ "gerado_em": "2026-12-26T10:14:38-03:00",
  "fonte": {
   "acesso": "público",
   "orgao": "vários (ver a coluna fonte de entes_variaveis)",
@@ -300,8 +300,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2013/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_ano_2013_fns.parquet",
-   "tamanho": 342859,
-   "sha256": "7554530c77c7d2e9f7ecb26c176594dee957e4b0ac8a7c4ed37fe8728ea34dd1",
+   "tamanho": 342723,
+   "sha256": "33feb5e29005a0193426bdbdd35defa9c1588ce5f5ba7edb07bb45615f319cba",
    "linhas": 87127
   },
   {
@@ -330,8 +330,8 @@
    "chave": "siconfi_dca",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2013/siconfi_dca.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_ano_2013_siconfi_dca.parquet",
-   "tamanho": 875702,
-   "sha256": "f3a3cda341c2e4c5a7a9a77ec941607adfeab8b7ae0317c34d4384c88df4d836",
+   "tamanho": 875719,
+   "sha256": "e0bfa8a4ff302e07f7a0d5ee483d84f7b89e5f26f770445db03adf19d5c01e9c",
    "linhas": 87565
   },
   {
@@ -360,8 +360,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2014/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_ano_2014_fns.parquet",
-   "tamanho": 343402,
-   "sha256": "eb69d3242f2a73481bfb958f1b2ede5178eca77988a9a02df609e48b8e7c9bfb",
+   "tamanho": 342865,
+   "sha256": "5d62f078280aebc61c99727ecadc65196a661989f222afea9761ffb1e48784a8",
    "linhas": 86300
   },
   {
@@ -390,8 +390,8 @@
    "chave": "siconfi_dca",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2014/siconfi_dca.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_ano_2014_siconfi_dca.parquet",
-   "tamanho": 888077,
-   "sha256": "e4dd62add95513c261c128274105025081de37f102bfc4850a1fb02f682413a7",
+   "tamanho": 888086,
+   "sha256": "52c537e4acc79960829323b8fa47434eb8c2603255684ae9ac580dd8aca563a5",
    "linhas": 87889
   },
   {
@@ -420,8 +420,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2015/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_ano_2015_fns.parquet",
-   "tamanho": 350537,
-   "sha256": "dd03b35b94962b3b7c24b6fa9dca8584168abc8a9e05e7daa3061d1249935303",
+   "tamanho": 350344,
+   "sha256": "122223bb88c51fdf72f75a70d41649cf99f168fce736227f335cf3776c568b13",
    "linhas": 86858
   },
   {
@@ -451,7 +451,7 @@
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2015/siconfi_dca.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_ano_2015_siconfi_dca.parquet",
    "tamanho": 1147350,
-   "sha256": "7f12e1c18aa50f8ed920253bd3cd649ff2bfe9e23b3cc733574e73f8c3afc60d",
+   "sha256": "b72a455b11eb6885535fa99dda57bd6cf8cbc4cb80052c1775774b9eb102bdf4",
    "linhas": 113943
   },
   {
@@ -480,8 +480,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2016/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_municipio_ano_2016_fns.parquet",
-   "tamanho": 374506,
-   "sha256": "60a82d20861896f16b3c39558ebd50416fbb00511bc6359d0d39525daf4a6daa",
+   "tamanho": 374695,
+   "sha256": "11ba52720416359cf96069fc15a02f723999be20dd711127c35b3328c3247565",
    "linhas": 85571
   },
   {
@@ -500,8 +500,8 @@
    "chave": "siconfi_dca",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2016/siconfi_dca.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_municipio_ano_2016_siconfi_dca.parquet",
-   "tamanho": 1145892,
-   "sha256": "31eccdc6af186098cc1bc0f095bb3e660209d2789b49662846faaf98b1c09060",
+   "tamanho": 1145893,
+   "sha256": "4f199f27ab6ca530ca1906455994d27b56c344d851f83f6ca8fa6644f5c471b9",
    "linhas": 114028
   },
   {
@@ -540,8 +540,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2017/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_ano_2017_fns.parquet",
-   "tamanho": 388325,
-   "sha256": "c4757e592c3722492e5f3640acf881be3d6746b28f03d78709db1ef4452af2b0",
+   "tamanho": 386627,
+   "sha256": "527be9191783ad3e1d9c785ac6cc0bffcfc6f3cb5bdc91165952ddd128272415",
    "linhas": 86435
   },
   {
@@ -571,7 +571,7 @@
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2017/siconfi_dca.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_ano_2017_siconfi_dca.parquet",
    "tamanho": 1181528,
-   "sha256": "b2c1762730b0fe0dcd0f6a1a65bfe5b633aecf5cb1d6f9d47aeedf2e57104104",
+   "sha256": "d15511d83944d854294e6f0f66d4f5858a73416b30e69e71e992ac5e83e7ce00",
    "linhas": 116431
   },
   {
@@ -610,8 +610,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2018/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_ano_2018_fns.parquet",
-   "tamanho": 456099,
-   "sha256": "215f173ee7580a825cce8f5d32c083b632f8b7f167494cd122e6182d98e94ab9",
+   "tamanho": 457371,
+   "sha256": "b33f8007ff36c9854fc989aa418bd15291b377f33eb6651b5ca8bf56610cd7f8",
    "linhas": 99681
   },
   {
@@ -680,9 +680,9 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2019/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_ano_2019_fns.parquet",
-   "tamanho": 417109,
-   "sha256": "6a57695b18ff50ff5ad2b2750dc25cfbd7b2d73ad67085fc43234959595472f9",
-   "linhas": 87510
+   "tamanho": 417844,
+   "sha256": "be6c0b7d28e3f90a2c354a72b52a0290a9a19af749d6d1a52db276838d64ce51",
+   "linhas": 87543
   },
   {
    "tabela": "entes_municipio_ano",
@@ -710,8 +710,8 @@
    "chave": "siops_receitas",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2019/siops_receitas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_ano_2019_siops_receitas.parquet",
-   "tamanho": 1219269,
-   "sha256": "294057a80df6ee1c3cbe02449b57e8b295ece0bb04a744154962c9dd5b59ee61",
+   "tamanho": 1219270,
+   "sha256": "eb741816303ae51a6b1473ca8ac9d1411b8242f53fd18ee54948b9b4feb9dc35",
    "linhas": 116922
   },
   {
@@ -750,8 +750,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2020/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_municipio_ano_2020_fns.parquet",
-   "tamanho": 480095,
-   "sha256": "d2e41f9cfd68f47201d5a8a95f13840fab970191ad97e12b31a53615cf34f473",
+   "tamanho": 481316,
+   "sha256": "faa454acf965244595af081e15b4504fdaf8a3f26f89e8893ee670e20df3895e",
    "linhas": 99046
   },
   {
@@ -810,9 +810,9 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2021/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_ano_2021_fns.parquet",
-   "tamanho": 453320,
-   "sha256": "8a3da675cc6b8e6da251cb4b9b57a7d543ed8d1b659310aa0240a949595b55de",
-   "linhas": 93723
+   "tamanho": 453426,
+   "sha256": "83a8a5916124aaf461c0f6b7b0c1782024b638a00f7909b14520f6c721a2230c",
+   "linhas": 93741
   },
   {
    "tabela": "entes_municipio_ano",
@@ -841,7 +841,7 @@
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2021/siops_receitas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_ano_2021_siops_receitas.parquet",
    "tamanho": 1287178,
-   "sha256": "b564f3c333aef0be840d0e97074919f5a70e4b5ab2725a39cd7c81fb6b55c57c",
+   "sha256": "a07e3cadf20e16a5b4ff757fa5f460365eb65946b932a82e785764f828197cc9",
    "linhas": 122490
   },
   {
@@ -880,8 +880,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2022/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_ano_2022_fns.parquet",
-   "tamanho": 466031,
-   "sha256": "026bf1c78705225cec31d93cc46326f20497eefcf3dbd03b7a795546e1d26de0",
+   "tamanho": 464522,
+   "sha256": "734b001604ce4238523467ce7032ece683ac70c940442cda31966cb0c37311bf",
    "linhas": 96342
   },
   {
@@ -900,8 +900,8 @@
    "chave": "siops_receitas",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2022/siops_receitas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_ano_2022_siops_receitas.parquet",
-   "tamanho": 1303429,
-   "sha256": "f96191a327feb2fd116a36500693d086656760e9135134e53b907fb5dad579a0",
+   "tamanho": 1303433,
+   "sha256": "18087dbbfe3f0f2b9fd48cd1dadbc5ff440d064ae6cf1e95d404e5d3b81f5f1e",
    "linhas": 122469
   },
   {
@@ -940,8 +940,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2023/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_ano_2023_fns.parquet",
-   "tamanho": 471039,
-   "sha256": "8c52b80789aa8b9cdd7b07e24f6c24615dd58814414bfceb382ce4e0649154dc",
+   "tamanho": 470662,
+   "sha256": "8a5f44810ab2c1070a21aa98b9c4a1a233e5982763cf96613f6340e6bbd79bb8",
    "linhas": 99890
   },
   {
@@ -1010,8 +1010,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2024/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_ano_2024_fns.parquet",
-   "tamanho": 503352,
-   "sha256": "cbf9ff85c54b1f060f7efe62569535bc8363ab9214379bfa60871e9f405dd961",
+   "tamanho": 503392,
+   "sha256": "6dad0e9ae64880cb18b10f3c772ac5c514a26a0f74e6dc83df2cd2dbc9f04c36",
    "linhas": 100007
   },
   {
@@ -1070,8 +1070,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2025/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_ano_2025_fns.parquet",
-   "tamanho": 489078,
-   "sha256": "86d8915855c39ba6b75554f3a14565613ebd985381f0efee2a2d417645cb76cc",
+   "tamanho": 489229,
+   "sha256": "395cd28f341f017bc8a1110796c6d3c110552cf4b64ca15ee5aba05434bd29b8",
    "linhas": 98908
   },
   {
@@ -1090,8 +1090,8 @@
    "chave": "siops_receitas",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2025/siops_receitas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_ano_2025_siops_receitas.parquet",
-   "tamanho": 1322668,
-   "sha256": "d013a93d5ca7ff495d8d54c60d741b90c6b9c300cf38281bd1b19f308c35596a",
+   "tamanho": 1322666,
+   "sha256": "cf4fb65993e41f422a8813b8288f730a9c1810298d76a84dc644cca95aba6785",
    "linhas": 122518
   },
   {
@@ -1130,8 +1130,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2026/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_municipio_ano_2026_fns.parquet",
-   "tamanho": 481933,
-   "sha256": "3d73719b1debebfdc7b3f1bf31f3f70eaeab1b8c2788bc0c7ed02c98b4503b37",
+   "tamanho": 481611,
+   "sha256": "35e86a87443231a7b58fb82d1240ca94e0882e25a8688f475f538ac90cb3e603",
    "linhas": 97639
   },
   {
@@ -1280,9 +1280,9 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2013/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_mes_2013_fns.parquet",
-   "tamanho": 1534625,
-   "sha256": "da2555e6f740097a922166bd8caa76f598d41cc3117d6096d1af42daa50bd0f5",
-   "linhas": 460295
+   "tamanho": 1533090,
+   "sha256": "f9bf4a77fb81bbb901f0713b2f2b130691cb35b05d5a080a615b79be84618664",
+   "linhas": 460262
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1310,8 +1310,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2014/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_mes_2014_fns.parquet",
-   "tamanho": 1747263,
-   "sha256": "e880a5c4a078f579b9a766af11ef9affaa01559ae4b627b6462276479f029eeb",
+   "tamanho": 1730322,
+   "sha256": "efe7d9c8318d1dd5d702c5ec42a45b76e427e7d65a1ac96776a90451021e458f",
    "linhas": 497636
   },
   {
@@ -1340,9 +1340,9 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2015/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_mes_2015_fns.parquet",
-   "tamanho": 1800700,
-   "sha256": "4f074372e98099ff654e996bfd61e47af7f09d1aabae3a3e64e8fe1edd5923db",
-   "linhas": 497537
+   "tamanho": 1794369,
+   "sha256": "f9487bb22a3eb0266339e3325d94ae77258e992b4171dcd6eb007dd43250b0f1",
+   "linhas": 497522
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1370,8 +1370,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2016/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_municipio_mes_2016_fns.parquet",
-   "tamanho": 1907222,
-   "sha256": "9cd7b3220b101091052cc6c8082d4d5514cbe41bf7007e98b8d900a42c119c1f",
+   "tamanho": 1896011,
+   "sha256": "8143a40119d6b4cfc80e62cf4a75c0de96fd9fff1b07f2e50f61da31449857d8",
    "linhas": 510948
   },
   {
@@ -1400,8 +1400,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2017/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_mes_2017_fns.parquet",
-   "tamanho": 1905146,
-   "sha256": "ee1b20c222d294766f9c7962f6e42aaea1fb08e4c6e55da8a7b883de3c6bd129",
+   "tamanho": 1878411,
+   "sha256": "258dc02f15cd574f85d2f376b6a36aeed1214dec72d70c83d71bdae2938bcdf0",
    "linhas": 518570
   },
   {
@@ -1430,8 +1430,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2018/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_mes_2018_fns.parquet",
-   "tamanho": 2106258,
-   "sha256": "7e78c6092ac9bce79c34db01525f98317204211acb379baa67604f7366b0f751",
+   "tamanho": 2100494,
+   "sha256": "53c4fe9364e12f60281cdd4020a210afcd20d0e0dd85f2f64e4f6fed7ed6404c",
    "linhas": 577801
   },
   {
@@ -1460,9 +1460,9 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2019/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_mes_2019_fns.parquet",
-   "tamanho": 1891665,
-   "sha256": "2c0ee9bc8b102c5564af08040e5eda7aa196b82884f0ac3ba20df130063c0e83",
-   "linhas": 556959
+   "tamanho": 1885025,
+   "sha256": "dbe8bd0e00ef95adda01a35b316bc6d9923b238af103b7f33d6ccfd9c147f1f8",
+   "linhas": 557189
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1490,8 +1490,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2020/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_municipio_mes_2020_fns.parquet",
-   "tamanho": 2203838,
-   "sha256": "3dbf4f615aaa91538f2f519dd71fba5f2a8ed75831b715323ddb8d9808b38fb3",
+   "tamanho": 2201727,
+   "sha256": "5311604500ce12605458909a82959c42cef0d34a7824f5b806e5963503e9eff8",
    "linhas": 630428
   },
   {
@@ -1520,9 +1520,9 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2021/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_mes_2021_fns.parquet",
-   "tamanho": 2157534,
-   "sha256": "a0cf06c7d79ae1d9244954eb21531e73f05d6e06f91834e6a40797b3b893e581",
-   "linhas": 596874
+   "tamanho": 2154389,
+   "sha256": "ac50e0f6d4370d62851b80cc1ff0acb21d814b6d2af50309b599e8609ecae481",
+   "linhas": 596994
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1550,9 +1550,9 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2022/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_mes_2022_fns.parquet",
-   "tamanho": 2254129,
-   "sha256": "94c362d46cf52fdfa6012af15ee4801a05408a86c18458b7b9bc2e4fcfcf577f",
-   "linhas": 617399
+   "tamanho": 2232916,
+   "sha256": "6d59b1b1af897be415cf6ce74059a8009f98e2c5327a592ff0bcbf05a99e8cd3",
+   "linhas": 617383
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1580,8 +1580,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2023/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_mes_2023_fns.parquet",
-   "tamanho": 2321005,
-   "sha256": "aa09cc243de6de556ad06eee0aec6817a756d516152d30d242704a7f01abb7c1",
+   "tamanho": 2311977,
+   "sha256": "1b10211b9f4d2c2fae4240afa60875b79f656e2099e47890d4cafa6a109b5e9a",
    "linhas": 619797
   },
   {
@@ -1610,8 +1610,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2024/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_mes_2024_fns.parquet",
-   "tamanho": 2533753,
-   "sha256": "4d5195117d4429bc1ebcce159da7069a5a4e98f83ac19699c5a89694d68b18db",
+   "tamanho": 2529463,
+   "sha256": "e81d198b730091c9206294122803e2f8d43eb4199aeede3e35dde20fb74e5705",
    "linhas": 678908
   },
   {
@@ -1650,8 +1650,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2025/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_mes_2025_fns.parquet",
-   "tamanho": 2629609,
-   "sha256": "059b5eaaf04585935f1466cd69378f85c31240849435ca5c47a6b87973a674da",
+   "tamanho": 2624105,
+   "sha256": "5a6bcfc763da586a249d08260b1fcda09d424973c21f4d902c8431658752214e",
    "linhas": 682696
   },
   {
@@ -1690,8 +1690,8 @@
    "chave": "fns",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2026/fns.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_municipio_mes_2026_fns.parquet",
-   "tamanho": 2499025,
-   "sha256": "4ad516ffd4c54cc7300fb4afeb001dd08e0f80df8054d9fefd390fcac9e7f526",
+   "tamanho": 2488392,
+   "sha256": "29ec7ea405892fc0b68db5462bdd5d25625feb2c8ac33aea53f75610371be642",
    "linhas": 673946
   },
   {
