@@ -337,8 +337,8 @@ for a in idx["arquivos"]:
 > pelo Tabulador SUS com equivalências brasileiras próprias. Lista oficial dos DRG e definições:
 > [Helsedirektoratet, DRG-systemet](https://www.helsedirektoratet.no/tilskudd-og-finansiering/finansiering/innsatsstyrt-finansiering-isf/drg-systemet).
 
-- **Origem dos dados:** AIH do SIH/SUS (arquivos públicos RD e SP do FTP do DATASUS), **2024 e 2025** (anos
-  disponíveis). Cite: Ministério da Saúde, DATASUS, SIH/SUS; lógica adaptada do NordDRG (Helsedirektoratet,
+- **Origem dos dados:** AIH do SIH/SUS (arquivos públicos RD e SP do FTP do DATASUS), **2015 a 2025**, todos os
+  anos com a mesma lógica (NordDRG 2026 adaptada) e os mesmos pesos congelados. Cite: Ministério da Saúde, DATASUS, SIH/SUS; lógica adaptada do NordDRG (Helsedirektoratet,
   Noruega); agrupamento e pesos do Tabulador SUS.
 - **Objetivo:** comparar a complexidade dos casos (índice de case-mix, gravidade, grande grupo) entre hospitais,
   municípios e regiões; não serve para pagar nem para comparar valores.
@@ -365,6 +365,39 @@ for a in idx["arquivos"]:
   diagnóstico inventado); a CID-10 brasileira foi convertida para a norueguesa por uma tabela de equivalência
   própria; algumas adaptações (parto, intoxicações, UTI neonatal, suporte ventilatório) estão marcadas em
   `adaptacao_br`. Resultado experimental, sujeito a revisão.
+- **Anos anteriores a 2024 (ressalvas):** a lógica e os pesos são os mesmos, então o índice mede a mudança do perfil
+  dos casos frente a 2024–2025 (índice de complexidade Brasil, com terapia intensiva: 0,89 em 2015, 0,91 a 0,92 em
+  2016–2019, 1,03 em 2020 e 1,09 em 2021 com a covid-19, 1,01 em 2022–2023, 1,00 em 2024–2025). Mais cirurgias
+  ficam fora do índice nos anos antigos (19% das AIH cirúrgicas em 2015–2016, 15–16% em 2023–2025), sobretudo
+  cirurgias múltiplas e de politraumatizado (grupo 04.15 do SIGTAP), que não têm equivalência; códigos do SIGTAP que
+  só existem nos anos antigos quase não pesam (0,4% dessas AIH em 2016). A terapia intensiva registrada cresceu (6,2% das
+  AIH em 2015, 9% em 2024), o que pesa no índice com UTI; compare também o índice sem UTI. Os diagnósticos
+  secundários (`diagsec1`…`diagsec9`) existem a partir de 01/2015 e são menos preenchidos nos primeiros anos (18% das
+  AIH em 2015, 22–23% em 2020–2025).
+- **2008 a 2014 não publicados:** até 2014 o SIH tinha um único campo de diagnóstico secundário (`DIAG_SECUN`), que o
+  Tabulador SUS ainda não carrega; sem ele não há complicação por diagnóstico, e o índice cai cerca de 4% de 12/2014
+  para 01/2015 só por isso (quebra de série). Esses anos entram quando o campo for carregado.
+- **Funil de mortalidade** (release `drg-auxiliares`: `drg__funil.parquet`; rótulos das classes em
+  `aux_drg_funil.parquet`):
+
+  > [!WARNING]
+  > **Experimental.** O funil **não é ranking** nem medida de qualidade isolada: compara os óbitos de cada hospital
+  > com os esperados para o perfil dos seus casos, e o que sai dos limites é um sinal para olhar de perto (pode ser
+  > perfil de casos que o DRG não capta, transferências, registro, cuidados de fim de vida, epidemia...). Como todo
+  > este conjunto, usa uma adaptação experimental baseada na lógica NordDRG, não o NordDRG oficial.
+
+  - Uma linha por estabelecimento (`cnes`) × ano (`ano_arquivo`) × `esquema` (`com_uti`: nível de gravidade
+    contando a terapia intensiva; `sem_uti`: sem contar, porque a UTI também reflete a oferta de leitos).
+  - `obitos` (observados) e `obitos_esperados` (soma, AIH a AIH, da taxa nacional de óbito do DRG × nível de
+    gravidade × faixa etária, dos pesos "Brasil 2024–2025 v1").
+  - **Fora da conta:** os DRG definidos pelo tipo de alta (óbito ou transferência), em que observado = esperado por
+    construção, e as AIH fora do índice.
+  - **Mínimo de 20 óbitos esperados no ano:** abaixo disso, `classe` = 0 (sem comparação).
+  - `classe`: 1 e 2 abaixo do esperado, 3 dentro, 4 e 5 acima, com limites de **99,8%** e **95%** ajustados para a
+    **superdispersão** (Spiegelhalter, *Statistics in Medicine* 2005;24:1185-1202): z = (O − E) ÷ √E; fator `phi`
+    = média dos z² (aparados a 10% nas pontas) dos hospitais com 20 ou mais óbitos esperados, por ano e esquema
+    (mínimo 1); limites O/E = 1 ± k √(phi ÷ E), k = 1,96 e 3,09. Em 2020–2021 (covid-19) o `phi` é muito maior (31 a
+    85, contra 13 a 20 nos outros anos) e os limites ficam bem mais largos.
 
 ### Como usar
 

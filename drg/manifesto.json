@@ -2,11 +2,11 @@
  "formato": 1,
  "conjunto": "drg",
  "titulo": "DRG experimental das internações do SUS",
- "gerado_em": "2026-12-25T16:58:49-03:00",
+ "gerado_em": "2026-12-25T22:10:10-03:00",
  "fonte": {
   "acesso": "público (internações) e tradução própria",
   "orgao": "Ministério da Saúde, DATASUS (SIH/SUS); lógica adaptada do NordDRG (Helsedirektoratet, Noruega)",
-  "descricao": "Adaptação experimental baseada na lógica NordDRG da Noruega (Helsedirektoratet), aplicada às AIH do SIH/SUS (FTP público do DATASUS), 2024 e 2025. Não é o NordDRG oficial. Pesos brasileiros (SIH 2024–2025, versão v1) e nomes dos DRG traduzidos para o português pelo Tabulador SUS.",
+  "descricao": "Adaptação experimental baseada na lógica NordDRG da Noruega (Helsedirektoratet), aplicada às AIH do SIH/SUS (FTP público do DATASUS), 2015 a 2025 (mesma lógica em todos os anos). Não é o NordDRG oficial. Pesos brasileiros congelados (SIH 2024–2025, versão v1) e nomes dos DRG traduzidos para o português pelo Tabulador SUS. Funil de mortalidade por estabelecimento e ano: experimental, não é ranking nem medida isolada de qualidade.",
   "lista_oficial": "https://www.helsedirektoratet.no/tilskudd-og-finansiering/finansiering/innsatsstyrt-finansiering-isf/drg-systemet",
   "ftp": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIHSUS/",
   "privacidade": "Sem número da AIH, nome, CNS, CPF nem datas (só a competência).",
@@ -57,6 +57,2436 @@
   }
  },
  "arquivos": [
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "AC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/AC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_AC.parquet",
+   "tamanho": 508194,
+   "sha256": "d1868ed780f8e6d3c0d213b6ec80ad37494d1c80f11f52ddc6fbe1aecf18b344",
+   "linhas": 49199
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "AL",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/AL.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_AL.parquet",
+   "tamanho": 1665719,
+   "sha256": "59406efb0129a4645b6c41cec781aced77fb73bcb5a37e2869c8c6ba010c8cc0",
+   "linhas": 166343
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "AM",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/AM.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_AM.parquet",
+   "tamanho": 1556036,
+   "sha256": "095822e0ac2a2ef8cc0e8a39935494721f81d6842890727d1fb5aede4d56b09b",
+   "linhas": 168896
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "AP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/AP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_AP.parquet",
+   "tamanho": 298154,
+   "sha256": "7fb1cdda35586525ce0baf441b3df0879ddc09dd372e5d8a271c9df5380555b4",
+   "linhas": 34652
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "BA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/BA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_BA.parquet",
+   "tamanho": 8561003,
+   "sha256": "95812c6dc0ed2b9f6e77134c8f5972b1fcfcd09e11db99d7a6cea1211649d60f",
+   "linhas": 830377
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "CE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/CE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_CE.parquet",
+   "tamanho": 4838455,
+   "sha256": "8b21c2ee664cc15bdc89181c6eb9a68acc4a18a8332eab440a33419b80ac0f70",
+   "linhas": 478707
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "DF",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/DF.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_DF.parquet",
+   "tamanho": 1800728,
+   "sha256": "f00fcd6a2c023b3ebeea56a3f32bba6011c7b4dc6da94ae386321dae17a224d6",
+   "linhas": 172093
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "ES",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/ES.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_ES.parquet",
+   "tamanho": 2561410,
+   "sha256": "66e8291331fb8c60d3296496e9c792c0cec1e1360df097c1e9883a01eed578af",
+   "linhas": 227891
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "GO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/GO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_GO.parquet",
+   "tamanho": 3603958,
+   "sha256": "27a85ba4e4a84dab99dc5c10163b48b32bdad7883b935392296698882c7cf3f3",
+   "linhas": 351023
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "MA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/MA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_MA.parquet",
+   "tamanho": 3945137,
+   "sha256": "9663c088d693e3bc5cd23da5853acbc7ed8a7995fb5735ecf48e68860c93477e",
+   "linhas": 423439
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "MG",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/MG.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_MG.parquet",
+   "tamanho": 14096345,
+   "sha256": "6b766437a59924f74efd49114dd1fbe54e85d07f8fe2ad4baca1126a0529a906",
+   "linhas": 1202583
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "MS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/MS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_MS.parquet",
+   "tamanho": 1730282,
+   "sha256": "bcebd383d985eacd271207477e8d4e0bcec6b9ae755843f3bb01d94abdf15a80",
+   "linhas": 164119
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "MT",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/MT.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_MT.parquet",
+   "tamanho": 1961911,
+   "sha256": "eefd856f03833b891c3acbf80ec44344518c052aee62e791a7fea1e15df41623",
+   "linhas": 187635
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "PA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/PA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_PA.parquet",
+   "tamanho": 4350156,
+   "sha256": "3ae3777bd3a9d4352383738157abf3cbbb81585a10480bc69f1befaf1c85250a",
+   "linhas": 471753
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "PB",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/PB.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_PB.parquet",
+   "tamanho": 1861246,
+   "sha256": "a6f89aca148c0eb30ed861396fa2a7fc08581371431ec1f5689f407387a10188",
+   "linhas": 179866
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "PE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/PE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_PE.parquet",
+   "tamanho": 5688902,
+   "sha256": "f202081a7535e2f95ddb9e1356da5870b2ec7303022481fb71e0a0f29a3ba70d",
+   "linhas": 532148
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "PI",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/PI.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_PI.parquet",
+   "tamanho": 2088086,
+   "sha256": "9b03058cba4a1c10a4f07ad0726c798ec9a74911c7516931e595bf1e06a17034",
+   "linhas": 210171
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "PR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/PR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_PR.parquet",
+   "tamanho": 8683584,
+   "sha256": "5f9c8b011fd5ded24a8b18510fca8dccd1c9cd62b35c6d0afaa50952a2163492",
+   "linhas": 758953
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "RJ",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/RJ.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_RJ.parquet",
+   "tamanho": 7053178,
+   "sha256": "d34f27fa37b3114fc7258bf7500bb96b83bb11e5e9db3779ae3c7ddfa666ff60",
+   "linhas": 678482
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "RN",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/RN.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_RN.parquet",
+   "tamanho": 1674485,
+   "sha256": "f790146b181905871011484aa6d7e7dabf2b25fd176c005043b041cf396dc346",
+   "linhas": 160249
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "RO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/RO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_RO.parquet",
+   "tamanho": 1060115,
+   "sha256": "212f26c0bf123a194af98167ea32858bc0c7cf239f9729a2b6947eeecf51b1d7",
+   "linhas": 111558
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "RR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/RR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_RR.parquet",
+   "tamanho": 334227,
+   "sha256": "cfb750d52ef72784f72c1dc1ebe85816880d38899403c4ae98f580fb50778afe",
+   "linhas": 34834
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "RS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/RS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_RS.parquet",
+   "tamanho": 8804674,
+   "sha256": "468d0dbbb7f87fac365d0f7f5e3d08ba67efa989b7114ea0ee406e482675d308",
+   "linhas": 770416
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "SC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/SC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_SC.parquet",
+   "tamanho": 5242936,
+   "sha256": "699cbfc933694d84cc5005d4097c46a0ed68acbd05a7c6ebb31ba34f159b7561",
+   "linhas": 452952
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "SE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/SE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_SE.parquet",
+   "tamanho": 916357,
+   "sha256": "e7cbde226ce7838331e29f9cabb84669633c85ca4b9e4c322205d4a00f31af12",
+   "linhas": 95148
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "SP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/SP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_SP.parquet",
+   "tamanho": 27021956,
+   "sha256": "0e72c267adaa9ffbfaf5d0a6c0e2d880476cc74fed15388181d49c8a7246db08",
+   "linhas": 2381371
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2015",
+   "chave": "TO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2015/TO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2015/drg_aih_2015_TO.parquet",
+   "tamanho": 909041,
+   "sha256": "97578497f6b203129230047bbe5ec20eee3666b3def174565f66d609267ab908",
+   "linhas": 82858
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "AC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/AC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_AC.parquet",
+   "tamanho": 505251,
+   "sha256": "c1a2ee1aeba09394a03798d7946e4816d7f313d8f231060bfadf6338b282f55f",
+   "linhas": 48391
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "AL",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/AL.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_AL.parquet",
+   "tamanho": 1694247,
+   "sha256": "99b1a38f02f38e224e344a58da99fa8523ffd7298ea8c0be29941a680ee0681c",
+   "linhas": 168501
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "AM",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/AM.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_AM.parquet",
+   "tamanho": 1527543,
+   "sha256": "20bae186ddd80985031ccb4ae216922c349b73c52550270508e39ae1632f8348",
+   "linhas": 166305
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "AP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/AP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_AP.parquet",
+   "tamanho": 277560,
+   "sha256": "6c4cdc92ecae577100070547cc0f49e98bc074beb8420e147d1b8e34da487caf",
+   "linhas": 32653
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "BA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/BA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_BA.parquet",
+   "tamanho": 8310117,
+   "sha256": "035e70e2f64f0e47ef1680cbf8991c527ee05e63be319f86ddb0eb28b06d86a2",
+   "linhas": 799999
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "CE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/CE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_CE.parquet",
+   "tamanho": 4817773,
+   "sha256": "f31a227604fbd0639ba7d01baf3dd1352770e372640b6c9dfb92f088ab7e945f",
+   "linhas": 471118
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "DF",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/DF.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_DF.parquet",
+   "tamanho": 2039468,
+   "sha256": "631597390036da090575d6fa3f39460de4111b9d86020bd952d4428f0af087e0",
+   "linhas": 186203
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "ES",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/ES.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_ES.parquet",
+   "tamanho": 2636674,
+   "sha256": "c96f0323c981f7176e299d5390399cf1d5f595349956988e629c9bb35c3911cf",
+   "linhas": 232395
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "GO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/GO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_GO.parquet",
+   "tamanho": 3447305,
+   "sha256": "5f4fb180c6c6c21ada32d93d1aeba580b772353bc2ec13a4d9ccf68037ed088a",
+   "linhas": 328457
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "MA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/MA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_MA.parquet",
+   "tamanho": 3864420,
+   "sha256": "0cf31241e36945d806d9a34cd77242f6d49ca113e856f0436ff9180d553cbe75",
+   "linhas": 405325
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "MG",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/MG.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_MG.parquet",
+   "tamanho": 13889766,
+   "sha256": "76318ae6e5e0cc39090ba10df89a45dfe9122aa2f7d63193e270b8644c38a40a",
+   "linhas": 1182982
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "MS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/MS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_MS.parquet",
+   "tamanho": 1737625,
+   "sha256": "6e39f1428ed21b003643cbda42f28daec0a6bd2607f2d621fccd07e17daf148e",
+   "linhas": 163198
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "MT",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/MT.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_MT.parquet",
+   "tamanho": 2023388,
+   "sha256": "9d5f9b4b4b22218e054e717caba3934113a268392e8b528204bba354cfe429d5",
+   "linhas": 192471
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "PA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/PA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_PA.parquet",
+   "tamanho": 4332182,
+   "sha256": "13f3d15bed682737cc7b4b7e85c4b2c45eb82d2480142c2e496ca1f0bd3bd98d",
+   "linhas": 463631
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "PB",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/PB.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_PB.parquet",
+   "tamanho": 1813801,
+   "sha256": "37f65f1b48d9cb7e22cd92439ee018a093f22efd15d76e516cac1926b76f3c37",
+   "linhas": 176365
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "PE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/PE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_PE.parquet",
+   "tamanho": 5762201,
+   "sha256": "7ce902a00c8ccb9fbf60f60bc795e644f47ea86662ac1c880a5f1f4a78243fc5",
+   "linhas": 535647
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "PI",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/PI.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_PI.parquet",
+   "tamanho": 2189631,
+   "sha256": "fe27ba2c24618a20fe38f3a82c14bb78b0a59fa4cc1b3cfff7ffbe003da9a9a3",
+   "linhas": 217161
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "PR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/PR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_PR.parquet",
+   "tamanho": 9103247,
+   "sha256": "d2a9ee17f4cafe8b7a183e0928b21d5764b0c8be41b1b8fdbbd42db1cf5da462",
+   "linhas": 793912
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "RJ",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/RJ.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_RJ.parquet",
+   "tamanho": 6727498,
+   "sha256": "a51e7f6d464a23fa31af7ef10885a5247338210b1c0523671f4113ab20b18036",
+   "linhas": 639101
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "RN",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/RN.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_RN.parquet",
+   "tamanho": 1652176,
+   "sha256": "7fa564006e5a1061e95a595755d990b6bfc6e187078c2626f2e9bca79243f24f",
+   "linhas": 157770
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "RO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/RO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_RO.parquet",
+   "tamanho": 1048651,
+   "sha256": "fe3bc54da5f7fedf9214ba938a2f10a4d46786f28498aba45727375c8c7b0bf2",
+   "linhas": 111299
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "RR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/RR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_RR.parquet",
+   "tamanho": 397514,
+   "sha256": "141cad5ace7d76e21d8acffa8ebdfc29d9e7690c219993b3842646d48324e209",
+   "linhas": 40269
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "RS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/RS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_RS.parquet",
+   "tamanho": 8613677,
+   "sha256": "342308e93625c5d6a01756f3e9f93a525704c8a41cedc91149986616dcbf911d",
+   "linhas": 750868
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "SC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/SC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_SC.parquet",
+   "tamanho": 5356064,
+   "sha256": "4d7757beefaa29c3ee294fbd11c74d2301a40d437e47e0b352143696c2fc5f42",
+   "linhas": 466898
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "SE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/SE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_SE.parquet",
+   "tamanho": 964780,
+   "sha256": "f7a43676995934de3dfc1f515c317fc44bcfe8e3327d8c61e01872efedbd3ed6",
+   "linhas": 94334
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "SP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/SP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_SP.parquet",
+   "tamanho": 27097709,
+   "sha256": "bda707c8a57b26c3c65e482069dcff0f4f619425a6748ea2159b3f233b1a177a",
+   "linhas": 2393286
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2016",
+   "chave": "TO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2016/TO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2016/drg_aih_2016_TO.parquet",
+   "tamanho": 864599,
+   "sha256": "121cf8282439dfb093d9c696ef91cb5e339f19bfb7656a419de372f449bc12a5",
+   "linhas": 78529
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "AC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/AC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_AC.parquet",
+   "tamanho": 447181,
+   "sha256": "7fe1d6dee62ed7680c4c8b1ae7295345466e97254175dc2f4917fcb768b6d2c7",
+   "linhas": 44002
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "AL",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/AL.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_AL.parquet",
+   "tamanho": 1753626,
+   "sha256": "1f759a901031141de351fc5587a5833ff70b6c7e609b9f76233b1b6cc39338c5",
+   "linhas": 171817
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "AM",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/AM.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_AM.parquet",
+   "tamanho": 1606553,
+   "sha256": "e1ea3b0b95e627f0ed7041b7b2071e904049955fab79c81b0d07df72a6d5d811",
+   "linhas": 175069
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "AP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/AP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_AP.parquet",
+   "tamanho": 285623,
+   "sha256": "2fc6f1a1d17204633e53583d3391d870b25d3789e1e184875c02b72de35869e5",
+   "linhas": 33608
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "BA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/BA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_BA.parquet",
+   "tamanho": 8276661,
+   "sha256": "b6a6263ca771f49d8e92a27d9019594587447584cfee9307de4afe05befc5cc8",
+   "linhas": 793396
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "CE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/CE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_CE.parquet",
+   "tamanho": 4857301,
+   "sha256": "e12d0a020e1c97540a81e3882773f846e610330f32671c83ae790640d2ed7d15",
+   "linhas": 469258
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "DF",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/DF.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_DF.parquet",
+   "tamanho": 2144068,
+   "sha256": "266ea0d84f121effed6d5cf1dcdae0618072324daebb3d85d9ac230255f7904c",
+   "linhas": 196477
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "ES",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/ES.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_ES.parquet",
+   "tamanho": 2737668,
+   "sha256": "3f7a52d0b9936ee1b49495d58544e8267d4df3add7aa54fe03f8547d63fcd377",
+   "linhas": 241093
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "GO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/GO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_GO.parquet",
+   "tamanho": 3475873,
+   "sha256": "8d413837442c4e91dba52c19bf85f8f8221145c28b4d4cd92ef53c8b40ff8bb5",
+   "linhas": 329738
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "MA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/MA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_MA.parquet",
+   "tamanho": 4109309,
+   "sha256": "ec969594be6d97b8fbc295dbf23595de3bd8b115bc5c4a7fda00c45069955129",
+   "linhas": 434037
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "MG",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/MG.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_MG.parquet",
+   "tamanho": 14103732,
+   "sha256": "5ec10ff2a352daef364570d8f8985653f3647f3e555063d807c4b4ebb5bbab30",
+   "linhas": 1187911
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "MS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/MS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_MS.parquet",
+   "tamanho": 1763068,
+   "sha256": "07addc16dd6b19bc41c170ed7060a49abb4dbbbae5bd60c214776e107c922dd4",
+   "linhas": 163616
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "MT",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/MT.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_MT.parquet",
+   "tamanho": 1995188,
+   "sha256": "e74471e8d44f4a0f8ee26fd851d26bc99ffe565dc56a787602de0031ef505793",
+   "linhas": 189403
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "PA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/PA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_PA.parquet",
+   "tamanho": 4553560,
+   "sha256": "d7804aa8d3e0b17ccb5f79f5d9174be45d359574bbb0bf028292764ed84a5a9e",
+   "linhas": 480382
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "PB",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/PB.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_PB.parquet",
+   "tamanho": 1903603,
+   "sha256": "f6c6853c0dd1248ed76ef15830f91bdeb29a7295067257b51ea99496cc9e0969",
+   "linhas": 183532
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "PE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/PE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_PE.parquet",
+   "tamanho": 6049373,
+   "sha256": "87a95ffb997bcf5d011229a8ef567642ec10237a9fcae5a8bb87552796743973",
+   "linhas": 556817
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "PI",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/PI.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_PI.parquet",
+   "tamanho": 2133716,
+   "sha256": "60edeaa556d6025e447248c06a5d51f06dc5dbdf4a3a29ff475384ce7ca784e7",
+   "linhas": 209821
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "PR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/PR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_PR.parquet",
+   "tamanho": 9612155,
+   "sha256": "39830367cfdceab3a58636266ecef15a4471a2b538614527a7419f28d1329117",
+   "linhas": 828899
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "RJ",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/RJ.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_RJ.parquet",
+   "tamanho": 7017100,
+   "sha256": "18f665d4c5a43a683812fe0764f3e9b6d65c5823a280a30e4a9b8219e89f4277",
+   "linhas": 656151
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "RN",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/RN.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_RN.parquet",
+   "tamanho": 1708758,
+   "sha256": "c1c36fb79d4c96ddf742db6249b59c1f12ff9b69da23931ef7cf6b4ac5b0d409",
+   "linhas": 161793
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "RO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/RO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_RO.parquet",
+   "tamanho": 1092582,
+   "sha256": "2d4c604240ccaad777d422dbd3433f8516483fcb2d3d47f32ba7814bf2f09b8b",
+   "linhas": 113432
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "RR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/RR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_RR.parquet",
+   "tamanho": 434238,
+   "sha256": "eb49f269b7d3ba74b341a63fc9237932831ccdb9a3e3b3bc31afa108ef4f76ec",
+   "linhas": 43658
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "RS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/RS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_RS.parquet",
+   "tamanho": 8667358,
+   "sha256": "80809400dc0880dae6c425d5d74322eaf00b01fffddac977a1c5b62457e21a1f",
+   "linhas": 750611
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "SC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/SC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_SC.parquet",
+   "tamanho": 5422016,
+   "sha256": "b984b9cdb0a624371acf0caee81015bc06e410697625d83a289053bc4b44bb39",
+   "linhas": 469868
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "SE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/SE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_SE.parquet",
+   "tamanho": 942135,
+   "sha256": "5b2a757e518b5a759f168b5cbf3c6757e6f74f3e8992888652c54a3cdbce174a",
+   "linhas": 91872
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "SP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/SP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_SP.parquet",
+   "tamanho": 27556782,
+   "sha256": "96058b75d2c39270607fe30f19b4be12991a2934a016a7b1f189474affd95591",
+   "linhas": 2417180
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2017",
+   "chave": "TO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2017/TO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2017/drg_aih_2017_TO.parquet",
+   "tamanho": 843860,
+   "sha256": "206d7d8c36ad15a272d0311f9daadaac9b39f2c9858f8014394d50c9d198b46f",
+   "linhas": 76420
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "AC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/AC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_AC.parquet",
+   "tamanho": 458936,
+   "sha256": "634fba11010ae28bed4e915ceafd40268e799dc5e0b0b647432a9f5368eacd34",
+   "linhas": 44611
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "AL",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/AL.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_AL.parquet",
+   "tamanho": 1754392,
+   "sha256": "5a278e9cd41a3cd88c2379859de89c636caab4b0ece0e28162bae3c9ff0b7e6c",
+   "linhas": 172327
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "AM",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/AM.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_AM.parquet",
+   "tamanho": 1739973,
+   "sha256": "328dd203b6be5e6ef4603a5410ef484f71dd785b388fcdd8a050942d06d349f7",
+   "linhas": 184790
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "AP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/AP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_AP.parquet",
+   "tamanho": 346093,
+   "sha256": "556b4632e4a1df5a981e36a212054121e854477b008fedf5e527c34f69f8d810",
+   "linhas": 38012
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "BA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/BA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_BA.parquet",
+   "tamanho": 8607041,
+   "sha256": "3ccbbd8800d7b7563b940cffefcbde930255e1318c8c1361ab01643ba85cb208",
+   "linhas": 819187
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "CE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/CE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_CE.parquet",
+   "tamanho": 5157855,
+   "sha256": "4243219f01e0d8a57a8c3b967d25eee63c5e7a3c7338fc6bb74ba35e62bcff5c",
+   "linhas": 499463
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "DF",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/DF.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_DF.parquet",
+   "tamanho": 2229962,
+   "sha256": "89abd306769390e6ce68719e7f0cbf1f2529fd014e1ba0f41f5cb7994d9704c2",
+   "linhas": 211940
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "ES",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/ES.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_ES.parquet",
+   "tamanho": 2726515,
+   "sha256": "612f556893b3e4f2e21ad4158d2757c4a9597b8dcdb158a08f2cc2dda7f8e697",
+   "linhas": 242267
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "GO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/GO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_GO.parquet",
+   "tamanho": 3441267,
+   "sha256": "9a7fcd4d6166654ec96508966b8a2d13251324c2cf28cd05fd8ba772ab4af240",
+   "linhas": 326510
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "MA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/MA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_MA.parquet",
+   "tamanho": 4465739,
+   "sha256": "7318f6511a25134c9bda7c0619788e883d084d3694e398931d398d233831feac",
+   "linhas": 466899
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "MG",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/MG.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_MG.parquet",
+   "tamanho": 14792750,
+   "sha256": "6891175f81add26d315ee2b140621f7b96a0cb084e19cb56c17d42b9629fa1ed",
+   "linhas": 1236742
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "MS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/MS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_MS.parquet",
+   "tamanho": 1799687,
+   "sha256": "34dc40e7680f2149ef4eb34355e52c24f2dd237c654d301fbaad23259bcb3ed2",
+   "linhas": 167575
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "MT",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/MT.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_MT.parquet",
+   "tamanho": 2010662,
+   "sha256": "120b726a5d5bbc06819ecc399176e1fb827f05b3eed0b9e66fd52dd5eb69f3c3",
+   "linhas": 190111
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "PA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/PA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_PA.parquet",
+   "tamanho": 4681432,
+   "sha256": "332adf18d75cfd4412741265c88043f460f174aac94586c6012340c6279304b4",
+   "linhas": 493920
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "PB",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/PB.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_PB.parquet",
+   "tamanho": 1911381,
+   "sha256": "8a667e13fa0131ebffc4f64417fae48710a0f8dfe8b105fc9c2e2365107960c6",
+   "linhas": 183311
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "PE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/PE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_PE.parquet",
+   "tamanho": 6100246,
+   "sha256": "139b53342a1ae4d462f0ebc7ca57a146a190ee246f764aa3969b95d7da91ec01",
+   "linhas": 559226
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "PI",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/PI.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_PI.parquet",
+   "tamanho": 2209592,
+   "sha256": "d95a802a6d058d6c9347c57bb6cdb392f7d7e8cbe3f4f2a0081c6c50df8f1e39",
+   "linhas": 216767
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "PR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/PR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_PR.parquet",
+   "tamanho": 10171495,
+   "sha256": "55d9abdcc01bd4174e73e513d33fdd20fc7f34eed95f50a1af69f858fe2cd01d",
+   "linhas": 869464
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "RJ",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/RJ.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_RJ.parquet",
+   "tamanho": 7495728,
+   "sha256": "20b75c73377ba2d230b9e2c59968ff3ab1accea53a09a3e24035ba5fdbbf37c9",
+   "linhas": 700376
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "RN",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/RN.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_RN.parquet",
+   "tamanho": 1828830,
+   "sha256": "30a14948fcffc327b6b469f0632ef31cdd657fc11cd5eee3a0d468d570ffa991",
+   "linhas": 172367
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "RO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/RO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_RO.parquet",
+   "tamanho": 1156080,
+   "sha256": "0b3aefdc04fe4943e95c22f202ff124c8aa25bbbdee5f06598fbcf4f2e911eec",
+   "linhas": 119878
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "RR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/RR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_RR.parquet",
+   "tamanho": 430372,
+   "sha256": "29e5cb8e2d3431f8428b84c083e7ccd1da77b22e1667a92d53d2762ec5372a8b",
+   "linhas": 43745
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "RS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/RS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_RS.parquet",
+   "tamanho": 8578876,
+   "sha256": "9d6a1e1d4cfe1b0a2a592c1f9962e5eebe595813b81de726bb5dada8898ae405",
+   "linhas": 741387
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "SC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/SC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_SC.parquet",
+   "tamanho": 5651487,
+   "sha256": "f285d438ff6f09ecedc150212e1824d569c4376876427304b677fab8d4272e61",
+   "linhas": 488185
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "SE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/SE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_SE.parquet",
+   "tamanho": 950047,
+   "sha256": "cdf94746b4ac49a417f195a87a990a392791d6ac92b83c7cde4587a04556e3ac",
+   "linhas": 94259
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "SP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/SP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_SP.parquet",
+   "tamanho": 28161954,
+   "sha256": "bd546b81215fac521a17f60b755a011e9d9a199881d52c926e690ba35686c3fb",
+   "linhas": 2465311
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2018",
+   "chave": "TO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2018/TO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2018/drg_aih_2018_TO.parquet",
+   "tamanho": 752323,
+   "sha256": "de653458a271a501524bb971538bc5680ee78b5c96e3100c57d69ec3620ee270",
+   "linhas": 68011
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "AC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/AC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_AC.parquet",
+   "tamanho": 462668,
+   "sha256": "115b8911b24785471441d6df7c85a3df727430ef43973fb620bef94f803ed4e1",
+   "linhas": 44563
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "AL",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/AL.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_AL.parquet",
+   "tamanho": 1763565,
+   "sha256": "5fa557d3bbeffd5f4ce5567f172dceeccc63c68cf5b422e2b98689b62d10b0e2",
+   "linhas": 171660
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "AM",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/AM.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_AM.parquet",
+   "tamanho": 1873542,
+   "sha256": "8aaa808403b122e28ea5e7f8bba69e13bdba789e49058b5c0f20d0ba4aec9c89",
+   "linhas": 196792
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "AP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/AP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_AP.parquet",
+   "tamanho": 377962,
+   "sha256": "39c0687ffc363a1e0c92e42a7657910dc1d1953bfaa72b51e536174242fd6722",
+   "linhas": 40876
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "BA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/BA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_BA.parquet",
+   "tamanho": 9029513,
+   "sha256": "c8caa92804b6ef6c3184cecc5eccf9062d897dd522a236aa21077e4be97561c2",
+   "linhas": 842569
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "CE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/CE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_CE.parquet",
+   "tamanho": 5513746,
+   "sha256": "1bc7c4ca75a11a0bf43417ffeeb038f03abfac426f3c1133f208f1d2c9b9776a",
+   "linhas": 525966
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "DF",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/DF.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_DF.parquet",
+   "tamanho": 2457936,
+   "sha256": "69747ca908dac8faf2573f8a776a1d1aca2168755f5b91917e84a6bed8e9a7fc",
+   "linhas": 229614
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "ES",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/ES.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_ES.parquet",
+   "tamanho": 2799345,
+   "sha256": "fe419f2ae8463e4de6fbdf66946ddb7179ab7df8127c4e076b2542a9e3923d6e",
+   "linhas": 246301
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "GO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/GO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_GO.parquet",
+   "tamanho": 3705137,
+   "sha256": "3d0d5eb165f11f115ff8ce537b750fbd382bd6e5b9e582f4276202f72c74e28b",
+   "linhas": 342936
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "MA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/MA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_MA.parquet",
+   "tamanho": 4443584,
+   "sha256": "46c6cc6fb17130dc5132b92a3c83754c6e20fd95eeb44b3c6c4d4d7e40c03338",
+   "linhas": 461473
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "MG",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/MG.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_MG.parquet",
+   "tamanho": 15423090,
+   "sha256": "193342d26be591e80a7688460e6188993cf2d1b0beb7c504174fbc335fd1c9eb",
+   "linhas": 1283580
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "MS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/MS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_MS.parquet",
+   "tamanho": 1926129,
+   "sha256": "0b7e7473bf86f076c491e48fe11ed7cdbf5d6f46087b9bdd63706646ec6ff1a9",
+   "linhas": 177302
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "MT",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/MT.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_MT.parquet",
+   "tamanho": 2062561,
+   "sha256": "82eceb21837f452229f259de9f56551ec657dfaf9c3b5bab7522ca2f89f9e8d9",
+   "linhas": 195153
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "PA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/PA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_PA.parquet",
+   "tamanho": 4653303,
+   "sha256": "486529f2cec08f137e05e921812773d782f203c4b82a286049cebe74dcba1713",
+   "linhas": 484950
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "PB",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/PB.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_PB.parquet",
+   "tamanho": 2019706,
+   "sha256": "cc2792bc89e4420bed22e8cd1f3253f0b9b00d8778f28a9d3abec60f4fc4d084",
+   "linhas": 188246
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "PE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/PE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_PE.parquet",
+   "tamanho": 6393900,
+   "sha256": "a41397848cfe74fafc003350b31e9f238370a7ff08cbce45dc23274e10fbeabf",
+   "linhas": 579057
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "PI",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/PI.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_PI.parquet",
+   "tamanho": 2252180,
+   "sha256": "121b08fd2de6310ecb344d0e2119392b537347b0f41349975e1db1fc986fa121",
+   "linhas": 219187
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "PR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/PR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_PR.parquet",
+   "tamanho": 10390846,
+   "sha256": "1a89359d0daf165b25de50095bc5a6b580918a69446a515fe4758124d75afe6c",
+   "linhas": 879614
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "RJ",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/RJ.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_RJ.parquet",
+   "tamanho": 8034594,
+   "sha256": "32706844c1da8d49e3b8904239241625e4e262affef45125e3f77698f999a33b",
+   "linhas": 730779
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "RN",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/RN.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_RN.parquet",
+   "tamanho": 1988698,
+   "sha256": "757ec91602251155866c25f59d97d735ff6ea1c94024a662f3d11c290d8f765e",
+   "linhas": 182974
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "RO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/RO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_RO.parquet",
+   "tamanho": 1218816,
+   "sha256": "0ad4091300075922ec684e7ba4a992c444bda83b04a54d9eafb9f634e53f7205",
+   "linhas": 122900
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "RR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/RR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_RR.parquet",
+   "tamanho": 445019,
+   "sha256": "f480d893d49e63f1d5effabb546f7f6f4da57a482914a3554dc6ac8d99eeda1c",
+   "linhas": 44672
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "RS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/RS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_RS.parquet",
+   "tamanho": 8982930,
+   "sha256": "5024fe8494c6d24de39a37ecf08206abc2ce9de1b50ddf9421125ef8299b86aa",
+   "linhas": 767093
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "SC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/SC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_SC.parquet",
+   "tamanho": 6019705,
+   "sha256": "e46ff61f6031f6bbc05fc41a51eba3e5b5f715f72407c000822a2ae966b7142b",
+   "linhas": 510756
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "SE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/SE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_SE.parquet",
+   "tamanho": 993643,
+   "sha256": "c6362db34209bfd741652461eeb863387957dc3bd6759a06153c804a64dc7b55",
+   "linhas": 94355
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "SP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/SP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_SP.parquet",
+   "tamanho": 29556123,
+   "sha256": "08ad0a7e22cdcabaf005af3954d776673392082cccd548e1a837d1d7542b6a67",
+   "linhas": 2537199
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2019",
+   "chave": "TO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2019/TO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2019/drg_aih_2019_TO.parquet",
+   "tamanho": 904003,
+   "sha256": "ca5fa1951c71dcf1ea909f64fdbf0084b75ebab0a4d86ac2c507a722bc1ab0c7",
+   "linhas": 81159
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "AC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/AC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_AC.parquet",
+   "tamanho": 440375,
+   "sha256": "a2261b5779e14ddc56463a089fdc94828c2707732c3dd9a57193859bf8eb712f",
+   "linhas": 43071
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "AL",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/AL.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_AL.parquet",
+   "tamanho": 1477701,
+   "sha256": "e6346febc63263d74d29dfa63886c95c5a96e60260ce08079251ff7001666af3",
+   "linhas": 145032
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "AM",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/AM.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_AM.parquet",
+   "tamanho": 1662911,
+   "sha256": "59d8b769464cc07b092812b73ed95cce33a7b43f75153be94b9deba94dd26a1a",
+   "linhas": 179730
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "AP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/AP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_AP.parquet",
+   "tamanho": 293458,
+   "sha256": "c92c9d03dc1e7500efc6f8651c952290e3825d0c67ea13d120cfe57d58421e4f",
+   "linhas": 31973
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "BA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/BA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_BA.parquet",
+   "tamanho": 7608006,
+   "sha256": "aa1e99a774bc35c1634fc1ac516cbb69fc9072008f344f04a70730a4f7b473d0",
+   "linhas": 701485
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "CE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/CE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_CE.parquet",
+   "tamanho": 4778740,
+   "sha256": "4d4f433f54ed317bb4c62b76fd1f9c07784b1985d90f607987670e872dcf337e",
+   "linhas": 452692
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "DF",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/DF.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_DF.parquet",
+   "tamanho": 2289719,
+   "sha256": "bebe476cdb64df0838e4912c71c723eaff918547a71f53304c34d06e361432ac",
+   "linhas": 212543
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "ES",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/ES.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_ES.parquet",
+   "tamanho": 2577626,
+   "sha256": "25830aef73b6757c1477f839101d5b03ae6f45f376be9ef7cade32d2992730f8",
+   "linhas": 223974
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "GO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/GO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_GO.parquet",
+   "tamanho": 3319809,
+   "sha256": "e96d79432702677d4725a2770c008ccc90da7c5e6e8ed2eee37da0ad19c4ae9a",
+   "linhas": 303335
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "MA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/MA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_MA.parquet",
+   "tamanho": 3698798,
+   "sha256": "730b9f73a84ad62c50651e2d4946ac8f56c15a928a4b212296c8c9dc1def9ab6",
+   "linhas": 390148
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "MG",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/MG.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_MG.parquet",
+   "tamanho": 13436427,
+   "sha256": "47217e1b289d558cba9a7ccb36c2465e5432bdcd4e47461c5e53eaae480bbb62",
+   "linhas": 1107320
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "MS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/MS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_MS.parquet",
+   "tamanho": 1715603,
+   "sha256": "a48cd27a5453208d0144634b994d92a29f7f57a4194e3ffac1f454deed6c7db0",
+   "linhas": 154167
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "MT",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/MT.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_MT.parquet",
+   "tamanho": 1763392,
+   "sha256": "6b3d4aacb0c56cae159b280b7cd77980b21579aad0a7a71cecef4af08c58710e",
+   "linhas": 167977
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "PA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/PA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_PA.parquet",
+   "tamanho": 4131622,
+   "sha256": "e0a3f03e52babe460ac684f7352c0dfe7a49b029189a97cb629197004c98c0db",
+   "linhas": 433599
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "PB",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/PB.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_PB.parquet",
+   "tamanho": 1699294,
+   "sha256": "de8f7d14a197e88e11700867865279a84e8a77c8341ea6502f43796869c2a860",
+   "linhas": 156496
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "PE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/PE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_PE.parquet",
+   "tamanho": 5349646,
+   "sha256": "4782ffed59c7ba58fe1d21b0bfd06ad03200166399d8b58980f0c09ab014b80d",
+   "linhas": 486247
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "PI",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/PI.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_PI.parquet",
+   "tamanho": 1843225,
+   "sha256": "a03c35ea362d316521caf4c12da2858e5c6d26c8beb7a1556ecb8b493f851ca1",
+   "linhas": 180608
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "PR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/PR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_PR.parquet",
+   "tamanho": 8735461,
+   "sha256": "a733e3fbd8c35a66ba9043652b38d8b04d7a71cde0b2c5567afb34a8ddc5d565",
+   "linhas": 736949
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "RJ",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/RJ.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_RJ.parquet",
+   "tamanho": 7133363,
+   "sha256": "b9473ef973210b1c5f47b600a78674f2271e44a89ecc90f876a280c07c03dc3d",
+   "linhas": 656950
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "RN",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/RN.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_RN.parquet",
+   "tamanho": 1796443,
+   "sha256": "a06578e99549e84b47628e1c6c6efa697669fe25157194c772167a4d16cbd064",
+   "linhas": 164326
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "RO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/RO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_RO.parquet",
+   "tamanho": 1065907,
+   "sha256": "07e06966df7f3563de808d49375aa7962a4b211e9fd1db19d2088f471e65abee",
+   "linhas": 104572
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "RR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/RR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_RR.parquet",
+   "tamanho": 396800,
+   "sha256": "602706e8b725a0cb372ca6c82fdc50d7e2b67d140bcf61275d644b4c210ed427",
+   "linhas": 39561
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "RS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/RS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_RS.parquet",
+   "tamanho": 7912877,
+   "sha256": "b3312b22a5752ffdae1b01727ab711fe0f4485a2d66e5c2aabfff061026d2fc7",
+   "linhas": 671612
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "SC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/SC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_SC.parquet",
+   "tamanho": 5023280,
+   "sha256": "77c7d7a258e9a6db9f17f5739098c5c5dd106489b60285f65866d151b5878743",
+   "linhas": 423233
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "SE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/SE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_SE.parquet",
+   "tamanho": 894236,
+   "sha256": "ae0458e1ed1b31b8747a71c2aecfa8fe90c4140fc4a1631e68e801607d2ef690",
+   "linhas": 86109
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "SP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/SP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_SP.parquet",
+   "tamanho": 25707298,
+   "sha256": "993afb42e7573b9b498cee2c09771310e175e1d782ab9a217f3bbc0fccf06d31",
+   "linhas": 2202047
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2020",
+   "chave": "TO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2020/TO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2020/drg_aih_2020_TO.parquet",
+   "tamanho": 843853,
+   "sha256": "51155b1e3f9cd118408bba7f68531c8bfbb08c1ce888de8923522ff1c03a08d3",
+   "linhas": 77103
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "AC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/AC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_AC.parquet",
+   "tamanho": 495913,
+   "sha256": "a7302414837257edcac2282e53377f8a9ab6e441c0451ad0816918b51200280e",
+   "linhas": 48598
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "AL",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/AL.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_AL.parquet",
+   "tamanho": 1655583,
+   "sha256": "0ae40f434226d1c1fe7d5c4d0f278a8ecfbf0eb21478cb47e9173a7b20bdb876",
+   "linhas": 161136
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "AM",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/AM.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_AM.parquet",
+   "tamanho": 1926347,
+   "sha256": "80b18724159c23bc4ed0be3eeaf490920f2eabc7269d84481e4a42becc9a75f6",
+   "linhas": 211514
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "AP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/AP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_AP.parquet",
+   "tamanho": 359407,
+   "sha256": "7499a66d9674eb8c75102ebb67dbe16601bbee90176fed80211015af9d96a6c2",
+   "linhas": 39867
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "BA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/BA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_BA.parquet",
+   "tamanho": 8201078,
+   "sha256": "ccab58f5930126e731649d674cd7f06ed241d52a3441e74f9c5c2eb438dc5de8",
+   "linhas": 753499
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "CE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/CE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_CE.parquet",
+   "tamanho": 5385718,
+   "sha256": "1766ea491318a2b88ba4f4e6a55b72cbc9abdba76557f04c52bd27382f6c9e7f",
+   "linhas": 507198
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "DF",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/DF.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_DF.parquet",
+   "tamanho": 2493731,
+   "sha256": "1e9feb71f205288cf85a981f3afa4e9410a5ab003ffda92ac1b7bdc54ab61699",
+   "linhas": 229908
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "ES",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/ES.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_ES.parquet",
+   "tamanho": 3071470,
+   "sha256": "4da336392b1c7c42c6db4311fb182bd62f43614a9bdf0c4887ecee58b3c3872d",
+   "linhas": 264726
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "GO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/GO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_GO.parquet",
+   "tamanho": 3608406,
+   "sha256": "8255efe12855d3539d93c60ed9bba1a9f74e800b919c5e654896e4cd769ba2b3",
+   "linhas": 335300
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "MA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/MA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_MA.parquet",
+   "tamanho": 4248711,
+   "sha256": "85e9cc78be7b2297b45643bcfc4597dabeb9d8bb9e3ea5f92ce0b735a754ff64",
+   "linhas": 445220
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "MG",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/MG.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_MG.parquet",
+   "tamanho": 14554188,
+   "sha256": "1f15ec965e590f7a13f4fb9ce48c305ee02beb5117937fd77573e45970522a11",
+   "linhas": 1212052
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "MS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/MS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_MS.parquet",
+   "tamanho": 1799026,
+   "sha256": "de494af54e0a83a2c9fdaa303269c6ffda74b820048d4d5e22d0d28bb5595e99",
+   "linhas": 164332
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "MT",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/MT.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_MT.parquet",
+   "tamanho": 1985072,
+   "sha256": "b640204a20262759e2dc459025598867c5d4e430e4cf10414833c47070cb6f2d",
+   "linhas": 190086
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "PA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/PA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_PA.parquet",
+   "tamanho": 4526654,
+   "sha256": "5934a515720ce3a907e02079a426bb205ee6e9b117ad19dd044c5b1c921691f5",
+   "linhas": 473399
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "PB",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/PB.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_PB.parquet",
+   "tamanho": 1973219,
+   "sha256": "258d0134549be545278095739772b78d682ab5ad285e37df3ad318b816ff554f",
+   "linhas": 180073
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "PE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/PE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_PE.parquet",
+   "tamanho": 6139515,
+   "sha256": "a0ab28be723695d9a0b46c10bcd33df6d57e36cf67224a649fe0392228a545b5",
+   "linhas": 552957
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "PI",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/PI.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_PI.parquet",
+   "tamanho": 2150976,
+   "sha256": "052c0a1dba3f880d6439b689050e68916de047d23dbb26ca10fa08f11bb16847",
+   "linhas": 208566
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "PR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/PR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_PR.parquet",
+   "tamanho": 9078664,
+   "sha256": "5fcbfc8d90fba1eded29f2fdee7e5567281ddf36d43838c5749c7138b0fdb7e6",
+   "linhas": 766613
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "RJ",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/RJ.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_RJ.parquet",
+   "tamanho": 7984677,
+   "sha256": "4d30fada934bab9dc846c7cc409d25ec65bd7fb5d7cd7b9985159a48e830c3da",
+   "linhas": 734756
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "RN",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/RN.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_RN.parquet",
+   "tamanho": 1920001,
+   "sha256": "802ca4cbd7f81c9eccc1cbe08f7a1da800a4fe352775aee094a65894be16805d",
+   "linhas": 176540
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "RO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/RO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_RO.parquet",
+   "tamanho": 1157282,
+   "sha256": "1a0ef1a4e4aee25428b64e2e73b6c77a95e2394f6c813d5b73c783630c0e2e9a",
+   "linhas": 115341
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "RR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/RR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_RR.parquet",
+   "tamanho": 433065,
+   "sha256": "40ebfd08d88806a49789effeb2bedfb0ab3c69e4254aa228c5692dd77fe06630",
+   "linhas": 42230
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "RS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/RS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_RS.parquet",
+   "tamanho": 8267522,
+   "sha256": "f5c60934b932f0a9e2a52aea43242c4f24116b81fcf50dda69f1114093441bb7",
+   "linhas": 705772
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "SC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/SC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_SC.parquet",
+   "tamanho": 5543297,
+   "sha256": "efd0aa8ba99c1e863bb872ed3116b1c5aee6ea133a51b21f360a17514d32356c",
+   "linhas": 466672
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "SE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/SE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_SE.parquet",
+   "tamanho": 980731,
+   "sha256": "d57c03bfd0a65d885166649b5bb2e5d4ff904ef1f88c76aa635f72261f0a679f",
+   "linhas": 94927
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "SP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/SP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_SP.parquet",
+   "tamanho": 26935311,
+   "sha256": "cee65fffa0c16bfaeec793ccdb8e7d1558e368a9e4a3f935c6465134c0a0a8a0",
+   "linhas": 2317838
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2021",
+   "chave": "TO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2021/TO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2021/drg_aih_2021_TO.parquet",
+   "tamanho": 891962,
+   "sha256": "d3bab5d71137351af31d007a2314145769c7371a0e0e90851bae3a4bbecdfa52",
+   "linhas": 82822
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "AC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/AC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_AC.parquet",
+   "tamanho": 515662,
+   "sha256": "2d59e5533eb00b44816a96ea1d888899f18e08293660f76fd1c48ac389aa65a9",
+   "linhas": 49547
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "AL",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/AL.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_AL.parquet",
+   "tamanho": 1662665,
+   "sha256": "19e6a35b3467ef978b18caf5c746898d1cc221064b297816e7454a90f647f7fe",
+   "linhas": 158243
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "AM",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/AM.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_AM.parquet",
+   "tamanho": 2015586,
+   "sha256": "86c7dbbb4d8e28a83f02b8ea2262638157fcb2dd27e576d1fda2ec323a3447c6",
+   "linhas": 209258
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "AP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/AP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_AP.parquet",
+   "tamanho": 390904,
+   "sha256": "659968d711b2318099b6b6052a9e82a0d51adf30600ccf4c5750c846d454fa31",
+   "linhas": 41312
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "BA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/BA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_BA.parquet",
+   "tamanho": 9010668,
+   "sha256": "250b7a70aa91ed746a89c8e361e2c8e498d99fad09b8f95aeff84aa5c958987a",
+   "linhas": 828923
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "CE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/CE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_CE.parquet",
+   "tamanho": 5699965,
+   "sha256": "5eb697dc08614483a157317acd19c9c1641b28e489a5089f10a33f3ed973691b",
+   "linhas": 525017
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "DF",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/DF.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_DF.parquet",
+   "tamanho": 2574814,
+   "sha256": "86c6757523a41a47d7c36edeecc6b2607d99d7cb16ce24dcd53c633005eff425",
+   "linhas": 231075
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "ES",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/ES.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_ES.parquet",
+   "tamanho": 3105218,
+   "sha256": "ef74749cc2acd53682b64b36b9b509b75da649e40c8583bd9eaa6944f96e8ab1",
+   "linhas": 263590
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "GO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/GO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_GO.parquet",
+   "tamanho": 4059180,
+   "sha256": "ca996a0f445aeb1e30efb2797f4ccdbfc9a7e581eb5c189f6083e54cf08eb1c3",
+   "linhas": 361367
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "MA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/MA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_MA.parquet",
+   "tamanho": 4637164,
+   "sha256": "e520750bcc539b2a4cd9882189d72596c952ba2abe9b8deef54ed55965943e0a",
+   "linhas": 477616
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "MG",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/MG.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_MG.parquet",
+   "tamanho": 16257724,
+   "sha256": "9898976ddb5558c929bbda0366728c502bcb3cec0c443aa186dbf028a27414ab",
+   "linhas": 1341648
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "MS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/MS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_MS.parquet",
+   "tamanho": 2120670,
+   "sha256": "21ed56d3708e04a847222501dabf5f79ea295bd3871c9aa269ba01502c98374f",
+   "linhas": 192444
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "MT",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/MT.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_MT.parquet",
+   "tamanho": 2198657,
+   "sha256": "8d45cd02c2e7a42a2d2d82af6252c4d4668df45032337e07ade060df70ddb1e2",
+   "linhas": 206720
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "PA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/PA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_PA.parquet",
+   "tamanho": 4986063,
+   "sha256": "f1a9d52d6a2b9ea4fd3cfa422615fdddc76c91f9cdf7ddfb3bcc4847ac2c8894",
+   "linhas": 501556
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "PB",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/PB.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_PB.parquet",
+   "tamanho": 2186821,
+   "sha256": "6b56d10b02a3cc8a7e6c5fdd526226c5679ea61c75fc9f1bee90724889e1772a",
+   "linhas": 200158
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "PE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/PE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_PE.parquet",
+   "tamanho": 6675796,
+   "sha256": "8932a6c20d9c6e8051d4b4fccf1a2adc0fa089139b4640e2a6b7180d133718e3",
+   "linhas": 594661
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "PI",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/PI.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_PI.parquet",
+   "tamanho": 2243918,
+   "sha256": "8f23425bb49902a8709291f2da1dbf980ea652ce62b21bdfea6b3cfec69d9154",
+   "linhas": 212744
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "PR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/PR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_PR.parquet",
+   "tamanho": 10356146,
+   "sha256": "9d54d84703b1efef13fac544dd37db2fe3502ffbc62e279e9fb29e0b67b69dd9",
+   "linhas": 861721
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "RJ",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/RJ.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_RJ.parquet",
+   "tamanho": 8797171,
+   "sha256": "972da461bb46c1624202335fda31cc02000e56e3b4058a59441ac0deae09a15a",
+   "linhas": 788649
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "RN",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/RN.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_RN.parquet",
+   "tamanho": 2054693,
+   "sha256": "cf9fb9469a9dc6fa43f3bafb3d1020501339933f91f7a780eae0837e7fe16f11",
+   "linhas": 186106
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "RO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/RO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_RO.parquet",
+   "tamanho": 1244273,
+   "sha256": "a8d94f6a3ee65b105db33fe5414670931a2236719062c9118bd93b391ea480bc",
+   "linhas": 120620
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "RR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/RR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_RR.parquet",
+   "tamanho": 476459,
+   "sha256": "79736a2008830ee0076b0768e995b31a0070e40883c53496f96cb119ce1ffe00",
+   "linhas": 46613
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "RS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/RS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_RS.parquet",
+   "tamanho": 9166945,
+   "sha256": "7f17bd9ab545502ecf84b55c2ee24518d9794d159cea0220b7f765229da6767d",
+   "linhas": 773424
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "SC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/SC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_SC.parquet",
+   "tamanho": 6375715,
+   "sha256": "3094ed65516322fde7456e50eb774d4091bb23bb9ddbc6a3a1900835bcf7ebbc",
+   "linhas": 531276
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "SE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/SE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_SE.parquet",
+   "tamanho": 1151212,
+   "sha256": "992d4aba566dc8387a75470fa2eec18ba8e83dc74ccb75b735cca8deb2066446",
+   "linhas": 107005
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "SP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/SP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_SP.parquet",
+   "tamanho": 29185471,
+   "sha256": "7679334bde1a220902025d01923da96f78d7d6b8b190d2920297c1bf7927d2b0",
+   "linhas": 2479194
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2022",
+   "chave": "TO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2022/TO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2022/drg_aih_2022_TO.parquet",
+   "tamanho": 964864,
+   "sha256": "ea06262ad1526bcb1cccca07263e9dce10419223e13a51ed45cde54d4d0eba28",
+   "linhas": 86831
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "AC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/AC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_AC.parquet",
+   "tamanho": 608179,
+   "sha256": "f2a2de7d496a10a5719e7e3d0e45e6d3343e19bdad378efc9034677eecc88ecd",
+   "linhas": 59782
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "AL",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/AL.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_AL.parquet",
+   "tamanho": 1739912,
+   "sha256": "21071da16be25fc0b99d913cb768a5ef2590b40712c73e3f88c69a7464cecf9e",
+   "linhas": 162320
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "AM",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/AM.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_AM.parquet",
+   "tamanho": 2051300,
+   "sha256": "95a91c1185409f85e5b5a7a0adf9a520a1e21065090aae83743c9cbf5b4e345c",
+   "linhas": 214624
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "AP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/AP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_AP.parquet",
+   "tamanho": 465740,
+   "sha256": "a12a93761c0bf48216621b471147dfb2ff295daef91efeabc5c99e7e6c38932c",
+   "linhas": 56851
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "BA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/BA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_BA.parquet",
+   "tamanho": 9708854,
+   "sha256": "cc8b5d3f226b9dde94584ad8357a704e51036c8a8db7efd55534ea9de2596807",
+   "linhas": 893967
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "CE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/CE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_CE.parquet",
+   "tamanho": 6072999,
+   "sha256": "6b48cba1bdcbeceb32793f809afea4e6f3d7084fa0a5534c37826d5f12f2365c",
+   "linhas": 553698
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "DF",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/DF.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_DF.parquet",
+   "tamanho": 2645315,
+   "sha256": "4c7db298306fe66048bf89b4d5070bf5fe119c88300754aeec688e9cb5b37d0a",
+   "linhas": 236346
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "ES",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/ES.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_ES.parquet",
+   "tamanho": 3372827,
+   "sha256": "6d5074e51560c8f7dd9d6155ded0ba23266695c65ee4a862f5c8d4bc76a4d355",
+   "linhas": 288117
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "GO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/GO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_GO.parquet",
+   "tamanho": 4617249,
+   "sha256": "5818a1fa60ea88a7fc6ae36bd3ed35eb6c4037d22b38704b1b6c8a27c08a678d",
+   "linhas": 414949
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "MA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/MA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_MA.parquet",
+   "tamanho": 4790759,
+   "sha256": "e6fd001aa3398ab83baf9b7bf28a305e83fa985189d8dedae91832de2a28f222",
+   "linhas": 479684
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "MG",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/MG.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_MG.parquet",
+   "tamanho": 17314633,
+   "sha256": "a73df05f9a1ee570aa80c18269701ae8ec5ef11dd7e6bd3938eadf6e08f970f4",
+   "linhas": 1430963
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "MS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/MS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_MS.parquet",
+   "tamanho": 2292133,
+   "sha256": "3a6f3bb46750e7f5516f479b4f4c9d0ce13e758de89af09b85f2b74f9788a63e",
+   "linhas": 209363
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "MT",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/MT.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_MT.parquet",
+   "tamanho": 2415400,
+   "sha256": "05fa10ce7339ac3941fdef43adc5a1cb239edcf05c5d3450e409b12d3b9fcf55",
+   "linhas": 224816
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "PA",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/PA.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_PA.parquet",
+   "tamanho": 5292406,
+   "sha256": "33870dc43c333526ad0c1e98be84391b2c0c54ed65d8a1d45786cf45beabf02f",
+   "linhas": 526874
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "PB",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/PB.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_PB.parquet",
+   "tamanho": 2524460,
+   "sha256": "57230bff702bdf66ce11e9054f4a114024d67cd3648131197018ae2963f43e6c",
+   "linhas": 226772
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "PE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/PE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_PE.parquet",
+   "tamanho": 6857296,
+   "sha256": "2a96b1dda2cbdfe129b09dd22d5e151a3dda677bed9070095978b891774d732f",
+   "linhas": 614134
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "PI",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/PI.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_PI.parquet",
+   "tamanho": 2402933,
+   "sha256": "afbf5cd33a3709e0389a720605bd36970e29c4d85dcbbc48bde7ce7f9a60214b",
+   "linhas": 224176
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "PR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/PR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_PR.parquet",
+   "tamanho": 11047360,
+   "sha256": "cdc74257a661903793a346c43d29dde35bfeb49516f0b5515068cf784696ea1c",
+   "linhas": 927752
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "RJ",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/RJ.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_RJ.parquet",
+   "tamanho": 9810443,
+   "sha256": "1cedb762e6e1ddfb1e1168bfdb0cf2b4ec477ea7b4efadd23c4d555791bd8ebe",
+   "linhas": 877497
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "RN",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/RN.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_RN.parquet",
+   "tamanho": 2246900,
+   "sha256": "4ac37c4e0ec33aa8feb11ce36201d3906fa112560972e96a13602f35c316a61b",
+   "linhas": 205083
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "RO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/RO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_RO.parquet",
+   "tamanho": 1351296,
+   "sha256": "a5f6e55f3739ce4ef7d2b96caf6de8d37185e31761618469f9c9e156be4efcdb",
+   "linhas": 128990
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "RR",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/RR.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_RR.parquet",
+   "tamanho": 470852,
+   "sha256": "220cc7d49fa86a867f2deb2fcb69538ac403ce1b9b032e8858986dca029fa5cf",
+   "linhas": 45354
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "RS",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/RS.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_RS.parquet",
+   "tamanho": 9445939,
+   "sha256": "04dff7ddc9f62bf7d9e78c8fa6dc9e850e4284271d6bbc9dee1a91cabde9ef01",
+   "linhas": 799699
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "SC",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/SC.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_SC.parquet",
+   "tamanho": 6859746,
+   "sha256": "04675df866137ec35cea701981e5053b1f43b2fd9d7d4aad815fc73c4bf9a868",
+   "linhas": 581909
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "SE",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/SE.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_SE.parquet",
+   "tamanho": 1251097,
+   "sha256": "7a63a95f159a8c8004c724ac7be7597fbbc188bf44d83e5edf4f77974adaa88e",
+   "linhas": 115748
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "SP",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/SP.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_SP.parquet",
+   "tamanho": 30922405,
+   "sha256": "91090070c70bf57b8a62fc49a2465ea47da54ba95100c631c4dd1947a4d8124c",
+   "linhas": 2618262
+  },
+  {
+   "tabela": "drg_aih",
+   "ano": "2023",
+   "chave": "TO",
+   "caminho": "fatos/drg_aih/ano_arquivo=2023/TO.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-2023/drg_aih_2023_TO.parquet",
+   "tamanho": 1080375,
+   "sha256": "93e8baee8053dce49a8b34c203f21b50ca8740d0227149d9cec2f0b47549e833",
+   "linhas": 97516
+  },
   {
    "tabela": "drg_aih",
    "ano": "2024",
@@ -615,9 +3045,9 @@
    "nome": "diag_princ_cid10",
    "caminho": "auxiliares/diag_princ_cid10.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/aux_diag_princ_cid10.parquet",
-   "tamanho": 279232,
-   "sha256": "d29bd23ae4ecbd9826483a115d742339325ddda596509aded4198a412852c207",
-   "linhas": 14453,
+   "tamanho": 281685,
+   "sha256": "27a49ec327ab60eaacf1e42857693e72fda0b98bf8a9652970815158bbacc3ed",
+   "linhas": 14569,
    "colunas": {
     "codigo": "VARCHAR",
     "codigo_formatado": "VARCHAR",
@@ -667,6 +3097,18 @@
     "nome_noruegues",
     "peso_noruegues"
    ]
+  },
+  {
+   "nome": "drg_funil",
+   "caminho": "auxiliares/drg_funil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/aux_drg_funil.parquet",
+   "tamanho": 647,
+   "sha256": "9d9eeed78c6658a7f6046922e176360d266118fbfc186218fa9adb13330445e4",
+   "linhas": 6,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
   },
   {
    "nome": "drg_gravidades",
@@ -771,9 +3213,9 @@
    "nome": "munic_res_municipios",
    "caminho": "auxiliares/munic_res_municipios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/aux_munic_res_municipios.parquet",
-   "tamanho": 136304,
-   "sha256": "d1b1c789f505635cae6f2d0648e2ff66c0a55b8dba24aae5678774f0c37c7cf9",
-   "linhas": 6200,
+   "tamanho": 136377,
+   "sha256": "ca0c00efd61f789f768fee83ac56b25522398f23c8d895115581df7fe0718617",
+   "linhas": 6203,
    "colunas": {
     "codigo": "INTEGER",
     "nome": "VARCHAR",
@@ -946,6 +3388,23 @@
    "tamanho": 45961,
    "sha256": "ddfe3438f65e9db01e0ef6c550c67302a74556ec3ce1cdb347901cfe518d6e40",
    "linhas": null
+  },
+  {
+   "nome": "drg/funil.parquet",
+   "caminho": "drg/funil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__funil.parquet",
+   "tamanho": 1266457,
+   "sha256": "c66b44568d12c5d1358d5e734a4cdbdb8a8be10268e6a0b36227d4e9f94d8c42",
+   "linhas": 102558,
+   "colunas": {
+    "cnes": "INTEGER",
+    "ano_arquivo": "SMALLINT",
+    "esquema": "VARCHAR",
+    "obitos": "DOUBLE",
+    "obitos_esperados": "DOUBLE",
+    "phi": "DOUBLE",
+    "classe": "SMALLINT"
+   }
   }
  ]
 }
