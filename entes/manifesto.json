@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "entes",
  "titulo": "Painel dos entes (municípios e Estados)",
- "gerado_em": "2026-12-27T11:29:17-03:00",
+ "gerado_em": "2026-12-27T19:45:09-03:00",
  "fonte": {
   "acesso": "público",
   "orgao": "vários (ver a coluna fonte de entes_variaveis)",
@@ -1140,9 +1140,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2000/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2000/entes_municipio_mes_2000_ans_beneficiarios.parquet",
-   "tamanho": 467995,
-   "sha256": "1bd163e2787ee74ee889880d4e79970e9cad33db97b781e7d9725b100b883991",
-   "linhas": 216636
+   "tamanho": 494742,
+   "sha256": "c95e5889ac0ec3db25194f8c0f9d28e213f0374516c941ba9fe2259eb0428e2c",
+   "linhas": 238206
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1150,9 +1150,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2001/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2001/entes_municipio_mes_2001_ans_beneficiarios.parquet",
-   "tamanho": 475603,
-   "sha256": "ec19d06f8da4368978fac039b13e8160129eacc965bbd3d4ed25c66442011967",
-   "linhas": 217466
+   "tamanho": 498507,
+   "sha256": "2210c5f169f182659b966b0f0a3045d82049f56e0a21c14a0ac19cdf390a2e0a",
+   "linhas": 239119
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1160,9 +1160,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2002/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2002/entes_municipio_mes_2002_ans_beneficiarios.parquet",
-   "tamanho": 494333,
-   "sha256": "69c250a4e1e26e9a024baab30a4c65d401c999571c9dc1703eaaf146a65f0e49",
-   "linhas": 218476
+   "tamanho": 504634,
+   "sha256": "3508e8dc4dddc5cd099f876d5984f845e2678ba326d53b67505bbc7366e9be37",
+   "linhas": 240230
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1170,9 +1170,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2003/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2003/entes_municipio_mes_2003_ans_beneficiarios.parquet",
-   "tamanho": 501345,
-   "sha256": "1d2ec2089d3a113474034453ba9ad36030da2669ee52294927d39849dd24c1e5",
-   "linhas": 219156
+   "tamanho": 508596,
+   "sha256": "ec4c4ff00f924371785a5d637c0feddfa19a42b63204352dcccffa09ae200546",
+   "linhas": 240978
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1180,9 +1180,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2004/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2004/entes_municipio_mes_2004_ans_beneficiarios.parquet",
-   "tamanho": 497464,
-   "sha256": "e2e976a2aee9fdb8caf708c539b5392fe17c12cc729fe430e6a9173bd32a0e54",
-   "linhas": 220246
+   "tamanho": 523873,
+   "sha256": "16914719441232bdc43b56ecf0b197cc223ed68fb36e5b21d0f7d297d63da734",
+   "linhas": 242177
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1190,9 +1190,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2005/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2005/entes_municipio_mes_2005_ans_beneficiarios.parquet",
-   "tamanho": 501177,
-   "sha256": "51656f356b5c10fc91a636536fde8af17219a45cecb50e6cb94f955e08595ac7",
-   "linhas": 220746
+   "tamanho": 527569,
+   "sha256": "818af308b59b7dadf93c2996750fb74f9ba45894edd016bd20331c80b89b311f",
+   "linhas": 242727
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1200,9 +1200,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2006/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2006/entes_municipio_mes_2006_ans_beneficiarios.parquet",
-   "tamanho": 509991,
-   "sha256": "4071d817428bb5c3813d6a050ba0275849c00adde60b6e18980fb48fda9a2098",
-   "linhas": 221206
+   "tamanho": 528100,
+   "sha256": "f87518de3b297b2f6c2f1fb66a04c012cffd9fefd09567ac4861c4fc164b521d",
+   "linhas": 243233
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1210,9 +1210,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2007/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2007/entes_municipio_mes_2007_ans_beneficiarios.parquet",
-   "tamanho": 529117,
-   "sha256": "f3d20e9c108ad2f8943da336ad0438379d0551cae07c4dd37676aad9f8dca42e",
-   "linhas": 221906
+   "tamanho": 552631,
+   "sha256": "9d75c63de6b5b274ffb5ea725a8ea471518d265d93b3293309905ba9e02b2d2b",
+   "linhas": 244003
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1220,9 +1220,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2008/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2008/entes_municipio_mes_2008_ans_beneficiarios.parquet",
-   "tamanho": 533120,
-   "sha256": "a5a27095a10cbe09197c4b410b5d906d800d37a1a1cbdea6393299a477e7d69f",
-   "linhas": 222396
+   "tamanho": 562785,
+   "sha256": "654ec3d9c69cc9444f620bb9f323e940b23f065f59c55ff53f76e6d1f9e1239a",
+   "linhas": 244542
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1230,9 +1230,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2009/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2009/entes_municipio_mes_2009_ans_beneficiarios.parquet",
-   "tamanho": 537229,
-   "sha256": "ab1ba0483be514784c5014fdad5a5727b5e25aa721ef8cd2611930f3123ef25c",
-   "linhas": 222736
+   "tamanho": 567200,
+   "sha256": "eac699d9b97f021d0aa5d2b2bad4d13199f797879fd7c54d207e0227bdb028e7",
+   "linhas": 244916
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1240,9 +1240,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2010/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2010/entes_municipio_mes_2010_ans_beneficiarios.parquet",
-   "tamanho": 539885,
-   "sha256": "ecc196c52b2acc9eb3b5a4c3b37f49437860f725388602a4392a8760c5bca546",
-   "linhas": 223016
+   "tamanho": 569626,
+   "sha256": "abb96baf33938ab47de2703430d16ac9b2f472c2875ce309714a346e612ae264",
+   "linhas": 245224
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1250,9 +1250,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2011/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2011/entes_municipio_mes_2011_ans_beneficiarios.parquet",
-   "tamanho": 545411,
-   "sha256": "1d3c2411c40b24c5fdda84bcbb21267a31e052114e81efe36446c7ad2b5ab18b",
-   "linhas": 223176
+   "tamanho": 570777,
+   "sha256": "cf7d4bafca5b9e466f9da10a80dc35c2cbbe38cb37c6231286d626384582012f",
+   "linhas": 245400
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1260,9 +1260,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2012/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2012/entes_municipio_mes_2012_ans_beneficiarios.parquet",
-   "tamanho": 547955,
-   "sha256": "54477cb290eb34a10e36fbe62304ef28b099d3eaa89135eaa6c4090a37e9881f",
-   "linhas": 223276
+   "tamanho": 575043,
+   "sha256": "c296b235fbe530813c456e0fd0b86c8f354ae8496a67668e13a6615d01324954",
+   "linhas": 245510
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1270,9 +1270,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2013/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_mes_2013_ans_beneficiarios.parquet",
-   "tamanho": 549808,
-   "sha256": "a5b480bf5051f121f2d6165004efa9200735c7e5f04da828acb69c90266c5838",
-   "linhas": 223326
+   "tamanho": 575871,
+   "sha256": "cd99652df65eddbc484f03f94f56c78c25a47ba45c386ca150d9d05ee38462af",
+   "linhas": 245565
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1300,9 +1300,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2014/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_mes_2014_ans_beneficiarios.parquet",
-   "tamanho": 550915,
-   "sha256": "6a592b3495a25980f185633ce160bbf5df3c83613965a58625d831cf81589013",
-   "linhas": 223406
+   "tamanho": 573248,
+   "sha256": "dfab4fb3c7991d367c3a85ca045fb7719f54808f50f9d03be095627556f6586f",
+   "linhas": 245653
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1330,9 +1330,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2015/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_mes_2015_ans_beneficiarios.parquet",
-   "tamanho": 549239,
-   "sha256": "577d36c45eb88f0954001fb1d8e039dd9e1d7cbe2a9fa3c585d0a926cda726a4",
-   "linhas": 223446
+   "tamanho": 574822,
+   "sha256": "7653b7e75b829818166727816bcf23a8dc84d56749afc51f81ea230fd33cf42f",
+   "linhas": 245697
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1360,9 +1360,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2016/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_municipio_mes_2016_ans_beneficiarios.parquet",
-   "tamanho": 548271,
-   "sha256": "0e2678dc5ab635a4f2ecae092fda096a6821538b79f35ea9d026f528fe29de10",
-   "linhas": 223446
+   "tamanho": 572346,
+   "sha256": "4e1844b5fca0e140107655cb37a8af95ca3ab71a2282ed54ce7fd4fac8e0bc95",
+   "linhas": 245697
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1390,9 +1390,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2017/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_mes_2017_ans_beneficiarios.parquet",
-   "tamanho": 547931,
-   "sha256": "037e373a776d2cac4b4f824b1b6991bcdc90c7e5e40326478ee00407169a61e7",
-   "linhas": 223436
+   "tamanho": 572507,
+   "sha256": "f36d69672bef12aa1fa451864baa8170835ad5dfe28cfd1e907b9d4170561eb9",
+   "linhas": 245686
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1420,9 +1420,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2018/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_mes_2018_ans_beneficiarios.parquet",
-   "tamanho": 547776,
-   "sha256": "e5f5dc81d63e67a644b4b8d4606438bacb1bc163a5dd6a0cb5905d9376e46625",
-   "linhas": 223456
+   "tamanho": 572726,
+   "sha256": "6ae1778eccb5316b59503789300cd21df2114baba1ff44c49d4d9e38525826cd",
+   "linhas": 245708
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1450,9 +1450,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2019/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_mes_2019_ans_beneficiarios.parquet",
-   "tamanho": 549121,
-   "sha256": "86b52780fae616bb482e1c5ef18fcfaf984595d2bab7df5a1f00a80aac43970a",
-   "linhas": 223676
+   "tamanho": 573472,
+   "sha256": "46ff6d276bbde50ab86e3be0199e9f9b42fe11223eeae1b0ec6ab4853b856c5c",
+   "linhas": 245950
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1480,9 +1480,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2020/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_municipio_mes_2020_ans_beneficiarios.parquet",
-   "tamanho": 549352,
-   "sha256": "ff58c1ea3e8203714c0dfa7d6df1f3c2774fa479f81890fbbf311d830cc3819f",
-   "linhas": 223716
+   "tamanho": 574161,
+   "sha256": "9fc549c69650cf60f001e3237c95fe1b82c25225e0e2048de897875f1db9dc19",
+   "linhas": 245994
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1510,9 +1510,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2021/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_mes_2021_ans_beneficiarios.parquet",
-   "tamanho": 554325,
-   "sha256": "e451026c244d1122973b2703739e668f46afe77a97dfc06077d90637539dda43",
-   "linhas": 223745
+   "tamanho": 576112,
+   "sha256": "429157cf320058ee73f5194aa05ee27b5754131ec536f938ade59734f93498a2",
+   "linhas": 246025
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1540,9 +1540,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2022/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_mes_2022_ans_beneficiarios.parquet",
-   "tamanho": 554979,
-   "sha256": "c4961a7cf0c76f3714281767d3399b26984c7f9d37ac56eb797e0adf3cf5a37d",
-   "linhas": 223772
+   "tamanho": 578648,
+   "sha256": "b726e3e312d132b67d9cd1e3a574503f9999c053e6e410cdec8825ef01a94366",
+   "linhas": 246052
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1570,9 +1570,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2023/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_mes_2023_ans_beneficiarios.parquet",
-   "tamanho": 556555,
-   "sha256": "2e83aed5d0b6de0738686278cf7d0a25b47fa4ac8397fa119d519b2b6cc50ae4",
-   "linhas": 223772
+   "tamanho": 581375,
+   "sha256": "2052fc65bd70dd71010645d405ff614d3a0045c8829706f8c5c6d9046b77bcef",
+   "linhas": 246052
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1600,9 +1600,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2024/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_mes_2024_ans_beneficiarios.parquet",
-   "tamanho": 559637,
-   "sha256": "fdf25fc621909d6d41dcdd4ddc37b74f2f7f41493915cb92e611ca83fee49302",
-   "linhas": 223772
+   "tamanho": 581570,
+   "sha256": "6777050704a82910b9d6db7a7261bad3f929934f8409bff8d7fb6affaaefebd9",
+   "linhas": 246052
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1640,9 +1640,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2025/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_mes_2025_ans_beneficiarios.parquet",
-   "tamanho": 554711,
-   "sha256": "67718ee0f6ee20a2004afa512e8c727f81c8ec67be34b1b9054dfe4287765b04",
-   "linhas": 223749
+   "tamanho": 581907,
+   "sha256": "698a3b539c1a2764a4e06bfe4fdd094550cea163a9b5a30e289307b3add59378",
+   "linhas": 246033
   },
   {
    "tabela": "entes_municipio_mes",
@@ -1680,9 +1680,9 @@
    "chave": "ans_beneficiarios",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2026/ans_beneficiarios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_municipio_mes_2026_ans_beneficiarios.parquet",
-   "tamanho": 422393,
-   "sha256": "d48eefee02c1628b1b788887bb82ceaf1e2c6daa78e7016e877eb768fed04080",
-   "linhas": 167805
+   "tamanho": 464168,
+   "sha256": "9946fdd9d13f6579ccc984d87adede645200a46d5a36e37f2c416c6f8cd0bb6e",
+   "linhas": 184518
   },
   {
    "tabela": "entes_municipio_mes",
