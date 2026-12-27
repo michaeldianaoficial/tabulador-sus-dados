@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "gerado_em": "2026-12-26T00:10:35-03:00",
+ "gerado_em": "2026-12-27T00:11:18-03:00",
  "fonte": {
   "acesso": "público",
   "descricao": "Dados baixados dos relatórios públicos do e-Gestor APS (financiamento: pagamento, validação de equipes, profissionais e estabelecimentos, suspensões e homologação), sem login.",
@@ -788,9 +788,9 @@
    "tabela": "homologacao",
    "chave": "202612",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_homologacao_202612.parquet",
-   "tamanho": 630929,
-   "sha256": "4905babde4181d8d016bd7867a71ab7a124d5c102abfd179b7bdeb2a23c35af4",
-   "carregado_em": "2026-12-26T00:10:28-03:00"
+   "tamanho": 631079,
+   "sha256": "04834efea42e307e6ef0ea70e702e2d0ad16df11443a8efb26e9768cd44b2c0f",
+   "carregado_em": "2026-12-27T00:11:13-03:00"
   },
   {
    "tabela": "justificativas",
