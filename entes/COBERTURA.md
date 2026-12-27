@@ -8,15 +8,15 @@
 | `entes_migracoes_medicos` | 2026 | 1 | 7.345 | 0,0 MB |
 | `entes_municipio_ano` | 2002 | 1 | 38.920 | 0,2 MB |
 | `entes_municipio_ano` | 2003 | 1 | 38.920 | 0,2 MB |
-| `entes_municipio_ano` | 2004 | 1 | 38.920 | 0,2 MB |
-| `entes_municipio_ano` | 2005 | 1 | 38.948 | 0,2 MB |
-| `entes_municipio_ano` | 2006 | 1 | 38.948 | 0,2 MB |
-| `entes_municipio_ano` | 2007 | 2 | 89.078 | 0,3 MB |
-| `entes_municipio_ano` | 2008 | 2 | 89.078 | 0,3 MB |
-| `entes_municipio_ano` | 2009 | 3 | 177.991 | 0,5 MB |
-| `entes_municipio_ano` | 2010 | 2 | 158.180 | 0,5 MB |
-| `entes_municipio_ano` | 2011 | 3 | 257.331 | 0,7 MB |
-| `entes_municipio_ano` | 2012 | 3 | 195.369 | 0,6 MB |
+| `entes_municipio_ano` | 2004 | 2 | 60.228 | 0,4 MB |
+| `entes_municipio_ano` | 2005 | 2 | 59.928 | 0,4 MB |
+| `entes_municipio_ano` | 2006 | 2 | 60.644 | 0,4 MB |
+| `entes_municipio_ano` | 2007 | 3 | 110.258 | 0,5 MB |
+| `entes_municipio_ano` | 2008 | 3 | 109.278 | 0,5 MB |
+| `entes_municipio_ano` | 2009 | 4 | 199.739 | 0,7 MB |
+| `entes_municipio_ano` | 2010 | 3 | 180.156 | 0,7 MB |
+| `entes_municipio_ano` | 2011 | 4 | 278.867 | 0,9 MB |
+| `entes_municipio_ano` | 2012 | 4 | 216.061 | 0,8 MB |
 | `entes_municipio_ano` | 2013 | 5 | 410.449 | 1,8 MB |
 | `entes_municipio_ano` | 2014 | 6 | 449.211 | 2,0 MB |
 | `entes_municipio_ano` | 2015 | 6 | 444.147 | 2,2 MB |
@@ -79,4 +79,4 @@
 | `entes_uf_ano` | 2025 | 3 | 1.152 | 0,0 MB |
 | `entes_uf_ano` | 2026 | 1 | 270 | 0,0 MB |
 
-Total: 205 arquivos, 34.639.542 linhas, 81,4 MB. Auxiliares (tabelas de códigos): 5 arquivos no release `entes-auxiliares`.
+Total: 214 arquivos, 34.830.858 linhas, 83,3 MB. Auxiliares (tabelas de códigos): 5 arquivos no release `entes-auxiliares`.

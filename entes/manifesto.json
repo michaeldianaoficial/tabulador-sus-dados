@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "entes",
  "titulo": "Painel dos entes (municípios e Estados)",
- "gerado_em": "2026-12-27T19:45:09-03:00",
+ "gerado_em": "2026-12-27T20:01:38-03:00",
  "fonte": {
   "acesso": "público",
   "orgao": "vários (ver a coluna fonte de entes_variaveis)",
@@ -107,6 +107,16 @@
   {
    "tabela": "entes_municipio_ano",
    "ano": "2004",
+   "chave": "finbra",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2004/finbra.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2004/entes_municipio_ano_2004_finbra.parquet",
+   "tamanho": 215983,
+   "sha256": "4785a50150332addd4c6ed0c8332c800496c6d6d4af49b1ac2b008230e8917a8",
+   "linhas": 21308
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2004",
    "chave": "pib",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2004/pib.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2004/entes_municipio_ano_2004_pib.parquet",
@@ -117,12 +127,32 @@
   {
    "tabela": "entes_municipio_ano",
    "ano": "2005",
+   "chave": "finbra",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2005/finbra.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2005/entes_municipio_ano_2005_finbra.parquet",
+   "tamanho": 214414,
+   "sha256": "cbd17af8d0e456f1bd2cbcd3254491901f3a9c7605a605b6a117d57b3dc96650",
+   "linhas": 20980
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2005",
    "chave": "pib",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2005/pib.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2005/entes_municipio_ano_2005_pib.parquet",
    "tamanho": 184605,
    "sha256": "d697da263b8412e6e64827e0df5b3e46c348a7573d901d89b46363f8308fddf6",
    "linhas": 38948
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2006",
+   "chave": "finbra",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2006/finbra.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2006/entes_municipio_ano_2006_finbra.parquet",
+   "tamanho": 221485,
+   "sha256": "5a16b4e112bb6a35582718694a58e47244056f5533c4e241875e37524252cc1e",
+   "linhas": 21696
   },
   {
    "tabela": "entes_municipio_ano",
@@ -147,6 +177,16 @@
   {
    "tabela": "entes_municipio_ano",
    "ano": "2007",
+   "chave": "finbra",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2007/finbra.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2007/entes_municipio_ano_2007_finbra.parquet",
+   "tamanho": 221996,
+   "sha256": "2f58d99f23e784ed2a00f3f6ae25c4517bbbf6d0e6c65fb20d3ef2485d82f0ac",
+   "linhas": 21180
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2007",
    "chave": "pib",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2007/pib.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2007/entes_municipio_ano_2007_pib.parquet",
@@ -167,6 +207,16 @@
   {
    "tabela": "entes_municipio_ano",
    "ano": "2008",
+   "chave": "finbra",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2008/finbra.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2008/entes_municipio_ano_2008_finbra.parquet",
+   "tamanho": 204739,
+   "sha256": "dad34c11e2b022931d7d40e46e16f60c0dfc4bd377be256824ae6a7e5ab4f9d1",
+   "linhas": 20200
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2008",
    "chave": "pib",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2008/pib.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2008/entes_municipio_ano_2008_pib.parquet",
@@ -183,6 +233,16 @@
    "tamanho": 81961,
    "sha256": "5397363132ef357b562f750b18b3829b87e355413ac9e55a9f746c34656df415",
    "linhas": 50130
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2009",
+   "chave": "finbra",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2009/finbra.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2009/entes_municipio_ano_2009_finbra.parquet",
+   "tamanho": 223451,
+   "sha256": "b577fb04bb0f0fc99998624041bb0a8ee2487d8bb53ad97009bbe5c5f06fa896",
+   "linhas": 21748
   },
   {
    "tabela": "entes_municipio_ano",
@@ -217,6 +277,16 @@
   {
    "tabela": "entes_municipio_ano",
    "ano": "2010",
+   "chave": "finbra",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2010/finbra.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2010/entes_municipio_ano_2010_finbra.parquet",
+   "tamanho": 221880,
+   "sha256": "a22993e77d11ce38c5fd5edcfd0459ef6105c736bf5439da203a3ca464c56151",
+   "linhas": 21976
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2010",
    "chave": "pib",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2010/pib.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2010/entes_municipio_ano_2010_pib.parquet",
@@ -233,6 +303,16 @@
    "tamanho": 283125,
    "sha256": "2a5ac33e14d6bae469be59f5568c9cc2ea865cbc6e82e199b16e837f8560c633",
    "linhas": 119056
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2011",
+   "chave": "finbra",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2011/finbra.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2011/entes_municipio_ano_2011_finbra.parquet",
+   "tamanho": 219099,
+   "sha256": "f7849b693ffd700e866683b2e873c1df49efb4f4b9822ee9bbb4146a10534fcf",
+   "linhas": 21536
   },
   {
    "tabela": "entes_municipio_ano",
@@ -263,6 +343,16 @@
    "tamanho": 270865,
    "sha256": "8eefb316bba56f126dc4e98eee09e3ab0f0e1e66131120f8d85fe5d2338e2792",
    "linhas": 117587
+  },
+  {
+   "tabela": "entes_municipio_ano",
+   "ano": "2012",
+   "chave": "finbra",
+   "caminho": "fatos/entes_municipio_ano/ano_arquivo=2012/finbra.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2012/entes_municipio_ano_2012_finbra.parquet",
+   "tamanho": 211071,
+   "sha256": "cc3b73e3c1a22cf7a75eeaf2ef40076c3a98cd16930b9171eba7556fca629f85",
+   "linhas": 20692
   },
   {
    "tabela": "entes_municipio_ano",
@@ -330,8 +420,8 @@
    "chave": "siconfi_dca",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2013/siconfi_dca.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_ano_2013_siconfi_dca.parquet",
-   "tamanho": 875719,
-   "sha256": "e0bfa8a4ff302e07f7a0d5ee483d84f7b89e5f26f770445db03adf19d5c01e9c",
+   "tamanho": 875717,
+   "sha256": "809f55c5ce42c33e3ca36bd46681cc18afe6aa3b2d736ae4f7aa262820a9810d",
    "linhas": 87565
   },
   {
@@ -390,8 +480,8 @@
    "chave": "siconfi_dca",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2014/siconfi_dca.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_ano_2014_siconfi_dca.parquet",
-   "tamanho": 888086,
-   "sha256": "52c537e4acc79960829323b8fa47434eb8c2603255684ae9ac580dd8aca563a5",
+   "tamanho": 888078,
+   "sha256": "18d95194a2f749d4bea833398f53ca1c50598530f4248998235cb359b0be66c5",
    "linhas": 87889
   },
   {
