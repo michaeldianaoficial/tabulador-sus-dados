@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "drg",
  "titulo": "Complexidade das internações do SUS (agrupador adaptado)",
- "gerado_em": "2026-12-26T10:07:20-03:00",
+ "gerado_em": "2026-12-27T11:43:13-03:00",
  "fonte": {
   "acesso": "público (internações) e tradução própria",
   "orgao": "Ministério da Saúde, DATASUS (SIH/SUS); lógica pública de agrupamento da Noruega (NordDRG, Helsedirektoratet), adaptada",
@@ -5205,9 +5205,9 @@
    "nome": "diag_princ_cid10",
    "caminho": "auxiliares/diag_princ_cid10.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/aux_diag_princ_cid10.parquet",
-   "tamanho": 281875,
-   "sha256": "33f2fc7be6384e50ce7b066cd777721286f44b18aaf3939fef82c70102056c2b",
-   "linhas": 14569,
+   "tamanho": 286654,
+   "sha256": "83310e4cce7addc1a844e388e547660f02d32501730fb2da08167faea5ece22c",
+   "linhas": 14627,
    "colunas": {
     "codigo": "VARCHAR",
     "codigo_formatado": "VARCHAR",
@@ -5236,7 +5236,10 @@
     "materna_tipo": "VARCHAR",
     "materna_rmm": "VARCHAR",
     "materna_condicao": "VARCHAR",
-    "fonte_descricao": "VARCHAR"
+    "localizacao_inca_codigo": "SMALLINT",
+    "localizacao_inca": "VARCHAR",
+    "fonte_descricao": "VARCHAR",
+    "equivalente_br": "VARCHAR"
    }
   },
   {
@@ -5322,6 +5325,18 @@
    }
   },
   {
+   "nome": "drg_origens_peso",
+   "caminho": "auxiliares/drg_origens_peso.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/aux_drg_origens_peso.parquet",
+   "tamanho": 925,
+   "sha256": "1bf5ccf579852f147e00c75877e319cee1b5c4cd4a8d46f4eb4269fb4ffbf4b9",
+   "linhas": 7,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
    "nome": "drg_selos",
    "caminho": "auxiliares/drg_selos.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/aux_drg_selos.parquet",
@@ -5349,9 +5364,9 @@
    "nome": "drg_situacoes",
    "caminho": "auxiliares/drg_situacoes.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/aux_drg_situacoes.parquet",
-   "tamanho": 677,
-   "sha256": "a8c19348f2a5d08f99047e38e24e35f3eb941f5c796fe83582a252b18cbf7fce",
-   "linhas": 6,
+   "tamanho": 680,
+   "sha256": "f7db9d54644b430bd4c1709a50965629ab11f4ecfd8dba39fe48a27fb2db3377",
+   "linhas": 7,
    "colunas": {
     "codigo": "SMALLINT",
     "descricao": "VARCHAR"
