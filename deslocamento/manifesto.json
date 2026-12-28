@@ -1,0 +1,344 @@
+{
+ "formato": 1,
+ "conjunto": "deslocamento",
+ "titulo": "Tempo de deslocamento entre municípios (estrada e barco)",
+ "gerado_em": "2026-12-28T18:37:47-03:00",
+ "fonte": {
+  "acesso": "público (dados de entrada) e cálculo próprio",
+  "orgao": "OpenStreetMap (© OpenStreetMap contributors, ODbL); IBGE (Localidades 2022, REGIC 2018 rotas 2021, Ligações rodoviárias e hidroviárias 2016); Ministério da Saúde (CNES, SIH, SIA, SIM, SINASC)",
+  "descricao": "Tempo de deslocamento calculado pelo Tabulador SUS entre a sede do município de residência e o destino (coordenada do estabelecimento no CNES, quando válida, ou a sede do município), só para os pares que aparecem nos dados, e até o serviço habilitado mais próximo por ano. Estrada: carro em fluxo livre (motor Valhalla, malha intermunicipal do OpenStreetMap). Barco: barco de linha (REGIC, 20 km/h) e lancha (Ligações 2016, tempo mínimo), em colunas próprias. Vale o menor.",
+  "licenca": "ODbL 1.0 (ver deslocamento/LICENSE): © OpenStreetMap contributors; IBGE",
+  "metodologia": "tabsus/deslocamento.py e sync-tabsus/derivados/deslocamento_calculo.py",
+  "privacidade": "Só município × município e estabelecimento (coordenada pública do CNES): nenhum domicílio, CEP, pessoa nem contagem de atendimentos por par.",
+  "aviso": "Derivação do Tabulador SUS; não é publicação oficial. Limites: tempo a partir da SEDE do município (o trecho do domicílio até a sede, na zona rural e entre ribeirinhos, não é medido); carro sem trânsito nem espera; foto do ano da malha; barco sem cheia, seca nem sentido da correnteza (segunda etapa)."
+ },
+ "repositorio": "https://github.com/michaeldianaoficial/tabulador-sus-dados",
+ "particao": "caminho relativo ao armazém do Tabulador SUS (fatos/<tabela>/ano_arquivo=AAAA/<arquivo>.parquet)",
+ "tabelas": {
+  "deslocamento_pares": {
+   "rotulo": "Par residência × destino (estabelecimento do CNES ou sede municipal) usado nos dados do SIH, das APAC de oncologia, do SIM e do SINASC: tempo por estrada (OpenStreetMap/Valhalla) e de barco (IBGE), o menor, a faixa, o modo e a fonte",
+   "colunas": {
+    "codigo": "BIGINT",
+    "mun_orig": "INTEGER",
+    "mun_dest": "INTEGER",
+    "cnes": "INTEGER",
+    "destino": "SMALLINT",
+    "km_reta": "DOUBLE",
+    "min_estrada": "DOUBLE",
+    "km_estrada": "DOUBLE",
+    "min_agua_linha": "DOUBLE",
+    "min_agua_rapido": "DOUBLE",
+    "minutos": "DOUBLE",
+    "minutos_lancha": "DOUBLE",
+    "faixa": "SMALLINT",
+    "faixa_lancha": "SMALLINT",
+    "modo": "SMALLINT",
+    "fonte": "SMALLINT",
+    "ano_malha": "SMALLINT",
+    "minutos_aereo": "DOUBLE",
+    "aerodromo_embarque": "VARCHAR",
+    "minutos_taxi_aereo": "DOUBLE",
+    "tfd_modo_origem": "SMALLINT",
+    "tfd_pct_aereo_origem": "DOUBLE",
+    "minutos_seca": "DOUBLE",
+    "trecho_sazonal": "SMALLINT"
+   },
+   "colunas_retiradas": []
+  },
+  "deslocamento_servico": {
+   "rotulo": "Município × ano × serviço-traçador: tempo da sede até o serviço habilitado mais próximo (CNES), até a capital da UF e até a sede da região de saúde, com a população",
+   "colunas": {
+    "uf_arquivo": "VARCHAR",
+    "municipio": "INTEGER",
+    "servico": "SMALLINT",
+    "municipio_servico": "INTEGER",
+    "cnes_servico": "INTEGER",
+    "minutos": "DOUBLE",
+    "km_estrada": "DOUBLE",
+    "faixa": "SMALLINT",
+    "modo": "SMALLINT",
+    "minutos_lancha": "DOUBLE",
+    "no_municipio": "BOOLEAN",
+    "so_barco": "BOOLEAN",
+    "populacao": "INTEGER",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  }
+ },
+ "arquivos": [
+  {
+   "tabela": "deslocamento_pares",
+   "ano": "geral",
+   "chave": "pares",
+   "caminho": "fatos/deslocamento_pares/pares.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-geral/deslocamento_pares_geral_pares.parquet",
+   "tamanho": 33533125,
+   "sha256": "a45971c30975a4dab1a5fe71a3ddf444fa57c9ebba076721841cda2025c83750",
+   "linhas": 1569985
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2008",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2008/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2008/deslocamento_servico_2008_brasil.parquet",
+   "tamanho": 484971,
+   "sha256": "6f7b14fdd94beb82d14ad8c1e7713c95adbbd8cc4211625c2865b08e2e10aeb6",
+   "linhas": 50139
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2009",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2009/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2009/deslocamento_servico_2009_brasil.parquet",
+   "tamanho": 483885,
+   "sha256": "e4a68d381af97468b4f7a4143bfaa8645c849a19d589fe05f392585ff53d9ab0",
+   "linhas": 50139
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2010",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2010/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2010/deslocamento_servico_2010_brasil.parquet",
+   "tamanho": 475212,
+   "sha256": "2f460bdf60658803b53acb66570e94f5a2f9271c92a2e710564f16c279511471",
+   "linhas": 50139
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2011",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2011/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2011/deslocamento_servico_2011_brasil.parquet",
+   "tamanho": 482881,
+   "sha256": "8562c996ab905ff1760c82f408b5b587fb7c3721aa6e8ef76e85c9bdfbf7b7f5",
+   "linhas": 50139
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2012",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2012/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2012/deslocamento_servico_2012_brasil.parquet",
+   "tamanho": 573625,
+   "sha256": "a85615574bf53afbbc32c0f6addba045becbcb43134ad1d6a14a1799b846322f",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2013",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2013/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2013/deslocamento_servico_2013_brasil.parquet",
+   "tamanho": 526751,
+   "sha256": "abc2b555794ff1ed234880a90a8afe77d7c1314ec46f7e69303cce7b0617b1e1",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2014",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2014/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2014/deslocamento_servico_2014_brasil.parquet",
+   "tamanho": 523222,
+   "sha256": "0cbd475fd0473c241cfcda83df611251e51c71d2882c868130c28abd3a7a0da3",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2015",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2015/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2015/deslocamento_servico_2015_brasil.parquet",
+   "tamanho": 514077,
+   "sha256": "4d2997fb24925e2194ce7cd5e30c7f7070e2d972c5b544021801a8843b637211",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2016",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2016/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2016/deslocamento_servico_2016_brasil.parquet",
+   "tamanho": 512870,
+   "sha256": "84bc6253f65c95c1aad3abcadc274d0bbb99fddc0275eaf6f2be1ba315fa7ab4",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2017",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2017/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2017/deslocamento_servico_2017_brasil.parquet",
+   "tamanho": 512923,
+   "sha256": "fb79db18dabba50bb8dbec04469b29c5d2c8d6b533d969d6bf945de98d982468",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2018",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2018/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2018/deslocamento_servico_2018_brasil.parquet",
+   "tamanho": 511721,
+   "sha256": "bff62203edef4d0db4ab4699fd41bb7c8899b9b16984dd1748f75a22b83722a9",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2019",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2019/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2019/deslocamento_servico_2019_brasil.parquet",
+   "tamanho": 511694,
+   "sha256": "3f2f5e607bff94fe0fc3bf94abcdf81f5684a53ee2f568b0a3f8e63613b06882",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2020",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2020/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2020/deslocamento_servico_2020_brasil.parquet",
+   "tamanho": 509501,
+   "sha256": "2eb06d1239003b23f5f47695462b67dbefec6cf52fe25004b2310d568b5e313b",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2021",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2021/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2021/deslocamento_servico_2021_brasil.parquet",
+   "tamanho": 509926,
+   "sha256": "a259594abb7b3655d009dd65e78eea054f4854976b3102f415716cbd05fdbf09",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2022",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2022/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2022/deslocamento_servico_2022_brasil.parquet",
+   "tamanho": 512123,
+   "sha256": "4ef41ed6b138087773a5cffd892f2bf21e8589185007be85c958c433ab0df4f6",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2023",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2023/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2023/deslocamento_servico_2023_brasil.parquet",
+   "tamanho": 512028,
+   "sha256": "d7a7bf6d9326bd4daf83ff66cca299b9e0212f82f2a2fb2e65ec32126f55b328",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2024",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2024/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2024/deslocamento_servico_2024_brasil.parquet",
+   "tamanho": 512851,
+   "sha256": "8c05ecf757cc291fa33adac936f48773ea42fb41d4799b71b2b8202fa817a37f",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2025",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2025/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2025/deslocamento_servico_2025_brasil.parquet",
+   "tamanho": 513798,
+   "sha256": "c51da248372734a507970c168b80275ef3071a2fc5fb838a9dd52c15048b6278",
+   "linhas": 55710
+  },
+  {
+   "tabela": "deslocamento_servico",
+   "ano": "2026",
+   "chave": "brasil",
+   "caminho": "fatos/deslocamento_servico/ano_arquivo=2026/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2026/deslocamento_servico_2026_brasil.parquet",
+   "tamanho": 512046,
+   "sha256": "e8b154c302ad5fd7548840d605d0d4ad2739f08c3a71eb0484c59ccf1e161d1e",
+   "linhas": 55710
+  }
+ ],
+ "auxiliares": [
+  {
+   "nome": "munic_res_municipios",
+   "caminho": "auxiliares/munic_res_municipios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-auxiliares/aux_munic_res_municipios.parquet",
+   "tamanho": 136429,
+   "sha256": "9bd965980148724742c5f2c5c2531de386051cc4adfe69e235af4b3654cbeb1e",
+   "linhas": 6203,
+   "colunas": {
+    "codigo": "INTEGER",
+    "nome": "VARCHAR",
+    "uf_codigo": "SMALLINT",
+    "uf_sigla": "VARCHAR",
+    "uf_nome": "VARCHAR",
+    "regiao_codigo": "SMALLINT",
+    "regiao_nome": "VARCHAR",
+    "capital": "BOOLEAN",
+    "regiao_saude_codigo": "INTEGER",
+    "regiao_saude_nome": "VARCHAR",
+    "macrorregiao_saude_codigo": "INTEGER",
+    "macrorregiao_saude_nome": "VARCHAR",
+    "macrorregiao_interestadual_codigo": "INTEGER",
+    "macrorregiao_interestadual_nome": "VARCHAR",
+    "regiao_metropolitana_codigo": "INTEGER",
+    "regiao_metropolitana_nome": "VARCHAR",
+    "mesorregiao_pndr_codigo": "INTEGER",
+    "mesorregiao_pndr_nome": "VARCHAR",
+    "amazonia_legal": "BOOLEAN",
+    "semiarido": "BOOLEAN",
+    "pantanal": "BOOLEAN",
+    "quilombo_situacao_codigo": "SMALLINT",
+    "quilombo_situacao_nome": "VARCHAR",
+    "indigena_situacao_codigo": "SMALLINT",
+    "indigena_situacao_nome": "VARCHAR",
+    "favela": "BOOLEAN",
+    "fronteira_situacao_codigo": "SMALLINT",
+    "fronteira_situacao_nome": "VARCHAR",
+    "populacao_2022": "INTEGER",
+    "ignorado": "BOOLEAN",
+    "ivs_faixa_codigo": "SMALLINT",
+    "ivs_faixa_nome": "VARCHAR",
+    "idhm_faixa_codigo": "SMALLINT",
+    "idhm_faixa_nome": "VARCHAR"
+   }
+  },
+  {
+   "nome": "uf_arquivo_unidades_federacao",
+   "caminho": "auxiliares/uf_arquivo_unidades_federacao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-auxiliares/aux_uf_arquivo_unidades_federacao.parquet",
+   "tamanho": 1459,
+   "sha256": "8fab821477d4b30e7909474b66b5eec9f40a0b72c5f491080387ee2c1e8224d3",
+   "linhas": 28,
+   "colunas": {
+    "codigo": "VARCHAR",
+    "codigo_ibge": "SMALLINT",
+    "nome": "VARCHAR",
+    "regiao_codigo": "SMALLINT",
+    "regiao_nome": "VARCHAR"
+   }
+  },
+  {
+   "nome": "deslocamento/registro.json",
+   "caminho": "deslocamento/registro.json",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-auxiliares/deslocamento__registro.json",
+   "tamanho": 8440,
+   "sha256": "d5ddcb062f392e57bc07e0e9add5aab808d9c4a3e44f14845c8b26173cb898c2",
+   "linhas": null
+  }
+ ],
+ "licenca": {
+  "arquivo": "deslocamento/LICENSE",
+  "resumo": "ODbL 1.0 (ver deslocamento/LICENSE): © OpenStreetMap contributors; IBGE"
+ }
+}

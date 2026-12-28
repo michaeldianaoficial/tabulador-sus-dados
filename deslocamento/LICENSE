@@ -1,0 +1,17 @@
+Tempo de deslocamento entre municípios (Tabulador SUS)
+
+Esta pasta e os anexos dos releases deslocamento-* são disponibilizados sob a Open Database License (ODbL) v1.0:
+https://opendatacommons.org/licenses/odbl/1-0/ (o conteúdo de cada célula, sob a Database Contents License:
+https://opendatacommons.org/licenses/dbcl/1-0/).
+
+Atribuição obrigatória: © OpenStreetMap contributors (https://www.openstreetmap.org/copyright). Os tempos por
+estrada foram calculados com o motor Valhalla sobre a malha do OpenStreetMap (extrato da Geofabrik), e a base é uma
+Derivative Database da malha do OpenStreetMap: quem a usar ou redistribuir, mesmo alterada, deve manter esta licença
+e a atribuição (share-alike, ODbL 4.4).
+
+Fontes do IBGE (reuso permitido com citação da fonte): Localidades 2022 (sedes municipais); REGIC 2018, base de
+distâncias rodoviárias, hidroviárias e aéreas (rotas de 2021); Ligações rodoviárias e hidroviárias 2016; malha
+municipal (API de malhas). Coordenadas dos estabelecimentos: CNES (Ministério da Saúde), dado público.
+
+Derivação do Tabulador SUS; não é publicação oficial do IBGE, do Ministério da Saúde nem da Fundação OpenStreetMap.
+O código do Tabulador SUS e do coletor é AGPL-3.0; esta licença vale só para os dados desta pasta.
