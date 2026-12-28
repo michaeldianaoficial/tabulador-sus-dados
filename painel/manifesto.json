@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "painel",
  "titulo": "Painel municipal de cruzamentos",
- "gerado_em": "2026-12-27T11:46:47-03:00",
+ "gerado_em": "2026-12-28T06:36:59-03:00",
  "fonte": {
   "acesso": "público",
   "orgao": "vários (IBGE, ANS, Ministério da Saúde, Tesouro Nacional, Fundo Nacional de Saúde, Ministério do Trabalho e Emprego)",
@@ -23,6 +23,7 @@
     "ans_benef_hospitalar": "DOUBLE",
     "ans_trimestres": "SMALLINT",
     "populacao_sus": "DOUBLE",
+    "populacao_sus_nao_calculavel": "SMALLINT",
     "pib": "DOUBLE",
     "pib_populacao": "DOUBLE",
     "pib_per_capita": "DOUBLE",
@@ -87,9 +88,18 @@
     "sih_aih_fora_macro": "DOUBLE",
     "sih_obitos": "DOUBLE",
     "sih_aih_ocorrencia": "DOUBLE",
+    "sih_valor_ocorrencia": "DOUBLE",
+    "sih_valor_ocorrencia_gm": "DOUBLE",
+    "sih_valor_ocorrencia_ge": "DOUBLE",
+    "sih_partos": "DOUBLE",
     "sia_quantidade": "DOUBLE",
     "sia_valor": "DOUBLE",
     "sia_quantidade_residencia": "DOUBLE",
+    "sia_valor_gm": "DOUBLE",
+    "sia_valor_ge": "DOUBLE",
+    "sia_valor_mac_faec": "DOUBLE",
+    "sia_valor_mac_faec_gm": "DOUBLE",
+    "producao_mac_gm": "DOUBLE",
     "aps_ai_registros": "DOUBLE",
     "aps_odonto": "DOUBLE",
     "aps_visitas": "DOUBLE",
@@ -106,6 +116,10 @@
     "cnes_medicos_etp": "DOUBLE",
     "cnes_medicos_residentes": "DOUBLE",
     "cnes_medicos_todos": "DOUBLE",
+    "cnes_medicos_empregados": "DOUBLE",
+    "cnes_medicos_nao_empregados": "DOUBLE",
+    "cnes_medicos_ano_anterior": "DOUBLE",
+    "cnes_medicos_fixados": "DOUBLE",
     "mix_leitos_sus_privado": "DOUBLE",
     "mix_aih": "DOUBLE",
     "mix_aih_privado": "DOUBLE",
@@ -139,6 +153,7 @@
     "situacao_sim": "SMALLINT",
     "situacao_sinasc": "SMALLINT",
     "sinasc_nascidos_vivos": "DOUBLE",
+    "sinasc_partos": "DOUBLE",
     "sinasc_nv_consultas_informadas": "DOUBLE",
     "sinasc_nv_7_consultas": "DOUBLE",
     "sipni_penta_d1": "DOUBLE",
@@ -174,6 +189,10 @@
     "sih_valor_real": "DOUBLE",
     "sia_valor_real": "DOUBLE",
     "ress_valor_identificado_real": "DOUBLE",
+    "sih_valor_ocorrencia_gm_real": "DOUBLE",
+    "sia_valor_gm_real": "DOUBLE",
+    "sia_valor_mac_faec_real": "DOUBLE",
+    "producao_mac_gm_real": "DOUBLE",
     "rais_medicos_massa_rem_real": "DOUBLE",
     "egestor_custeio_aps_real": "DOUBLE",
     "egestor_custeio_acs_real": "DOUBLE",
@@ -193,6 +212,19 @@
     "meses_sinasc": "SMALLINT",
     "meses_egestor": "SMALLINT",
     "ipca_fator": "DOUBLE",
+    "corr_fin_receita_corrente": "SMALLINT",
+    "decl_fin_receita_corrente": "DOUBLE",
+    "corr_fin_receita_corrente_liquida": "SMALLINT",
+    "decl_fin_receita_corrente_liquida": "DOUBLE",
+    "corr_fin_receita_tributaria": "SMALLINT",
+    "decl_fin_receita_tributaria": "DOUBLE",
+    "corr_fin_fpm": "SMALLINT",
+    "decl_fin_fpm": "DOUBLE",
+    "corr_fin_sus_uniao": "SMALLINT",
+    "decl_fin_sus_uniao": "DOUBLE",
+    "corr_fin_sus_estado": "SMALLINT",
+    "decl_fin_sus_estado": "DOUBLE",
+    "corr_fin": "SMALLINT",
     "provisorio": "BOOLEAN",
     "provisorio_fontes": "VARCHAR",
     "ano_arquivo": "BIGINT"
@@ -366,8 +398,8 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2000/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2000/painel_comparacao_estrato_2000_comparacao.parquet",
-   "tamanho": 1351796,
-   "sha256": "d19730b174acb6ec2ef3f355d98e771cc362d1161d9583352bafce065839b538",
+   "tamanho": 1351705,
+   "sha256": "4bec788e41a6ac7a64e1000c97885b2971d8041ebef48995d10c45c74c712a25",
    "linhas": 86888
   },
   {
@@ -376,8 +408,8 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2001/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2001/painel_comparacao_estrato_2001_comparacao.parquet",
-   "tamanho": 1474571,
-   "sha256": "31ad5abbec9426eb997f0aa8239412a517675251471ba87d92c62b7e8ab33903",
+   "tamanho": 1474581,
+   "sha256": "96a0506d14bb09c6a24a7e3abcde9f570f4486d16e3a628d12ff0b27593ca6c0",
    "linhas": 87120
   },
   {
@@ -387,7 +419,7 @@
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2002/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2002/painel_comparacao_estrato_2002_comparacao.parquet",
    "tamanho": 2536887,
-   "sha256": "02036c1e81e35ea3cf9421aa20949eb6d1d0102bbdee46c5c466108d62279b4a",
+   "sha256": "5b66bde1b08c7488c0ffd4a1195e0e1f5d4b90e6cc2d988ec6b2464e7291223b",
    "linhas": 109534
   },
   {
@@ -396,8 +428,8 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2003/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2003/painel_comparacao_estrato_2003_comparacao.parquet",
-   "tamanho": 2515706,
-   "sha256": "805f77c24a04a1fcd7811634fd8c1603a82a6c90e81e3b87df971ff2f24ee0e6",
+   "tamanho": 2515709,
+   "sha256": "1128051dbd6c174de9723d65a3417aba8bf735cdeb2dcc582917e591ac8615cb",
    "linhas": 109574
   },
   {
@@ -406,8 +438,8 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2004/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2004/painel_comparacao_estrato_2004_comparacao.parquet",
-   "tamanho": 2534011,
-   "sha256": "f3e687aeace61d41c3ca03dccef012fc2d6ddb3ee3a0b048b44471fb2b4d4032",
+   "tamanho": 2534010,
+   "sha256": "d879ff4f6fd82e97326eb5846b79ab43c9ad70f20e73659be4e619a087140a67",
    "linhas": 109538
   },
   {
@@ -416,8 +448,8 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2005/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2005/painel_comparacao_estrato_2005_comparacao.parquet",
-   "tamanho": 2694314,
-   "sha256": "7f7bc55f3b3311bad752d16055b87474791acee336680b3f7c1680b34e00b0b0",
+   "tamanho": 2694331,
+   "sha256": "c1fce55c523f68f733d4cfd92a8fe3eabc91933bc8c634b0bcd1dde2e924b340",
    "linhas": 131692
   },
   {
@@ -426,8 +458,8 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2006/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2006/painel_comparacao_estrato_2006_comparacao.parquet",
-   "tamanho": 2756192,
-   "sha256": "8d662cd5c15cf5bcab80921afa9058a3b93e68242a41ca2417995505fdf614a6",
+   "tamanho": 2756177,
+   "sha256": "96d393d4ebda51615e6d9183f14ef050def9fba02d22ff4de7b7238d70544711",
    "linhas": 131702
   },
   {
@@ -436,8 +468,8 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2007/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2007/painel_comparacao_estrato_2007_comparacao.parquet",
-   "tamanho": 3202335,
-   "sha256": "78c1aa5b0b5433c10b4efe280502b64d75a1c2c440998fb9cb52d7b002c40e5a",
+   "tamanho": 3202341,
+   "sha256": "0bb790a4457f59859c3878e8a5dbffd794e492637c958dacb4fd1f95f2e7973e",
    "linhas": 153860
   },
   {
@@ -446,9 +478,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2008/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2008/painel_comparacao_estrato_2008_comparacao.parquet",
-   "tamanho": 5466671,
-   "sha256": "a16fba7b45466100772c659f3c0c56c4da795c7bba6b25590ad98ff938acbaa6",
-   "linhas": 253710
+   "tamanho": 5839020,
+   "sha256": "5f69ded4022cf2420ff09ba676f7eb7061d5da83e75181cd20026df646dbe169",
+   "linhas": 264836
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -456,9 +488,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2009/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2009/painel_comparacao_estrato_2009_comparacao.parquet",
-   "tamanho": 5383637,
-   "sha256": "4322ec9ff8f52b71a47cf783e70125cfcd8da539661c124991057368aa43d88d",
-   "linhas": 253766
+   "tamanho": 5714154,
+   "sha256": "565eb693d88ee8d19dfd0aa06a61ffb6c04a004f0b58dbb5b4ff90d5848eeaab",
+   "linhas": 264894
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -466,9 +498,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2010/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2010/painel_comparacao_estrato_2010_comparacao.parquet",
-   "tamanho": 5720473,
-   "sha256": "dcff218ce1acecd2d9de7307cf97a25898863626b6fe7d6368728937affd4cd4",
-   "linhas": 272240
+   "tamanho": 6037445,
+   "sha256": "747f9923100264fa49058e013082a228af2495333aebadecba26c0a39a58cdb9",
+   "linhas": 283368
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -476,9 +508,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2011/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2011/painel_comparacao_estrato_2011_comparacao.parquet",
-   "tamanho": 5701861,
-   "sha256": "4b66d34bbfe49bf69e18c37f01108be68e1d860e58eaee327796e4a57fd0b1d6",
-   "linhas": 272410
+   "tamanho": 6007165,
+   "sha256": "c77d2dded6ff596528f3b101830b984f28495b21f2dd16cce2ecb8e0769193e9",
+   "linhas": 283538
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -486,9 +518,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2012/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2012/painel_comparacao_estrato_2012_comparacao.parquet",
-   "tamanho": 5698090,
-   "sha256": "e16e4787c69646e8d76c78491c78d40deaaaa47877238e3dadc460b6dfda619e",
-   "linhas": 272084
+   "tamanho": 6019732,
+   "sha256": "fe7803cc4142ba92b6c3741117ac14ff4a87bdb4eda47235a8270235176ef49f",
+   "linhas": 283212
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -496,9 +528,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2013/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2013/painel_comparacao_estrato_2013_comparacao.parquet",
-   "tamanho": 8471670,
-   "sha256": "55c72f5beedf108ee9cc65fa5e18705cf1ab583b40f89e72fc5c1bc73287b66c",
-   "linhas": 383328
+   "tamanho": 8988831,
+   "sha256": "7d8eef65416190bb76992b3c1b7b225bcdd3a2bdbbb2d6cf132c91cf94fb223e",
+   "linhas": 403668
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -506,9 +538,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2014/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2014/painel_comparacao_estrato_2014_comparacao.parquet",
-   "tamanho": 8812398,
-   "sha256": "c066878ccdebdb6cf107899f128dd860e394fb6a60d441d06220024e0a50b06f",
-   "linhas": 393960
+   "tamanho": 9174835,
+   "sha256": "9d58130856ad7c0c6d755a882eee5e24981ce86b52da90ffae45c18ef116b468",
+   "linhas": 412774
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -516,9 +548,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2015/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2015/painel_comparacao_estrato_2015_comparacao.parquet",
-   "tamanho": 8830381,
-   "sha256": "9d6582a4cc1765e6e42f246fc2996f8e53103b9ba480a2f4f49636c8541ca6fa",
-   "linhas": 394388
+   "tamanho": 9150272,
+   "sha256": "94df487c5c006d92640945afbede8c15937fd6abbde5aa55fd19365715f21ae4",
+   "linhas": 413882
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -526,9 +558,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2016/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2016/painel_comparacao_estrato_2016_comparacao.parquet",
-   "tamanho": 32327875,
-   "sha256": "8b784e1a0eef5d6c307f2dd3b2fdc06828139f4d487da15550ca125bbb3b5d48",
-   "linhas": 1116503
+   "tamanho": 33659370,
+   "sha256": "d365506711ed45d6037009a749ea13cfea1f188b6e7ee668d54748694041a692",
+   "linhas": 1175291
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -536,9 +568,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2017/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2017/painel_comparacao_estrato_2017_comparacao.parquet",
-   "tamanho": 34814919,
-   "sha256": "5c50ac6e597580b8809c5624e8104b378b347b9fc30b6fd758f7de83edc8c656",
-   "linhas": 1152345
+   "tamanho": 36954601,
+   "sha256": "4d4c195d3754f93a8d60a820452f1540af770e42f83d7e900cfc6c3f9053726f",
+   "linhas": 1249131
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -546,9 +578,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2018/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2018/painel_comparacao_estrato_2018_comparacao.parquet",
-   "tamanho": 33988555,
-   "sha256": "499d51d9547530e419e88a7e32b4636d6f1e6fcf670ebc640c431d1387eaacb9",
-   "linhas": 1152662
+   "tamanho": 37593028,
+   "sha256": "269a38eb9c181d193cb1e3dede2b24fa9a14d10af4d9e8a176ab8aa15cf93427",
+   "linhas": 1284686
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -556,9 +588,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2019/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2019/painel_comparacao_estrato_2019_comparacao.parquet",
-   "tamanho": 34086930,
-   "sha256": "fdc9c3e7bf7d685d6eeb649db66d0720f476d1cae0123c15df2b84d40a9ee034",
-   "linhas": 1152190
+   "tamanho": 37377631,
+   "sha256": "442709d16b1bb52f9401ae7a20605adc44937bbe4f624c16b007d78fc8900124",
+   "linhas": 1284778
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -566,9 +598,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2020/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2020/painel_comparacao_estrato_2020_comparacao.parquet",
-   "tamanho": 10355323,
-   "sha256": "3b0652adcc46056911b287eade1e91fbfc542afa0e65dca472d56cb18509d7b1",
-   "linhas": 440258
+   "tamanho": 11392367,
+   "sha256": "5a1509bb2614d4ed67e5c0787c9fb613b57b72a402319425e39d4db5815e8da1",
+   "linhas": 482044
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -576,9 +608,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2021/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2021/painel_comparacao_estrato_2021_comparacao.parquet",
-   "tamanho": 10360596,
-   "sha256": "5f5330b54d048de0f256a68adbcf665f54a2b0d4e485d10b8b2365ce74c2b925",
-   "linhas": 440962
+   "tamanho": 11419452,
+   "sha256": "0e952e8ff7f52176f7bcda25fa6bfc960e890edd48370e47e53dfd40b1ed846d",
+   "linhas": 482842
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -586,9 +618,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2022/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2022/painel_comparacao_estrato_2022_comparacao.parquet",
-   "tamanho": 34527544,
-   "sha256": "16b0146650f5e6353b22d0357caf3bdd8fe38d9fe864b31cf9c06bb63850723a",
-   "linhas": 1152376
+   "tamanho": 38714896,
+   "sha256": "db506324d89a019c1799b79e64f41890a7e25719e68d7fb9ba11bc9884394fbe",
+   "linhas": 1278782
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -596,9 +628,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2023/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2023/painel_comparacao_estrato_2023_comparacao.parquet",
-   "tamanho": 33841469,
-   "sha256": "67bbc98870c481045ab44b3f97d619fe23d8712e0e8209a99f0e1c6922505a6a",
-   "linhas": 1151921
+   "tamanho": 37652925,
+   "sha256": "d241d283c59becb868adcee800e25acdf5def8a52afdc0952051d0ec82e45b56",
+   "linhas": 1278653
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -606,9 +638,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2024/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2024/painel_comparacao_estrato_2024_comparacao.parquet",
-   "tamanho": 40696808,
-   "sha256": "31b43e74c84e5805811f1445fe14c57385bf8a488fcbcfc272a0694880a8a3b5",
-   "linhas": 1384022
+   "tamanho": 44338724,
+   "sha256": "f1038054c24d9c7ef20a3d3f24e5243bc00464c6b67f5736925b1523b57b3e9d",
+   "linhas": 1513184
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -616,9 +648,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2025/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2025/painel_comparacao_estrato_2025_comparacao.parquet",
-   "tamanho": 40726525,
-   "sha256": "0261bcea79874e843d5231efa82e14e7f44c6fc6f5355e33b24a072b71ed8190",
-   "linhas": 1385293
+   "tamanho": 44279748,
+   "sha256": "bf963283c7cc77824238d890ef55998854ad3508da4decebe15d456a4ebdaa1e",
+   "linhas": 1515085
   },
   {
    "tabela": "painel_comparacao_estrato",
@@ -626,9 +658,9 @@
    "chave": "comparacao",
    "caminho": "fatos/painel_comparacao_estrato/ano_arquivo=2026/comparacao.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2026/painel_comparacao_estrato_2026_comparacao.parquet",
-   "tamanho": 6330741,
-   "sha256": "1e283943bdeab258b87bfdac9795f4a33ac473925ba1a1a4031952382ab72b5a",
-   "linhas": 295834
+   "tamanho": 6787308,
+   "sha256": "c4fba2e887af2569285f058dfd8cdbafd9784c8cf8f8364f0e7bb6e497537d1e",
+   "linhas": 317366
   },
   {
    "tabela": "painel_cuba_mes",
@@ -667,7 +699,7 @@
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2002/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2002/painel_mediana_brasil_2002_medianas.parquet",
    "tamanho": 792,
-   "sha256": "27c62daac08aff60c6d09d3e5a2f2287d7df20dfcfcf8e44ddb5cf16aa8abba4",
+   "sha256": "ae0938eea9416bda927f9c2c5f12589ce8d69d1aca3c0f2eafeb105630f944ab",
    "linhas": 10
   },
   {
@@ -707,7 +739,7 @@
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2006/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2006/painel_mediana_brasil_2006_medianas.parquet",
    "tamanho": 840,
-   "sha256": "60cab86be1120543bc8825a31132ce69796bc3b4cd08dc962de81bc1dfab7915",
+   "sha256": "c4e291357598b586c75bf85d6aeffac1153d7840c9e98b3ed1648ffca7c9f319",
    "linhas": 12
   },
   {
@@ -717,7 +749,7 @@
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2007/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2007/painel_mediana_brasil_2007_medianas.parquet",
    "tamanho": 895,
-   "sha256": "383b80b8c6f18876e2d0a582a46d7cfcb61a3e3a617d9e88d83255d156786042",
+   "sha256": "9e474d5cfda150357fab422c8e486f9a3d94b36074f99d716fd299bd61bec64b",
    "linhas": 14
   },
   {
@@ -726,9 +758,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2008/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2008/painel_mediana_brasil_2008_medianas.parquet",
-   "tamanho": 1089,
-   "sha256": "96d12c879c1ca3da181944ff7ee1848a6e8eca83094d54b8d1293ac4158f578a",
-   "linhas": 23
+   "tamanho": 1120,
+   "sha256": "4ec4389be9a8157ee982d8a5497ec23b0ef4160aa3a087b4d46974a0b6bedd72",
+   "linhas": 24
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -736,9 +768,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2009/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2009/painel_mediana_brasil_2009_medianas.parquet",
-   "tamanho": 1090,
-   "sha256": "4e6668175eaca87df4d3554cc5ac397b8fd028f1580c4a2134b47b83d4e2d8b2",
-   "linhas": 23
+   "tamanho": 1117,
+   "sha256": "88d8bdef68d6e80732a6bde3f11ffa0bfa179477695a772e465e19cf8f919812",
+   "linhas": 24
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -746,9 +778,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2010/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2010/painel_mediana_brasil_2010_medianas.parquet",
-   "tamanho": 1138,
-   "sha256": "160d7b9ba6c429ceda2a4625aaa376a7ad698c07daeb79b1c6ed80b1663e3a3d",
-   "linhas": 25
+   "tamanho": 1166,
+   "sha256": "015e5ba02a678ac58e74a0b4db3ca01423dea52c42b3a2300f8565f5054bd521",
+   "linhas": 26
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -756,9 +788,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2011/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2011/painel_mediana_brasil_2011_medianas.parquet",
-   "tamanho": 1138,
-   "sha256": "3919298cefbbb6608e2343f94a58f9eb6eee2854ef9bf51f5129f28db9512091",
-   "linhas": 25
+   "tamanho": 1166,
+   "sha256": "67f643133b0dea42633edb314d7c5a82a9f39f3f4ad7787f05c90d528c57d8fc",
+   "linhas": 26
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -766,9 +798,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2012/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2012/painel_mediana_brasil_2012_medianas.parquet",
-   "tamanho": 1135,
-   "sha256": "5bdc86337d2e886ad8efcd7a45fb5ee97be7d188cb2cf8093ce725dd5039a8cc",
-   "linhas": 25
+   "tamanho": 1159,
+   "sha256": "d7409fdaf21582f55bcd45603ae95f3310766e2d6e566ba470861ed96c0c626b",
+   "linhas": 26
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -776,9 +808,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2013/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2013/painel_mediana_brasil_2013_medianas.parquet",
-   "tamanho": 1390,
-   "sha256": "19dfbb2152703f3fd7c6fc237373038dd91276e26ebcd19f70113ec995a31701",
-   "linhas": 35
+   "tamanho": 1447,
+   "sha256": "029fc1389a70decd7f0df96016e5a320db466d06c0abd45b56fe9769d3a27899",
+   "linhas": 37
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -786,9 +818,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2014/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2014/painel_mediana_brasil_2014_medianas.parquet",
-   "tamanho": 1412,
-   "sha256": "a7c67fcaa4f94be895b0adfb02b8958847da6043c1550d14cf78085b789ea710",
-   "linhas": 36
+   "tamanho": 1467,
+   "sha256": "eba13d191c3564167d535952cba4e6e611d9d1ab146977c1bd08fe4dc0464d8a",
+   "linhas": 38
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -796,9 +828,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2015/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2015/painel_mediana_brasil_2015_medianas.parquet",
-   "tamanho": 1403,
-   "sha256": "fe4a94e5676432e649c22c5bb076e5d20d91a46f5c1d84378211e46abea408ac",
-   "linhas": 36
+   "tamanho": 1457,
+   "sha256": "585dec634d1fe374ea3ef8e744f667d3edd2ebff2504c98224c412548f8e0905",
+   "linhas": 38
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -806,9 +838,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2016/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2016/painel_mediana_brasil_2016_medianas.parquet",
-   "tamanho": 1520,
-   "sha256": "ebf4628dc80d608ea47ce910c5a2bdfe0b41c6be6b6f1e516fe9efd50a4d3c2e",
-   "linhas": 40
+   "tamanho": 1576,
+   "sha256": "c5e4594d12151d9996c1f0372edf57a96e32592e3474a835934247a66d7d4f30",
+   "linhas": 42
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -816,9 +848,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2017/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2017/painel_mediana_brasil_2017_medianas.parquet",
-   "tamanho": 1542,
-   "sha256": "10409bae65c8a76303cf4ff1de0a028540b906b6b2f30c09bab6839a73ae9c8f",
-   "linhas": 41
+   "tamanho": 1620,
+   "sha256": "15a942fdef8a01fdb104db8e85207ef97974c637a4ffef04c91667bfa325e664",
+   "linhas": 44
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -826,9 +858,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2018/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2018/painel_mediana_brasil_2018_medianas.parquet",
-   "tamanho": 1549,
-   "sha256": "f7be5e28a57bdb6eaab2ee16723e3e36cdb85d4fd42126995d835bb55f02f847",
-   "linhas": 41
+   "tamanho": 1643,
+   "sha256": "90d5166a480d24e58a4a839ac4220a099f72857ee04e08389c305b2a5c551722",
+   "linhas": 45
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -836,9 +868,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2019/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2019/painel_mediana_brasil_2019_medianas.parquet",
-   "tamanho": 1546,
-   "sha256": "8ada90bb0fe0cd530b7e1b70dc03d4801a0ed983c4f75f5fb5484a1c86ad4c18",
-   "linhas": 41
+   "tamanho": 1642,
+   "sha256": "ec4fe40ff141b5c1fea7dddf73c41b6c14a01bc1ab4c16d97e2050401479894f",
+   "linhas": 45
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -846,9 +878,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2020/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2020/painel_mediana_brasil_2020_medianas.parquet",
-   "tamanho": 1541,
-   "sha256": "e7d20481477125206462b23f635e30147861508490231908056f1c21b4979d89",
-   "linhas": 41
+   "tamanho": 1644,
+   "sha256": "12ee333f2180891f8c5adb15b17d418a89766aef3534d831412170be831863c2",
+   "linhas": 45
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -856,9 +888,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2021/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2021/painel_mediana_brasil_2021_medianas.parquet",
-   "tamanho": 1531,
-   "sha256": "30205269741a980d83bac6371bea0aa1248236b316806cbda485ec0a13a342e5",
-   "linhas": 41
+   "tamanho": 1639,
+   "sha256": "37a7b1edd696895e3ab51bd0c4b0f0fcba7e6a5b113fc9fc0289efa222527d8c",
+   "linhas": 45
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -866,9 +898,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2022/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2022/painel_mediana_brasil_2022_medianas.parquet",
-   "tamanho": 1520,
-   "sha256": "6e891e63c23a4f9e476953a6da087ab14b63e9f04b4ca801913625c416190d08",
-   "linhas": 41
+   "tamanho": 1621,
+   "sha256": "74f6d2ef4708b02fa9f6f2c48baaf329f8a6e551951460233d0d59a3c8e54eeb",
+   "linhas": 45
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -876,9 +908,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2023/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2023/painel_mediana_brasil_2023_medianas.parquet",
-   "tamanho": 1536,
-   "sha256": "92ceb0c2988230e6c22e96e969eee5581bb31237b4b7e9e7270069844093defe",
-   "linhas": 41
+   "tamanho": 1641,
+   "sha256": "4819e419b7d6e8f21106a293769c7038b26c20191cf5e5607b0abf205f5b9662",
+   "linhas": 45
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -886,9 +918,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2024/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2024/painel_mediana_brasil_2024_medianas.parquet",
-   "tamanho": 1625,
-   "sha256": "700eeb94fe05e87bed613428e8e02d3334ce5477d17b44c987ab202b4ad2fe22",
-   "linhas": 48
+   "tamanho": 1738,
+   "sha256": "e392834b531ea4577a4514f6dff203f1b423e05ba2fee65f11905192a58f187d",
+   "linhas": 52
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -896,9 +928,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2025/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2025/painel_mediana_brasil_2025_medianas.parquet",
-   "tamanho": 1640,
-   "sha256": "c9f597e52424f9de4c83bbb0f82f8571c0a391edba48c912a892a3162c97904e",
-   "linhas": 48
+   "tamanho": 1749,
+   "sha256": "ac36fd143d91a39cbc509438616105552c365761ddf61fcda40a40cb5c155adb",
+   "linhas": 52
   },
   {
    "tabela": "painel_mediana_brasil",
@@ -906,9 +938,9 @@
    "chave": "medianas",
    "caminho": "fatos/painel_mediana_brasil/ano_arquivo=2026/medianas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2026/painel_mediana_brasil_2026_medianas.parquet",
-   "tamanho": 1214,
-   "sha256": "8864aef8b8254e18edf7d7f88d721c5e66640a17a50582000d06109a4c94adbd",
-   "linhas": 27
+   "tamanho": 1260,
+   "sha256": "0ca5eee2b487995c9cfed1666c36137eb54d34c239858050dfd9842ad0f9d52b",
+   "linhas": 29
   },
   {
    "tabela": "painel_municipio_ano",
@@ -916,8 +948,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2000/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2000/painel_municipio_ano_2000_painel.parquet",
-   "tamanho": 299869,
-   "sha256": "fcd6911cc78e63c151613e4d4ca66fcde7efed05c086cef819cb24420582d22c",
+   "tamanho": 318092,
+   "sha256": "a94f350036835d806afbfcc27c7d24a3e7e4f37084137c8b484436a7bd4e1cde",
    "linhas": 5570
   },
   {
@@ -926,8 +958,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2001/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2001/painel_municipio_ano_2001_painel.parquet",
-   "tamanho": 300424,
-   "sha256": "37159793b9c1b706ed8ef1ee6975b7f8e9a2b4710099d971328eb6d819eb3f78",
+   "tamanho": 318530,
+   "sha256": "d7c72231426a2ff2d5be72a84f70a0dbd4768db8773a00dc1511086b06fe73ce",
    "linhas": 5570
   },
   {
@@ -936,8 +968,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2002/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2002/painel_municipio_ano_2002_painel.parquet",
-   "tamanho": 427862,
-   "sha256": "9ce26a8c8a59d4e9f7f00b33532ecd66c8d060c4be97167eb6d2463a1fb48877",
+   "tamanho": 445943,
+   "sha256": "c91fa6e44da7ea2e32faab2f69a2e8fbdc16793890190da6faae3308629dc0d2",
    "linhas": 5570
   },
   {
@@ -946,8 +978,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2003/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2003/painel_municipio_ano_2003_painel.parquet",
-   "tamanho": 426282,
-   "sha256": "069d69d71a950b5acfb4aae6a9bf486d02c6eade6b72d630203e4adaeb1926cc",
+   "tamanho": 444196,
+   "sha256": "7be8d7196f9bd878b3459d1e3965b05a2ea232b450caeb6638e099074a86c4d6",
    "linhas": 5570
   },
   {
@@ -956,8 +988,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2004/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2004/painel_municipio_ano_2004_painel.parquet",
-   "tamanho": 428300,
-   "sha256": "d97a0593b4ba2b33812de9369eda33ac924a00fc599a91ade31bd7296f1396ee",
+   "tamanho": 616227,
+   "sha256": "a0c370217614a32b47d562c2a3fb6ece46be7f490f17431b4f2071c159ab8f9a",
    "linhas": 5570
   },
   {
@@ -966,8 +998,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2005/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2005/painel_municipio_ano_2005_painel.parquet",
-   "tamanho": 460948,
-   "sha256": "6f24acdd40f58d80faa1e679d31743f2c40daa2c8f8535648d14c3c83ba3b68e",
+   "tamanho": 646868,
+   "sha256": "1a1765c1b9dab27cea1e60c30a602e394526e4c148d12fd0a5acd7a1efc6493d",
    "linhas": 5570
   },
   {
@@ -976,8 +1008,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2006/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2006/painel_municipio_ano_2006_painel.parquet",
-   "tamanho": 476732,
-   "sha256": "dbf92f773d1a573f46b706a6a87d82d294e71f72ce49f34945d4a44e89f5e55b",
+   "tamanho": 664234,
+   "sha256": "272dc30233068c8c7b7bb2446cfa8f4a4be66ffa2d16cdb508dee27c1ab07830",
    "linhas": 5570
   },
   {
@@ -986,8 +1018,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2007/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2007/painel_municipio_ano_2007_painel.parquet",
-   "tamanho": 499484,
-   "sha256": "f74d8789a9fbec87a6da5e4c7a38b4b291646a6aaf8f48eb3176267d84c69f48",
+   "tamanho": 695883,
+   "sha256": "d701171ec54067ba1e27772baa6224bb1ab717731a145b1e490f8e05a5b1f122",
    "linhas": 5570
   },
   {
@@ -996,8 +1028,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2008/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2008/painel_municipio_ano_2008_painel.parquet",
-   "tamanho": 794068,
-   "sha256": "ddf1959f61923aee8114f75bc0aca760982efb268f2baf7fb00a01cb8259fe64",
+   "tamanho": 1229969,
+   "sha256": "37d1fa2f0dfa5c8d4f34acfd42ba3fda83b94148aa2afdca5946e18bc9a417b0",
    "linhas": 5570
   },
   {
@@ -1006,8 +1038,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2009/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2009/painel_municipio_ano_2009_painel.parquet",
-   "tamanho": 835955,
-   "sha256": "14960641f6b4827a168988b2141da68300eb9c3d2861be561a13510ffebe28fe",
+   "tamanho": 1289001,
+   "sha256": "6f29acbd7bd39c5d9fc6e1ad9c1f96d11b5691838974e390dc23ca286762a609",
    "linhas": 5570
   },
   {
@@ -1016,8 +1048,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2010/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2010/painel_municipio_ano_2010_painel.parquet",
-   "tamanho": 942753,
-   "sha256": "2083c3dfdcbec2752fefcfd28e665de4164b6248f124d5cfa21fb19590c0858c",
+   "tamanho": 1361838,
+   "sha256": "768e48b46fcfb54fb78bc92f8ea269404598dd84e7a38c8fa8e55d05768c404e",
    "linhas": 5570
   },
   {
@@ -1026,8 +1058,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2011/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2011/painel_municipio_ano_2011_painel.parquet",
-   "tamanho": 946426,
-   "sha256": "2d0428f7740f5352b2809f3dc711a80580e542f18b2da483783e802b4e3165f0",
+   "tamanho": 1377200,
+   "sha256": "5b1b0dca8aded7d777354ee291dc8dffa407388012caa39b3957872d9f62f7d1",
    "linhas": 5570
   },
   {
@@ -1036,8 +1068,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2012/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2012/painel_municipio_ano_2012_painel.parquet",
-   "tamanho": 946929,
-   "sha256": "2de918481725c3de95e42d6271f62a12610f1be34aea9921296e0ef692e55504",
+   "tamanho": 1379601,
+   "sha256": "941168367a2f51ba2db01ee98851452689a6a54e9df9a16614ce6d244d344159",
    "linhas": 5570
   },
   {
@@ -1046,8 +1078,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2013/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2013/painel_municipio_ano_2013_painel.parquet",
-   "tamanho": 2173690,
-   "sha256": "8a502f698c508988ccbc544f86ecd958219ffc4e99f9632fc50aea6af412c08e",
+   "tamanho": 2625471,
+   "sha256": "ef0564d71a93fc4afe9e972f6bef3f16ecb19fc01e555393fbc8c6776fcf90f9",
    "linhas": 5570
   },
   {
@@ -1056,8 +1088,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2014/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2014/painel_municipio_ano_2014_painel.parquet",
-   "tamanho": 2307300,
-   "sha256": "dd2b428230d673e2ed6019bcdcbe11716391292253367cd26c2d4f774e6ac187",
+   "tamanho": 2757576,
+   "sha256": "d9c7149f60e00bab596d1cc73a75387bd2ae225b70b646f5e5dcb4905158c786",
    "linhas": 5570
   },
   {
@@ -1066,8 +1098,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2015/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2015/painel_municipio_ano_2015_painel.parquet",
-   "tamanho": 2332076,
-   "sha256": "f02acffe5c51c11cd5202f2534ec893c7c13272d03c77c15f4966b9ed9bd22c5",
+   "tamanho": 2794764,
+   "sha256": "b0f8558c18565690c17c52f3dbceab04bc82ba9adf1d1d1912d1870bfb4f8123",
    "linhas": 5570
   },
   {
@@ -1076,8 +1108,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2016/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2016/painel_municipio_ano_2016_painel.parquet",
-   "tamanho": 2405604,
-   "sha256": "515e706a792dfac0c2622027c3f95d072d1dfaa3158053df0bb0087ffc544039",
+   "tamanho": 2874152,
+   "sha256": "5127c3985e78d70865388e1e8b0cd26c147d5d1892593b1d47ae58047692faa1",
    "linhas": 5570
   },
   {
@@ -1086,8 +1118,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2017/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2017/painel_municipio_ano_2017_painel.parquet",
-   "tamanho": 2499566,
-   "sha256": "0cebd074284d419d12d5a8b8c80428c478f80f86323932a91cf0d6d3b3af6215",
+   "tamanho": 2985953,
+   "sha256": "51d5bbd9f8df63324127ea48b8d96444bb417bfad26389b7eeca12560a71ccf9",
    "linhas": 5570
   },
   {
@@ -1096,8 +1128,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2018/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2018/painel_municipio_ano_2018_painel.parquet",
-   "tamanho": 2524755,
-   "sha256": "22d75ca568b12aadef08a274ee3c2453f50693c7f64e182b3a267a80a4a7af8f",
+   "tamanho": 3027735,
+   "sha256": "4a068a6e82b2374f21110574f26854678a5cc4204739609d960692f5db432176",
    "linhas": 5570
   },
   {
@@ -1106,8 +1138,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2019/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2019/painel_municipio_ano_2019_painel.parquet",
-   "tamanho": 2517970,
-   "sha256": "29907837abd42086a49969b84e2bd0be9698db874a080c9a86e66bf91484a44b",
+   "tamanho": 3027612,
+   "sha256": "a5b759001eaabdb74d85a1d7f1c89356925eddc8618f1c1f5ced1d3951aa72f4",
    "linhas": 5570
   },
   {
@@ -1116,8 +1148,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2020/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2020/painel_municipio_ano_2020_painel.parquet",
-   "tamanho": 2585757,
-   "sha256": "0968521bf719e3152f5c1fb075d3cf2c7993cf2a71ff3f5c5068a8113f7b1d4a",
+   "tamanho": 3099873,
+   "sha256": "2a3b647ea994a77105e87da97e30c7f30d34b868bbee2390f9e886fbd4ac8013",
    "linhas": 5570
   },
   {
@@ -1126,8 +1158,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2021/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2021/painel_municipio_ano_2021_painel.parquet",
-   "tamanho": 2640944,
-   "sha256": "ca93663366754d4d9d08e351f5b1c0ebb6e87c3d386f0a18ece5666cdbf7bab1",
+   "tamanho": 3160908,
+   "sha256": "45ec45672da0029c757a348a730fd37266f533a2b75855459c88e43b8e5971af",
    "linhas": 5570
   },
   {
@@ -1136,8 +1168,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2022/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2022/painel_municipio_ano_2022_painel.parquet",
-   "tamanho": 2629056,
-   "sha256": "11f03a773973d6db2b3138c2a89e80cfe090ba6e6e014ec70195218f21eff8c7",
+   "tamanho": 3156920,
+   "sha256": "1ca1141ac42dfe01f7a05149b6ec02dbea97e88eaabf54f41e601207732ca405",
    "linhas": 5570
   },
   {
@@ -1146,8 +1178,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2023/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2023/painel_municipio_ano_2023_painel.parquet",
-   "tamanho": 2626661,
-   "sha256": "5c27e5a2e73a6eb4e18a59abd5af91ee34beffb5892c5a582a91a158d1c0e0f8",
+   "tamanho": 3168212,
+   "sha256": "d7e27ccf81ad856b444bac83a35376b9233d1938c1e24493a558eb6a1829ca77",
    "linhas": 5570
   },
   {
@@ -1156,8 +1188,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2024/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2024/painel_municipio_ano_2024_painel.parquet",
-   "tamanho": 2817513,
-   "sha256": "c7ddf74200143d34826e8246bf719b5c2216b9e832787d9343614de9c96cad67",
+   "tamanho": 3370360,
+   "sha256": "156cd2f42a252803b0358d747923e415287efd74179b9b9ffbcad3b9ad2ef13c",
    "linhas": 5570
   },
   {
@@ -1166,8 +1198,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2025/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2025/painel_municipio_ano_2025_painel.parquet",
-   "tamanho": 2865559,
-   "sha256": "81d0648bb9b37fcec610340e422ffe7893e0e2f31a0abf59cab1362686da2cbc",
+   "tamanho": 3426041,
+   "sha256": "3bcb5c19c2c2e06fa6ee7e431da3d20c24cda74bc13e64a0192f3d4ef3cfd7a0",
    "linhas": 5571
   },
   {
@@ -1176,8 +1208,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2026/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2026/painel_municipio_ano_2026_painel.parquet",
-   "tamanho": 1309610,
-   "sha256": "8c89a479f69f9d12b116a5987bcd0aee1d05b8a67019f84e5aeb5e56cb1fe878",
+   "tamanho": 1542747,
+   "sha256": "799b5744be56cad194249caec28e046e3cb880353a85c183b6c552fe428c97ec",
    "linhas": 5571
   },
   {
@@ -1196,8 +1228,8 @@
    "nome": "entes_variaveis",
    "caminho": "auxiliares/entes_variaveis.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-auxiliares/aux_entes_variaveis.parquet",
-   "tamanho": 23237,
-   "sha256": "98b7d80b1b222ad518bd4a6917b73945dcfe98e940974611e1feeeca5c16960d",
+   "tamanho": 23600,
+   "sha256": "f038f7daaf4c4fcf22abb8d3b618205314215060103216c126b6666f04c28bd3",
    "linhas": 281,
    "colunas": {
     "codigo": "VARCHAR",
@@ -1525,8 +1557,8 @@
    "nome": "painel_municipio/registro.json",
    "caminho": "painel_municipio/registro.json",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-auxiliares/painel_municipio__registro.json",
-   "tamanho": 5030,
-   "sha256": "de8bc952e05838e52ba156c0aee55d964c510b8aec294ab07b7cce79249c8730",
+   "tamanho": 5032,
+   "sha256": "820efc8ac437a58ca3a074e16cbaa59a21760bf8736a3502bb426afe14c64a72",
    "linhas": null
   }
  ]
