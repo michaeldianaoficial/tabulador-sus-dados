@@ -1,0 +1,1411 @@
+{
+ "formato": 1,
+ "conjunto": "ligacao",
+ "titulo": "Ligação AIH × APAC por paciente (agregados, experimental)",
+ "gerado_em": "2026-12-28T18:38:59-03:00",
+ "fonte": {
+  "acesso": "público (AIH e APAC) e ligação própria",
+  "orgao": "Ministério da Saúde, DATASUS (SIH/SUS e SIA/SUS)",
+  "descricao": "Agregados da ligação probabilística por paciente entre as AIH (RD e SP do SIH/SUS) e as APAC de quimioterapia, radioterapia e terapia renal substitutiva (SIA/SUS), feita pelo Tabulador SUS a partir do FTP público do DATASUS: o RD não tem CNS nem data de nascimento, e a ligação usa CEP de residência, sexo, município e idade, no mesmo padrão de avaliabilidade da ligação de episódios (CEP de logradouro; hospital e município com até metade das AIH com CEP genérico). Método e viabilidade: docs/ligacao_aih_apac.md do Tabulador SUS.",
+  "ftp": "ftp://ftp.datasus.gov.br/dissemin/publicos/",
+  "privacidade": "Só agregados por estabelecimento × ano e por município de residência × ano: nenhuma linha por paciente, AIH ou APAC, nenhum pseudônimo (HMAC), CEP, data exata, número da AIH ou sal. Supressão (padrão dos episódios): linha com menos de 10 (AIH, cirurgias ou pacientes) é somada nas demais do município (só estabelecimentos), da UF ou do país (agrupamento 1, 2 ou 3); a sobra do país com menos de 10 absorve as menores linhas até chegar a 10 (supressão complementar: nenhuma célula pequena sai por subtração). As medidas da ligação saem só com 10 ou mais avaliáveis na linha (ligacao_avaliavel). O cruzamento estabelecimento × município de residência fica só na máquina do coletor.",
+  "aviso": "Derivação experimental do Tabulador SUS; não é publicação oficial do Ministério da Saúde. Ligação probabilística: tem falsos positivos (estimados pelo placebo de sexo trocado) e muitos falsos negativos; vale só para as AIH avaliáveis. A urgência na quimioterapia é experimental (8% a 19% de falsos positivos) e não serve para comparar locais."
+ },
+ "repositorio": "https://github.com/michaeldianaoficial/tabulador-sus-dados",
+ "particao": "caminho relativo ao armazém do Tabulador SUS (fatos/<tabela>/ano_arquivo=AAAA/<arquivo>.parquet)",
+ "tabelas": {
+  "ligacao_nefrologia_estabelecimento": {
+   "rotulo": "Hospital × ano: internações de doença renal crônica e as de provável falta de vaga ambulatorial em terapia renal substitutiva (o paciente começa a TRS ambulatorial logo depois da alta)",
+   "colunas": {
+    "uf_arquivo": "VARCHAR",
+    "munic_estab": "INTEGER",
+    "cnes": "INTEGER",
+    "agrupamento": "SMALLINT",
+    "estabelecimentos": "INTEGER",
+    "hospital_avaliavel": "SMALLINT",
+    "ligacao_avaliavel": "SMALLINT",
+    "aih": "BIGINT",
+    "aih_hd_sem_trs": "BIGINT",
+    "aih_longas": "BIGINT",
+    "dias": "BIGINT",
+    "aih_cep_generico": "BIGINT",
+    "aih_local_nao_avaliavel": "BIGINT",
+    "aih_avaliaveis": "BIGINT",
+    "aih_nao_avaliaveis": "BIGINT",
+    "ligadas": "BIGINT",
+    "ambiguas": "BIGINT",
+    "em_trs_antes": "BIGINT",
+    "inicia_trs_apos_alta": "BIGINT",
+    "dias_inicia_trs_apos_alta": "BIGINT",
+    "inicia_trs_apos_alta_longa": "BIGINT",
+    "trs_fora_janela": "BIGINT",
+    "sem_ligacao": "BIGINT",
+    "placebo_unicas": "BIGINT",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  },
+  "ligacao_nefrologia_municipio": {
+   "rotulo": "Município de residência × ano: as mesmas medidas",
+   "colunas": {
+    "uf_res": "SMALLINT",
+    "munic_res": "INTEGER",
+    "agrupamento": "SMALLINT",
+    "municipios": "INTEGER",
+    "municipio_avaliavel": "SMALLINT",
+    "ligacao_avaliavel": "SMALLINT",
+    "aih": "BIGINT",
+    "aih_hd_sem_trs": "BIGINT",
+    "aih_longas": "BIGINT",
+    "dias": "BIGINT",
+    "aih_cep_generico": "BIGINT",
+    "aih_local_nao_avaliavel": "BIGINT",
+    "aih_avaliaveis": "BIGINT",
+    "aih_nao_avaliaveis": "BIGINT",
+    "ligadas": "BIGINT",
+    "ambiguas": "BIGINT",
+    "em_trs_antes": "BIGINT",
+    "inicia_trs_apos_alta": "BIGINT",
+    "dias_inicia_trs_apos_alta": "BIGINT",
+    "inicia_trs_apos_alta_longa": "BIGINT",
+    "trs_fora_janela": "BIGINT",
+    "sem_ligacao": "BIGINT",
+    "placebo_unicas": "BIGINT",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  },
+  "ligacao_oncologia_estabelecimento": {
+   "rotulo": "Hospital × ano: cirurgias oncológicas (AIH) com a quimio ou radioterapia (APAC) do mesmo paciente antes ou depois",
+   "colunas": {
+    "uf_arquivo": "VARCHAR",
+    "munic_estab": "INTEGER",
+    "cnes": "INTEGER",
+    "agrupamento": "SMALLINT",
+    "estabelecimentos": "INTEGER",
+    "hospital_avaliavel": "SMALLINT",
+    "ligacao_avaliavel": "SMALLINT",
+    "cirurgias": "BIGINT",
+    "aih_cep_generico": "BIGINT",
+    "aih_local_nao_avaliavel": "BIGINT",
+    "aih_avaliaveis": "BIGINT",
+    "aih_nao_avaliaveis": "BIGINT",
+    "ligadas": "BIGINT",
+    "ambiguas": "BIGINT",
+    "neoadjuvancia": "BIGINT",
+    "continua_depois": "BIGINT",
+    "adjuvancia_6m": "BIGINT",
+    "adjuvancia_12m": "BIGINT",
+    "meses_ate_adjuvancia": "BIGINT",
+    "com_quimio_depois": "BIGINT",
+    "com_radio_depois": "BIGINT",
+    "placebo_unicas": "BIGINT",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  },
+  "ligacao_oncologia_municipio": {
+   "rotulo": "Município de residência × ano: as mesmas medidas",
+   "colunas": {
+    "uf_res": "SMALLINT",
+    "munic_res": "INTEGER",
+    "agrupamento": "SMALLINT",
+    "municipios": "INTEGER",
+    "municipio_avaliavel": "SMALLINT",
+    "ligacao_avaliavel": "SMALLINT",
+    "cirurgias": "BIGINT",
+    "aih_cep_generico": "BIGINT",
+    "aih_local_nao_avaliavel": "BIGINT",
+    "aih_avaliaveis": "BIGINT",
+    "aih_nao_avaliaveis": "BIGINT",
+    "ligadas": "BIGINT",
+    "ambiguas": "BIGINT",
+    "neoadjuvancia": "BIGINT",
+    "continua_depois": "BIGINT",
+    "adjuvancia_6m": "BIGINT",
+    "adjuvancia_12m": "BIGINT",
+    "meses_ate_adjuvancia": "BIGINT",
+    "com_quimio_depois": "BIGINT",
+    "com_radio_depois": "BIGINT",
+    "placebo_unicas": "BIGINT",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  },
+  "ligacao_oncologia_quimio_estabelecimento": {
+   "rotulo": "Estabelecimento da quimioterapia × ano: pacientes em quimioterapia com internação de urgência (EXPERIMENTAL: 8% a 19% de falsos positivos; não compare locais)",
+   "colunas": {
+    "uf_arquivo": "VARCHAR",
+    "munic_estab": "INTEGER",
+    "cnes": "INTEGER",
+    "agrupamento": "SMALLINT",
+    "estabelecimentos": "INTEGER",
+    "ligacao_avaliavel": "SMALLINT",
+    "pacientes_quimio": "BIGINT",
+    "pacientes_cep_generico": "BIGINT",
+    "pacientes_quimio_avaliaveis": "BIGINT",
+    "pacientes_com_internacao_urgencia": "BIGINT",
+    "aih_urgencia": "BIGINT",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  },
+  "ligacao_oncologia_quimio_municipio": {
+   "rotulo": "Município de residência × ano: as mesmas medidas (EXPERIMENTAL)",
+   "colunas": {
+    "uf_res": "SMALLINT",
+    "munic_res": "INTEGER",
+    "agrupamento": "SMALLINT",
+    "municipios": "INTEGER",
+    "municipio_avaliavel": "SMALLINT",
+    "ligacao_avaliavel": "SMALLINT",
+    "pacientes_quimio": "BIGINT",
+    "pacientes_cep_generico": "BIGINT",
+    "pacientes_quimio_avaliaveis": "BIGINT",
+    "pacientes_com_internacao_urgencia": "BIGINT",
+    "aih_urgencia": "BIGINT",
+    "ano_arquivo": "BIGINT"
+   },
+   "colunas_retiradas": []
+  }
+ },
+ "arquivos": [
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2008",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2008/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2008/ligacao_nefrologia_estabelecimento_2008_brasil.parquet",
+   "tamanho": 11508,
+   "sha256": "e6455a6fd572e8a00796c9c28e51721c284260727a357a4c55e96e25b85b5cc0",
+   "linhas": 280
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2009",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2009/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2009/ligacao_nefrologia_estabelecimento_2009_brasil.parquet",
+   "tamanho": 12135,
+   "sha256": "c0606024feb89dbb65b1d13da296775e1191fb29fa9acff6a8ea62f4733c3cd2",
+   "linhas": 303
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2010",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2010/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2010/ligacao_nefrologia_estabelecimento_2010_brasil.parquet",
+   "tamanho": 12417,
+   "sha256": "ecd7151382c4702d14fa7ba9162dff6ce88c267782e574b8e25c6e8e4bbeeeee",
+   "linhas": 324
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2011",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2011/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2011/ligacao_nefrologia_estabelecimento_2011_brasil.parquet",
+   "tamanho": 13031,
+   "sha256": "f0739561e382f0329ea0cc8555a526479839fb7a76c87d9121869bc83c9105ec",
+   "linhas": 348
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2012",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2012/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2012/ligacao_nefrologia_estabelecimento_2012_brasil.parquet",
+   "tamanho": 12809,
+   "sha256": "c632ec45b323e6d8b6889ebacdc971ab85630509663bd348738c506b6d213577",
+   "linhas": 346
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2013",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2013/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2013/ligacao_nefrologia_estabelecimento_2013_brasil.parquet",
+   "tamanho": 13171,
+   "sha256": "762c70c1c5640ab69fc551a23f10a1032b78cbebe4bae6a4df2044301a475577",
+   "linhas": 371
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2014",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2014/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2014/ligacao_nefrologia_estabelecimento_2014_brasil.parquet",
+   "tamanho": 14567,
+   "sha256": "7213f8439baa2c21b614b1c22e643bfeee2835c1592ab03a2f85a21da4cd6809",
+   "linhas": 415
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2015",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2015/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2015/ligacao_nefrologia_estabelecimento_2015_brasil.parquet",
+   "tamanho": 15072,
+   "sha256": "53fe02bdbfe2610793b0f33794e5e24a19016650f808741a79bd00d058b5faef",
+   "linhas": 434
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2016",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2016/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2016/ligacao_nefrologia_estabelecimento_2016_brasil.parquet",
+   "tamanho": 15786,
+   "sha256": "077ecdac3ebb8f00de4da6dd46b812335c9c5a5f4c353af8c24d3f563a11e437",
+   "linhas": 468
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2017",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2017/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2017/ligacao_nefrologia_estabelecimento_2017_brasil.parquet",
+   "tamanho": 16099,
+   "sha256": "23693d59fc38b0d68451d9dcea4487ac17cc0adce4cddc00fb26ecf578113003",
+   "linhas": 488
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2018",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2018/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2018/ligacao_nefrologia_estabelecimento_2018_brasil.parquet",
+   "tamanho": 17028,
+   "sha256": "fb122dd1200f22e57c554a3d4be28712afb029b509d14363e8b38d0fe8399488",
+   "linhas": 510
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2019",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2019/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2019/ligacao_nefrologia_estabelecimento_2019_brasil.parquet",
+   "tamanho": 18188,
+   "sha256": "304e37178301124130111cb9ca2118739b60f126fa71f15ddbbb04b236586a62",
+   "linhas": 551
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2020",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2020/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2020/ligacao_nefrologia_estabelecimento_2020_brasil.parquet",
+   "tamanho": 17755,
+   "sha256": "ac92eadcc09378036cc4a8af9ce1eaa049b7a17076826c0be4765377e390b3fb",
+   "linhas": 527
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2021",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2021/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2021/ligacao_nefrologia_estabelecimento_2021_brasil.parquet",
+   "tamanho": 18273,
+   "sha256": "3bfe7efb16b8cc34298ae14f7483fed4984774d92359d6dedf44ae49d10e8467",
+   "linhas": 546
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2022",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2022/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2022/ligacao_nefrologia_estabelecimento_2022_brasil.parquet",
+   "tamanho": 20393,
+   "sha256": "6cd861785825394f90b228eab6aee30bc69bf1ca1a405b2f3fea05078e74ae0c",
+   "linhas": 630
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2023",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2023/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2023/ligacao_nefrologia_estabelecimento_2023_brasil.parquet",
+   "tamanho": 21494,
+   "sha256": "1c5455ef50d6f8779764f4d3030e30d39888f7246382d4105d4553c45196e8c4",
+   "linhas": 683
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2024",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2024/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2024/ligacao_nefrologia_estabelecimento_2024_brasil.parquet",
+   "tamanho": 21882,
+   "sha256": "872744991cdc64893e17b67101414e0b5711a0692a05770c08edfa4b0a4b1b21",
+   "linhas": 700
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2025",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2025/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2025/ligacao_nefrologia_estabelecimento_2025_brasil.parquet",
+   "tamanho": 22837,
+   "sha256": "115a17ca46097635cab16d7dae99b067481da9e6f5f85e3b2f32c429d6c02585",
+   "linhas": 751
+  },
+  {
+   "tabela": "ligacao_nefrologia_estabelecimento",
+   "ano": "2026",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_estabelecimento/ano_arquivo=2026/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2026/ligacao_nefrologia_estabelecimento_2026_brasil.parquet",
+   "tamanho": 20584,
+   "sha256": "75a6d44207b26ee1a891cbccb60039ed77af8e5d1cf368074e017c3f656331c1",
+   "linhas": 681
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2008",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2008/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2008/ligacao_nefrologia_municipio_2008_brasil.parquet",
+   "tamanho": 9201,
+   "sha256": "ee992dc79c1d3a0ef95a59c87f826464da936e05b9ce90d49420007b7711c32c",
+   "linhas": 191
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2009",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2009/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2009/ligacao_nefrologia_municipio_2009_brasil.parquet",
+   "tamanho": 9559,
+   "sha256": "befb35298f88cab18554fa56eac306010ec342325fdf851281fbdea3cfc00a7a",
+   "linhas": 208
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2010",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2010/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2010/ligacao_nefrologia_municipio_2010_brasil.parquet",
+   "tamanho": 9790,
+   "sha256": "74fbab2894ee3a41920dbcaf304c489f0dcf772f019215057ea65b306362a6b1",
+   "linhas": 216
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2011",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2011/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2011/ligacao_nefrologia_municipio_2011_brasil.parquet",
+   "tamanho": 10166,
+   "sha256": "217e0a85d9a38dbcb8eea82979b365f716d8e56c14b31f553c1cf988e307900c",
+   "linhas": 239
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2012",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2012/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2012/ligacao_nefrologia_municipio_2012_brasil.parquet",
+   "tamanho": 9897,
+   "sha256": "a2a62ae642ee63738893c74af631e08f41e9c9424ed10994a6966bc23659aabe",
+   "linhas": 228
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2013",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2013/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2013/ligacao_nefrologia_municipio_2013_brasil.parquet",
+   "tamanho": 10683,
+   "sha256": "6088b049db5b26c161bc8ef3f25f4014858643d9418c7dbc867b046ffba8897f",
+   "linhas": 267
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2014",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2014/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2014/ligacao_nefrologia_municipio_2014_brasil.parquet",
+   "tamanho": 11604,
+   "sha256": "8af86188731d4f36c896b25a6eb7809a705aaf4a8175b4bb4e20981d759b51eb",
+   "linhas": 308
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2015",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2015/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2015/ligacao_nefrologia_municipio_2015_brasil.parquet",
+   "tamanho": 11883,
+   "sha256": "6a5b645c7b12eda753b668bf395747b79432c47ef4e6ae4c971ebe62fe1cb68c",
+   "linhas": 317
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2016",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2016/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2016/ligacao_nefrologia_municipio_2016_brasil.parquet",
+   "tamanho": 12985,
+   "sha256": "3ec1eda0ddb64efe96ff640cffd98c4af281e9a08eb793580cfd85c1b460fa26",
+   "linhas": 366
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2017",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2017/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2017/ligacao_nefrologia_municipio_2017_brasil.parquet",
+   "tamanho": 13516,
+   "sha256": "fb4d2744b06a0c5d42339a31ada7c49facc1debf56eb1ea0e7e618023484f58c",
+   "linhas": 398
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2018",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2018/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2018/ligacao_nefrologia_municipio_2018_brasil.parquet",
+   "tamanho": 13905,
+   "sha256": "90abc085259834be7c0b4f5be66c56e7a314b80ff0f2c8acb2ab290a5e01a342",
+   "linhas": 418
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2019",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2019/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2019/ligacao_nefrologia_municipio_2019_brasil.parquet",
+   "tamanho": 14928,
+   "sha256": "31c4c407be4f17bb2238ff65dc96846c563ef670b48614a1b81ab42aebe36f48",
+   "linhas": 466
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2020",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2020/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2020/ligacao_nefrologia_municipio_2020_brasil.parquet",
+   "tamanho": 14368,
+   "sha256": "0b68340a02689f7e28e7d89d6f82a7c2a272868c56fa1a8b5a6688868cdc73b4",
+   "linhas": 432
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2021",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2021/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2021/ligacao_nefrologia_municipio_2021_brasil.parquet",
+   "tamanho": 14909,
+   "sha256": "264d9205afc420012f58aa8df5ca61f9bbdf5455efb10aa32a31ef35ca4f6a93",
+   "linhas": 459
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2022",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2022/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2022/ligacao_nefrologia_municipio_2022_brasil.parquet",
+   "tamanho": 17502,
+   "sha256": "7d1a8ec980e8ebd3f6a64804cb58fb6feff9c611d5878f30cb38227915ada030",
+   "linhas": 565
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2023",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2023/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2023/ligacao_nefrologia_municipio_2023_brasil.parquet",
+   "tamanho": 18400,
+   "sha256": "ba2ad179e39e9d202c6a95c377b2dc5da57a164161e865e93326cd34da727476",
+   "linhas": 614
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2024",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2024/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2024/ligacao_nefrologia_municipio_2024_brasil.parquet",
+   "tamanho": 18790,
+   "sha256": "9237c72725b52988c526e51565b4784e2201a3f0fd98282d51fa52b64c096fd7",
+   "linhas": 633
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2025",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2025/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2025/ligacao_nefrologia_municipio_2025_brasil.parquet",
+   "tamanho": 19481,
+   "sha256": "a61fde667a56d5bc023bbb5c33fdf9702e9e316d37131d6266a6b134856f3311",
+   "linhas": 673
+  },
+  {
+   "tabela": "ligacao_nefrologia_municipio",
+   "ano": "2026",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_nefrologia_municipio/ano_arquivo=2026/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2026/ligacao_nefrologia_municipio_2026_brasil.parquet",
+   "tamanho": 16978,
+   "sha256": "c22b57d4c995add91ffba192515acd88e6e6b050075388ffc3675b1a4a00dd65",
+   "linhas": 570
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2008",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2008/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2008/ligacao_oncologia_estabelecimento_2008_brasil.parquet",
+   "tamanho": 10119,
+   "sha256": "8788b2a83b7834d46cbcd0a4a1a7db51866a3cd9d9bc2d065e2cd12fda86995a",
+   "linhas": 245
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2009",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2009/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2009/ligacao_oncologia_estabelecimento_2009_brasil.parquet",
+   "tamanho": 10169,
+   "sha256": "3fb566d0011a403da7f66779e8c37d2af6295e83504cdcf2a6545d42a7125e31",
+   "linhas": 244
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2010",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2010/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2010/ligacao_oncologia_estabelecimento_2010_brasil.parquet",
+   "tamanho": 10519,
+   "sha256": "e3ab9237c6b7dd75daa692db6a3eaf003055f1a95ecb2534a5e4f4e50dbf8d0b",
+   "linhas": 257
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2011",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2011/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2011/ligacao_oncologia_estabelecimento_2011_brasil.parquet",
+   "tamanho": 10600,
+   "sha256": "0f18ea82b4c67bdd11c03a4e0ddf0e7cf995e1df94240c871d4e0ccacb8fc5d4",
+   "linhas": 262
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2012",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2012/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2012/ligacao_oncologia_estabelecimento_2012_brasil.parquet",
+   "tamanho": 10948,
+   "sha256": "68045d37397f4528ba60c41138ba5a8d94c3e3d3632d6c2288bda9c656f98c3e",
+   "linhas": 269
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2013",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2013/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2013/ligacao_oncologia_estabelecimento_2013_brasil.parquet",
+   "tamanho": 11153,
+   "sha256": "cc5967756b50ae58fcfe93eb7e828857aab9353fe86444b6f61a162e1171d5db",
+   "linhas": 278
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2014",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2014/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2014/ligacao_oncologia_estabelecimento_2014_brasil.parquet",
+   "tamanho": 11230,
+   "sha256": "fd099db9cee46e364f89f59b357c250cacee6f50c1273abebbe8625c36a7b1d8",
+   "linhas": 282
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2015",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2015/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2015/ligacao_oncologia_estabelecimento_2015_brasil.parquet",
+   "tamanho": 11333,
+   "sha256": "2b3cfb90bc8e97e61a18834967436ea1a506e4c777407e443a994a684c728af5",
+   "linhas": 284
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2016",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2016/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2016/ligacao_oncologia_estabelecimento_2016_brasil.parquet",
+   "tamanho": 11609,
+   "sha256": "5ab7d9a0a349d34ca450c1ebcc48e850c853dabe17d622c937bd5edb4de4f512",
+   "linhas": 291
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2017",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2017/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2017/ligacao_oncologia_estabelecimento_2017_brasil.parquet",
+   "tamanho": 11945,
+   "sha256": "3b856d3d390b9a95bf0d1e00031738d0b6793be12b60a3d7b04167903c916053",
+   "linhas": 303
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2018",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2018/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2018/ligacao_oncologia_estabelecimento_2018_brasil.parquet",
+   "tamanho": 12133,
+   "sha256": "c70883f11ac37f4204f8a73beba20d520b6990379e52ad1fd115d3b48bc9286e",
+   "linhas": 309
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2019",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2019/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2019/ligacao_oncologia_estabelecimento_2019_brasil.parquet",
+   "tamanho": 12195,
+   "sha256": "244271c4bfa099f184f45dde4b963b391cb2c5efac1ce0ae892c6a03a8546f57",
+   "linhas": 312
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2020",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2020/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2020/ligacao_oncologia_estabelecimento_2020_brasil.parquet",
+   "tamanho": 12286,
+   "sha256": "ebc20eea4a01939e7991f1c8eb70d1cf2843f3c3525f02d82a890aa4c0f0c265",
+   "linhas": 310
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2021",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2021/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2021/ligacao_oncologia_estabelecimento_2021_brasil.parquet",
+   "tamanho": 12429,
+   "sha256": "8bb2f00ee523a7b35623e1b9fd8f49b6da673a0a383ba32e1d7763b18598a508",
+   "linhas": 318
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2022",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2022/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2022/ligacao_oncologia_estabelecimento_2022_brasil.parquet",
+   "tamanho": 12421,
+   "sha256": "3636d6335f97fc8c9c739536b16fb5f084c44ddb12b0064e67b068300096d629",
+   "linhas": 319
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2023",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2023/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2023/ligacao_oncologia_estabelecimento_2023_brasil.parquet",
+   "tamanho": 12607,
+   "sha256": "be32f047947b9e29920f397acb9ead1c07ba2df4d2bf9fdfff337a5b866e14bc",
+   "linhas": 328
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2024",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2024/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2024/ligacao_oncologia_estabelecimento_2024_brasil.parquet",
+   "tamanho": 13418,
+   "sha256": "18402f2019dbc6afc2502a1dabaeb62acacc1c4e159520d30e6724c080b331a9",
+   "linhas": 346
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2025",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2025/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2025/ligacao_oncologia_estabelecimento_2025_brasil.parquet",
+   "tamanho": 14034,
+   "sha256": "aff54ead81f15a1cd8528fad7589551fb4ea46b7153693d44c7c88bf509c4abd",
+   "linhas": 367
+  },
+  {
+   "tabela": "ligacao_oncologia_estabelecimento",
+   "ano": "2026",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_estabelecimento/ano_arquivo=2026/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2026/ligacao_oncologia_estabelecimento_2026_brasil.parquet",
+   "tamanho": 13777,
+   "sha256": "e4f131f22eaff4a726bbd6ab2312994f6a1f6988954e60c8ab5ca4c65d57c27a",
+   "linhas": 376
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2008",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2008/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2008/ligacao_oncologia_municipio_2008_brasil.parquet",
+   "tamanho": 20903,
+   "sha256": "c011e8425bb756ea994a69f56a285a10284b9a856efcb41a9cda82134a6a3c46",
+   "linhas": 1398
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2009",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2009/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2009/ligacao_oncologia_municipio_2009_brasil.parquet",
+   "tamanho": 20750,
+   "sha256": "add1997fc167f5a50cab6edba0b391755b540f7a2ca5ed555e18e7ba9c06016d",
+   "linhas": 1362
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2010",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2010/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2010/ligacao_oncologia_municipio_2010_brasil.parquet",
+   "tamanho": 20830,
+   "sha256": "352a4bed74a0870fc0164836072f1067a4571e8a97e667fe68ff6f004d08db0f",
+   "linhas": 1358
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2011",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2011/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2011/ligacao_oncologia_municipio_2011_brasil.parquet",
+   "tamanho": 20980,
+   "sha256": "138718b84bc25e468928cda98c454f62208a9ed0d7ba1a48a0fe07ccd0779e20",
+   "linhas": 1365
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2012",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2012/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2012/ligacao_oncologia_municipio_2012_brasil.parquet",
+   "tamanho": 21661,
+   "sha256": "a5f3a6b84e71c4d6a1474edb0d97c96a02ee2387a856e08591c84a219a87fc4e",
+   "linhas": 1396
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2013",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2013/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2013/ligacao_oncologia_municipio_2013_brasil.parquet",
+   "tamanho": 25229,
+   "sha256": "c58d024a9a0d73e602ae46547e189aabf35040245255ee0d5cf61bf8a02b4ee1",
+   "linhas": 1819
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2014",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2014/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2014/ligacao_oncologia_municipio_2014_brasil.parquet",
+   "tamanho": 26280,
+   "sha256": "7225c4dc63876e64dcb3f8979cfb36e76e3de7e6ccb6f5af1c4f1701f588f5f3",
+   "linhas": 1931
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2015",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2015/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2015/ligacao_oncologia_municipio_2015_brasil.parquet",
+   "tamanho": 26992,
+   "sha256": "bfb5648c199d3a5250454f783b727717d6482c726385b05676a06b2a18ae9edd",
+   "linhas": 2006
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2016",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2016/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2016/ligacao_oncologia_municipio_2016_brasil.parquet",
+   "tamanho": 27920,
+   "sha256": "d5ab3a7aec4ff9da9d23357f8f3ef430069361d9f2169e6be6253e9aefad3614",
+   "linhas": 2080
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2017",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2017/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2017/ligacao_oncologia_municipio_2017_brasil.parquet",
+   "tamanho": 29436,
+   "sha256": "bae7b15eb13b97a5d36f0d46471529565e352dfd111860c3d39715fefa47fe06",
+   "linhas": 2269
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2018",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2018/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2018/ligacao_oncologia_municipio_2018_brasil.parquet",
+   "tamanho": 30466,
+   "sha256": "0ac8fc7ba9336c6f7e80ab9efff3a79392a10d0f9a7278393a4d064741a4a8ce",
+   "linhas": 2395
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2019",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2019/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2019/ligacao_oncologia_municipio_2019_brasil.parquet",
+   "tamanho": 31197,
+   "sha256": "80d12008180428b60fef76e766d28910eae98def9cc9810bdf117ef3f3b28144",
+   "linhas": 2488
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2020",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2020/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2020/ligacao_oncologia_municipio_2020_brasil.parquet",
+   "tamanho": 30052,
+   "sha256": "348caeb56f8cd707b31e2fa742f0afe3668a3744bb49d4f79aafb560799486e5",
+   "linhas": 2226
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2021",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2021/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2021/ligacao_oncologia_municipio_2021_brasil.parquet",
+   "tamanho": 30845,
+   "sha256": "0fdbc6f3dbd02cf16b55ea1834fe00e8586774663175f1d4b4b86d98de2777c4",
+   "linhas": 2337
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2022",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2022/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2022/ligacao_oncologia_municipio_2022_brasil.parquet",
+   "tamanho": 32986,
+   "sha256": "12854a4b69688e65118bc347a9467c0469a95788cc10fa3e2e676130d8ed9e3c",
+   "linhas": 2602
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2023",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2023/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2023/ligacao_oncologia_municipio_2023_brasil.parquet",
+   "tamanho": 34531,
+   "sha256": "0b8bcdceba0f3fb3fbc7e54fe0409ead45e346d47c8b0dd64294b93900a98b34",
+   "linhas": 2724
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2024",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2024/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2024/ligacao_oncologia_municipio_2024_brasil.parquet",
+   "tamanho": 36685,
+   "sha256": "2db7b3578832f23a667885f7d1a68030a7c54c1795b71bbe1d94db7224c8553f",
+   "linhas": 2941
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2025",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2025/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2025/ligacao_oncologia_municipio_2025_brasil.parquet",
+   "tamanho": 38743,
+   "sha256": "1a9e74e0efe955496b60ac7370d7494d657d3125431dad46d68c2a252fd95a5d",
+   "linhas": 3113
+  },
+  {
+   "tabela": "ligacao_oncologia_municipio",
+   "ano": "2026",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_municipio/ano_arquivo=2026/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2026/ligacao_oncologia_municipio_2026_brasil.parquet",
+   "tamanho": 34743,
+   "sha256": "f8e52710ad50605438c9e4590c1334ec766b25235791dbe6770b9ee0937fa302",
+   "linhas": 2712
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2008",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2008/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2008/ligacao_oncologia_quimio_estabelecimento_2008_brasil.parquet",
+   "tamanho": 6043,
+   "sha256": "e67adde4b098795e35bf3b5d14a98d7d8b9fabdd9cc76b820abc12a87129ec50",
+   "linhas": 262
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2009",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2009/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2009/ligacao_oncologia_quimio_estabelecimento_2009_brasil.parquet",
+   "tamanho": 6275,
+   "sha256": "cb7e0866c782b34f57cd085b7f15b1c2890294f0b81bb16167003f4b81f93a85",
+   "linhas": 276
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2010",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2010/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2010/ligacao_oncologia_quimio_estabelecimento_2010_brasil.parquet",
+   "tamanho": 6079,
+   "sha256": "73e55cdd906a6c0827c39db24cc6fc8f162ef35e5ddf84f1eef006053e2d4c48",
+   "linhas": 253
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2011",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2011/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2011/ligacao_oncologia_quimio_estabelecimento_2011_brasil.parquet",
+   "tamanho": 6231,
+   "sha256": "54dc3093ca3dbff6b4651459bfd5885598c437b455c3a1e76914c00339c01f2c",
+   "linhas": 258
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2012",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2012/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2012/ligacao_oncologia_quimio_estabelecimento_2012_brasil.parquet",
+   "tamanho": 6297,
+   "sha256": "4b97af1bb82b7692fa1418194c995298d9e99f969f7722479c78204be3736698",
+   "linhas": 266
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2013",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2013/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2013/ligacao_oncologia_quimio_estabelecimento_2013_brasil.parquet",
+   "tamanho": 6449,
+   "sha256": "940779d733b6adb9b74e6d347106fcbfbe8336852b9bd9d23584146278aa4e70",
+   "linhas": 270
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2014",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2014/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2014/ligacao_oncologia_quimio_estabelecimento_2014_brasil.parquet",
+   "tamanho": 6525,
+   "sha256": "3e9e84e7c89785fba6b4206683c71bc747c7210a6f6286664f2080a3dc94f15c",
+   "linhas": 274
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2015",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2015/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2015/ligacao_oncologia_quimio_estabelecimento_2015_brasil.parquet",
+   "tamanho": 6588,
+   "sha256": "fb836dcaf97d5aa0f7d5c31beb73af9f8333d342dbf38ba2c615092d7e35d16e",
+   "linhas": 275
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2016",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2016/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2016/ligacao_oncologia_quimio_estabelecimento_2016_brasil.parquet",
+   "tamanho": 6798,
+   "sha256": "0f407ab6e08c7890db48d44227bf14492ae4208a414d217a57f0fee86af2ca23",
+   "linhas": 283
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2017",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2017/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2017/ligacao_oncologia_quimio_estabelecimento_2017_brasil.parquet",
+   "tamanho": 6922,
+   "sha256": "de445ace7ca61a1974e57c05219c01faf5966f027021a55dc2cdb030bc77ec40",
+   "linhas": 298
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2018",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2018/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2018/ligacao_oncologia_quimio_estabelecimento_2018_brasil.parquet",
+   "tamanho": 6974,
+   "sha256": "9181a5fbb0e17a82263314c865e8a2b1e904415b4ec4e31653b0a7364e6f343f",
+   "linhas": 300
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2019",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2019/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2019/ligacao_oncologia_quimio_estabelecimento_2019_brasil.parquet",
+   "tamanho": 7119,
+   "sha256": "08ae64971362cc39b8e90345ad6d81f530cdc29617e49a10b4fd5ac1ac20ee80",
+   "linhas": 307
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2020",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2020/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2020/ligacao_oncologia_quimio_estabelecimento_2020_brasil.parquet",
+   "tamanho": 7114,
+   "sha256": "2e17c62fcba22f5e5aaa920b3c2c586da6ffe69e099ec21176a9a5e9f03e1ee5",
+   "linhas": 303
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2021",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2021/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2021/ligacao_oncologia_quimio_estabelecimento_2021_brasil.parquet",
+   "tamanho": 7126,
+   "sha256": "d4cba9387a2e5334463c2fe6e520c37f1c30a9f2e8e1f0e6f4a101a109af2c67",
+   "linhas": 307
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2022",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2022/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2022/ligacao_oncologia_quimio_estabelecimento_2022_brasil.parquet",
+   "tamanho": 7308,
+   "sha256": "98f4112058a8df0425a1782f4ddbf080863cfa84159da3303b711040895c7b87",
+   "linhas": 310
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2023",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2023/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2023/ligacao_oncologia_quimio_estabelecimento_2023_brasil.parquet",
+   "tamanho": 7233,
+   "sha256": "27de7318057cf87888c3312ade8a531c98af90358efc0f3fb92186125360cdb8",
+   "linhas": 313
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2024",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2024/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2024/ligacao_oncologia_quimio_estabelecimento_2024_brasil.parquet",
+   "tamanho": 7512,
+   "sha256": "8061c64cbf1721f9feab2a0abfa1f50358df205f787ebc9e906dbe6bb4dd1806",
+   "linhas": 322
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2025",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2025/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2025/ligacao_oncologia_quimio_estabelecimento_2025_brasil.parquet",
+   "tamanho": 7412,
+   "sha256": "cb6f44fc21d27b1c59927c82c797dfe3587e1b0e7614c6ec1d9ed15d08f62fa2",
+   "linhas": 314
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_estabelecimento",
+   "ano": "2026",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2026/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2026/ligacao_oncologia_quimio_estabelecimento_2026_brasil.parquet",
+   "tamanho": 7112,
+   "sha256": "fbf330315637df550e8eb09ec50d34ba04b610b5bca37584778024936dc7a50f",
+   "linhas": 295
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2008",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2008/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2008/ligacao_oncologia_quimio_municipio_2008_brasil.parquet",
+   "tamanho": 23547,
+   "sha256": "b4a4280d04ccc65a100b709bc78176bf012103037b3542000ad376f6c59dc892",
+   "linhas": 2934
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2009",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2009/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2009/ligacao_oncologia_quimio_municipio_2009_brasil.parquet",
+   "tamanho": 24691,
+   "sha256": "fd5f2556b51a778f444a8ef9dcd0751b782dd7f08efae9b9ec65742cc1139681",
+   "linhas": 3118
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2010",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2010/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2010/ligacao_oncologia_quimio_municipio_2010_brasil.parquet",
+   "tamanho": 25658,
+   "sha256": "fa4733cc6235fc0e28a01ec0b1d2fa31ccd3b90f679564ea104146d3384d4ae7",
+   "linhas": 3278
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2011",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2011/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2011/ligacao_oncologia_quimio_municipio_2011_brasil.parquet",
+   "tamanho": 26807,
+   "sha256": "bd15b146d31ceacc59b4154f036598a656579d482422fd6668d81a758fa0e708",
+   "linhas": 3465
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2012",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2012/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2012/ligacao_oncologia_quimio_municipio_2012_brasil.parquet",
+   "tamanho": 29109,
+   "sha256": "31ce340178a15baf9e76c2b15651dbd1d4b34ef8674fcc692a34f82a4c85807b",
+   "linhas": 3691
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2013",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2013/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2013/ligacao_oncologia_quimio_municipio_2013_brasil.parquet",
+   "tamanho": 29726,
+   "sha256": "567de6c4af2596d7fb4c9e23da2506e559d52dd44f119ee302acb967bd205f04",
+   "linhas": 3812
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2014",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2014/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2014/ligacao_oncologia_quimio_municipio_2014_brasil.parquet",
+   "tamanho": 31741,
+   "sha256": "f75fb69215c9defadfc1bbf5ef1b720683a34a44b4305edda9ef58cdc5a7407f",
+   "linhas": 4044
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2015",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2015/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2015/ligacao_oncologia_quimio_municipio_2015_brasil.parquet",
+   "tamanho": 32612,
+   "sha256": "5936df51c5461aaba2d594c0edd25ed5144896d281c51d7baca56e1c2024e38f",
+   "linhas": 4138
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2016",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2016/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2016/ligacao_oncologia_quimio_municipio_2016_brasil.parquet",
+   "tamanho": 33115,
+   "sha256": "f512416cbc6ba6742b10a34072118a9e9026b42cca4076d9c1700fab53ec568f",
+   "linhas": 4222
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2017",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2017/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2017/ligacao_oncologia_quimio_municipio_2017_brasil.parquet",
+   "tamanho": 34391,
+   "sha256": "a411494a74cdfd4ac68eb959cc63ee82d1643e08d899fe3aa4f3bf9409a79a06",
+   "linhas": 4345
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2018",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2018/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2018/ligacao_oncologia_quimio_municipio_2018_brasil.parquet",
+   "tamanho": 35412,
+   "sha256": "519244428dbd96f533829b571ad98928d1b9e02685c8c2231fa4191ebb2fcedd",
+   "linhas": 4460
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2019",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2019/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2019/ligacao_oncologia_quimio_municipio_2019_brasil.parquet",
+   "tamanho": 36043,
+   "sha256": "bb89b848e3865340652d672fb54597a23e436b0b6c54f6a7fb16399ca4b162ed",
+   "linhas": 4588
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2020",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2020/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2020/ligacao_oncologia_quimio_municipio_2020_brasil.parquet",
+   "tamanho": 36370,
+   "sha256": "413c63fea11d14e147046db3f34557d5dcd1d9c96ef98c4323a1f88ad59040ef",
+   "linhas": 4627
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2021",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2021/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2021/ligacao_oncologia_quimio_municipio_2021_brasil.parquet",
+   "tamanho": 36997,
+   "sha256": "e88ea6dc19a7c5c031041615095b3dd116d61037be066b36485b23110a096fee",
+   "linhas": 4686
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2022",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2022/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2022/ligacao_oncologia_quimio_municipio_2022_brasil.parquet",
+   "tamanho": 38166,
+   "sha256": "c5811dbbd6e59bdc34ca1b369dfbf2df53fb74815264a69ace42ba4ea701ad72",
+   "linhas": 4790
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2023",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2023/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2023/ligacao_oncologia_quimio_municipio_2023_brasil.parquet",
+   "tamanho": 39309,
+   "sha256": "3699fb0d62a604092a56728553074a679d063f1728b8f911d3dd6e2063f7ee2b",
+   "linhas": 4900
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2024",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2024/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2024/ligacao_oncologia_quimio_municipio_2024_brasil.parquet",
+   "tamanho": 40166,
+   "sha256": "818bc7378d8d9676853280d820f6faaae53e28a946ba2034c80608f2e9de2e58",
+   "linhas": 5011
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2025",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2025/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2025/ligacao_oncologia_quimio_municipio_2025_brasil.parquet",
+   "tamanho": 38025,
+   "sha256": "04367552a4244f67a00c5986e79ea23d4c4569a4877568ef96588c8801838878",
+   "linhas": 4662
+  },
+  {
+   "tabela": "ligacao_oncologia_quimio_municipio",
+   "ano": "2026",
+   "chave": "brasil",
+   "caminho": "fatos/ligacao_oncologia_quimio_municipio/ano_arquivo=2026/brasil.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2026/ligacao_oncologia_quimio_municipio_2026_brasil.parquet",
+   "tamanho": 35396,
+   "sha256": "0b62319de5e29ec55524825bda3c0d3ccbbf59869e9d686f21ad54527913dd94",
+   "linhas": 4257
+  }
+ ],
+ "auxiliares": [
+  {
+   "nome": "agregados_agrupamentos",
+   "caminho": "auxiliares/agregados_agrupamentos.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-auxiliares/aux_agregados_agrupamentos.parquet",
+   "tamanho": 692,
+   "sha256": "e0a7fcec0c150b1f7d2aeb881d08358b0f87efc5b2f2ca6e41047c7b05a3d733",
+   "linhas": 5,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "agregados_ligacao_avaliavel",
+   "caminho": "auxiliares/agregados_ligacao_avaliavel.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-auxiliares/aux_agregados_ligacao_avaliavel.parquet",
+   "tamanho": 780,
+   "sha256": "8a778cef7841b5e0b4203cff1a6ee71b3a52ffd241c7e84b9fef217d32527769",
+   "linhas": 3,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "episodios_sim_nao",
+   "caminho": "auxiliares/episodios_sim_nao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-auxiliares/aux_episodios_sim_nao.parquet",
+   "tamanho": 348,
+   "sha256": "25fdbcf081eff0bdbb9b49004d06a672257b484ae7ee432b953d7ae16ce2f80a",
+   "linhas": 2,
+   "colunas": {
+    "codigo": "SMALLINT",
+    "descricao": "VARCHAR"
+   }
+  },
+  {
+   "nome": "munic_res_municipios",
+   "caminho": "auxiliares/munic_res_municipios.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-auxiliares/aux_munic_res_municipios.parquet",
+   "tamanho": 136429,
+   "sha256": "9bd965980148724742c5f2c5c2531de386051cc4adfe69e235af4b3654cbeb1e",
+   "linhas": 6203,
+   "colunas": {
+    "codigo": "INTEGER",
+    "nome": "VARCHAR",
+    "uf_codigo": "SMALLINT",
+    "uf_sigla": "VARCHAR",
+    "uf_nome": "VARCHAR",
+    "regiao_codigo": "SMALLINT",
+    "regiao_nome": "VARCHAR",
+    "capital": "BOOLEAN",
+    "regiao_saude_codigo": "INTEGER",
+    "regiao_saude_nome": "VARCHAR",
+    "macrorregiao_saude_codigo": "INTEGER",
+    "macrorregiao_saude_nome": "VARCHAR",
+    "macrorregiao_interestadual_codigo": "INTEGER",
+    "macrorregiao_interestadual_nome": "VARCHAR",
+    "regiao_metropolitana_codigo": "INTEGER",
+    "regiao_metropolitana_nome": "VARCHAR",
+    "mesorregiao_pndr_codigo": "INTEGER",
+    "mesorregiao_pndr_nome": "VARCHAR",
+    "amazonia_legal": "BOOLEAN",
+    "semiarido": "BOOLEAN",
+    "pantanal": "BOOLEAN",
+    "quilombo_situacao_codigo": "SMALLINT",
+    "quilombo_situacao_nome": "VARCHAR",
+    "indigena_situacao_codigo": "SMALLINT",
+    "indigena_situacao_nome": "VARCHAR",
+    "favela": "BOOLEAN",
+    "fronteira_situacao_codigo": "SMALLINT",
+    "fronteira_situacao_nome": "VARCHAR",
+    "populacao_2022": "INTEGER",
+    "ignorado": "BOOLEAN",
+    "ivs_faixa_codigo": "SMALLINT",
+    "ivs_faixa_nome": "VARCHAR",
+    "idhm_faixa_codigo": "SMALLINT",
+    "idhm_faixa_nome": "VARCHAR"
+   }
+  },
+  {
+   "nome": "uf_arquivo_unidades_federacao",
+   "caminho": "auxiliares/uf_arquivo_unidades_federacao.parquet",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-auxiliares/aux_uf_arquivo_unidades_federacao.parquet",
+   "tamanho": 1459,
+   "sha256": "8fab821477d4b30e7909474b66b5eec9f40a0b72c5f491080387ee2c1e8224d3",
+   "linhas": 28,
+   "colunas": {
+    "codigo": "VARCHAR",
+    "codigo_ibge": "SMALLINT",
+    "nome": "VARCHAR",
+    "regiao_codigo": "SMALLINT",
+    "regiao_nome": "VARCHAR"
+   }
+  }
+ ]
+}
