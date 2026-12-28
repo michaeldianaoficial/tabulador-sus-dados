@@ -89,4 +89,4 @@
 | `painel_municipio_ano` | 2026 | 1 | 5.571 | 1,5 MB |
 | `painel_pmm_naotratados` | geral | 1 | 130.572 | 12,1 MB |
 
-Total: 84 arquivos, 15.919.468 linhas, 461,9 MB. Auxiliares (tabelas de códigos): 24 arquivos no release `painel-auxiliares`.
+Total: 84 arquivos, 15.919.468 linhas, 461,9 MB. Auxiliares (tabelas de códigos): 25 arquivos no release `painel-auxiliares`.
