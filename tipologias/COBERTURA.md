@@ -4,24 +4,24 @@
 
 | Tabela | Ano | Arquivos | Linhas | Tamanho |
 |---|---|---:|---:|---:|
-| `painel_hospital_comparacao` | 2008 | 1 | 51.787 | 1,3 MB |
-| `painel_hospital_comparacao` | 2009 | 1 | 51.623 | 1,3 MB |
-| `painel_hospital_comparacao` | 2010 | 1 | 51.963 | 1,3 MB |
-| `painel_hospital_comparacao` | 2011 | 1 | 51.263 | 1,3 MB |
-| `painel_hospital_comparacao` | 2012 | 1 | 50.638 | 1,3 MB |
-| `painel_hospital_comparacao` | 2013 | 1 | 50.332 | 1,3 MB |
-| `painel_hospital_comparacao` | 2014 | 1 | 49.990 | 1,3 MB |
-| `painel_hospital_comparacao` | 2015 | 1 | 49.288 | 1,3 MB |
-| `painel_hospital_comparacao` | 2016 | 1 | 48.299 | 1,3 MB |
-| `painel_hospital_comparacao` | 2017 | 1 | 48.245 | 1,3 MB |
-| `painel_hospital_comparacao` | 2018 | 1 | 48.374 | 1,2 MB |
-| `painel_hospital_comparacao` | 2019 | 1 | 48.305 | 1,2 MB |
-| `painel_hospital_comparacao` | 2020 | 1 | 49.387 | 1,3 MB |
-| `painel_hospital_comparacao` | 2021 | 1 | 50.430 | 1,3 MB |
-| `painel_hospital_comparacao` | 2022 | 1 | 50.610 | 1,3 MB |
-| `painel_hospital_comparacao` | 2023 | 1 | 50.488 | 1,3 MB |
-| `painel_hospital_comparacao` | 2024 | 1 | 51.211 | 1,3 MB |
-| `painel_hospital_comparacao` | 2025 | 1 | 52.476 | 1,3 MB |
+| `painel_hospital_comparacao` | 2008 | 1 | 66.307 | 1,7 MB |
+| `painel_hospital_comparacao` | 2009 | 1 | 66.090 | 1,6 MB |
+| `painel_hospital_comparacao` | 2010 | 1 | 66.540 | 1,7 MB |
+| `painel_hospital_comparacao` | 2011 | 1 | 65.617 | 1,6 MB |
+| `painel_hospital_comparacao` | 2012 | 1 | 64.780 | 1,6 MB |
+| `painel_hospital_comparacao` | 2013 | 1 | 64.372 | 1,6 MB |
+| `painel_hospital_comparacao` | 2014 | 1 | 63.917 | 1,6 MB |
+| `painel_hospital_comparacao` | 2015 | 1 | 62.981 | 1,6 MB |
+| `painel_hospital_comparacao` | 2016 | 1 | 61.717 | 1,6 MB |
+| `painel_hospital_comparacao` | 2017 | 1 | 61.655 | 1,6 MB |
+| `painel_hospital_comparacao` | 2018 | 1 | 61.844 | 1,6 MB |
+| `painel_hospital_comparacao` | 2019 | 1 | 61.740 | 1,6 MB |
+| `painel_hospital_comparacao` | 2020 | 1 | 63.111 | 1,6 MB |
+| `painel_hospital_comparacao` | 2021 | 1 | 64.477 | 1,7 MB |
+| `painel_hospital_comparacao` | 2022 | 1 | 64.707 | 1,7 MB |
+| `painel_hospital_comparacao` | 2023 | 1 | 64.417 | 1,7 MB |
+| `painel_hospital_comparacao` | 2024 | 1 | 65.349 | 1,7 MB |
+| `painel_hospital_comparacao` | 2025 | 1 | 66.968 | 1,6 MB |
 | `painel_tipologia_hospital` | 2008 | 1 | 7.351 | 0,4 MB |
 | `painel_tipologia_hospital` | 2009 | 1 | 7.402 | 0,4 MB |
 | `painel_tipologia_hospital` | 2010 | 1 | 7.402 | 0,4 MB |
@@ -32,8 +32,8 @@
 | `painel_tipologia_hospital` | 2015 | 1 | 7.040 | 0,4 MB |
 | `painel_tipologia_hospital` | 2016 | 1 | 6.996 | 0,4 MB |
 | `painel_tipologia_hospital` | 2017 | 1 | 7.038 | 0,4 MB |
-| `painel_tipologia_hospital` | 2018 | 1 | 6.910 | 0,3 MB |
-| `painel_tipologia_hospital` | 2019 | 1 | 6.893 | 0,3 MB |
+| `painel_tipologia_hospital` | 2018 | 1 | 6.910 | 0,4 MB |
+| `painel_tipologia_hospital` | 2019 | 1 | 6.893 | 0,4 MB |
 | `painel_tipologia_hospital` | 2020 | 1 | 7.179 | 0,4 MB |
 | `painel_tipologia_hospital` | 2021 | 1 | 7.273 | 0,4 MB |
 | `painel_tipologia_hospital` | 2022 | 1 | 7.231 | 0,4 MB |
@@ -51,4 +51,4 @@
 | `painel_tipologia_municipio` | 2025 | 1 | 11.142 | 0,2 MB |
 | `painel_tipologia_vizinhos` | 2025 | 1 | 665.304 | 5,6 MB |
 
-Total: 46 arquivos, 1.887.309 linhas, 38,1 MB. Auxiliares (tabelas de códigos): 18 arquivos no release `tipologias-auxiliares`.
+Total: 46 arquivos, 2.139.189 linhas, 44,8 MB. Auxiliares (tabelas de códigos): 18 arquivos no release `tipologias-auxiliares`.
