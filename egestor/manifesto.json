@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "gerado_em": "2026-12-28T05:04:45-03:00",
+ "gerado_em": "2026-12-29T00:45:33-03:00",
  "fonte": {
   "acesso": "público",
   "descricao": "Dados baixados dos relatórios públicos do e-Gestor APS (financiamento: pagamento, validação de equipes, profissionais e estabelecimentos, suspensões e homologação), sem login.",
@@ -1671,6 +1671,14 @@
    "tamanho": 290152,
    "sha256": "4a798724d96f7bc5ead0b39fb39fd63864769b2091ad86caa2fd3b4aa7322dbc",
    "carregado_em": "2026-12-22T21:03:17-03:00"
+  },
+  {
+   "tabela": "suspensoes",
+   "chave": "202610",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/egestor-2026/egestor_suspensoes_202610.parquet",
+   "tamanho": 287462,
+   "sha256": "77e6e4b25264cf269111fc92aceb68d93857d7a817f0bb48af88f16ac866473a",
+   "carregado_em": "2026-12-28T23:04:51-03:00"
   },
   {
    "tabela": "valores",
