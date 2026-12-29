@@ -29,9 +29,9 @@
 | `painel_comparacao_estrato` | 2021 | 1 | 482.842 | 10,9 MB |
 | `painel_comparacao_estrato` | 2022 | 1 | 1.278.782 | 36,9 MB |
 | `painel_comparacao_estrato` | 2023 | 1 | 1.278.653 | 35,9 MB |
-| `painel_comparacao_estrato` | 2024 | 1 | 1.513.184 | 42,3 MB |
-| `painel_comparacao_estrato` | 2025 | 1 | 1.515.085 | 42,2 MB |
-| `painel_comparacao_estrato` | 2026 | 1 | 317.366 | 6,5 MB |
+| `painel_comparacao_estrato` | 2024 | 1 | 1.512.524 | 42,4 MB |
+| `painel_comparacao_estrato` | 2025 | 1 | 1.514.833 | 42,4 MB |
+| `painel_comparacao_estrato` | 2026 | 1 | 317.358 | 6,5 MB |
 | `painel_cuba_mes` | geral | 1 | 173.423 | 1,6 MB |
 | `painel_mediana_brasil` | 2000 | 1 | 8 | 0,0 MB |
 | `painel_mediana_brasil` | 2001 | 1 | 8 | 0,0 MB |
@@ -89,4 +89,4 @@
 | `painel_municipio_ano` | 2026 | 1 | 5.571 | 1,5 MB |
 | `painel_pmm_naotratados` | geral | 1 | 130.572 | 12,1 MB |
 
-Total: 84 arquivos, 15.919.468 linhas, 461,9 MB. Auxiliares (tabelas de códigos): 25 arquivos no release `painel-auxiliares`.
+Total: 84 arquivos, 15.918.548 linhas, 462,2 MB. Auxiliares (tabelas de códigos): 25 arquivos no release `painel-auxiliares`.
