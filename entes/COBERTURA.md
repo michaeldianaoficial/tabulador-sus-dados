@@ -4,8 +4,8 @@
 
 | Tabela | Ano | Arquivos | Linhas | Tamanho |
 |---|---|---:|---:|---:|
-| `entes_migracoes_medicos` | 2025 | 1 | 8.683 | 0,0 MB |
-| `entes_migracoes_medicos` | 2026 | 1 | 7.145 | 0,0 MB |
+| `entes_migracoes_medicos` | 2025 | 1 | 8.518 | 0,0 MB |
+| `entes_migracoes_medicos` | 2026 | 1 | 7.026 | 0,0 MB |
 | `entes_municipio_ano` | 2002 | 1 | 38.920 | 0,2 MB |
 | `entes_municipio_ano` | 2003 | 1 | 38.920 | 0,2 MB |
 | `entes_municipio_ano` | 2004 | 2 | 60.228 | 0,4 MB |
@@ -79,4 +79,4 @@
 | `entes_uf_ano` | 2025 | 3 | 1.152 | 0,0 MB |
 | `entes_uf_ano` | 2026 | 1 | 270 | 0,0 MB |
 
-Total: 214 arquivos, 34.830.765 linhas, 83,3 MB. Auxiliares (tabelas de códigos): 5 arquivos no release `entes-auxiliares`.
+Total: 214 arquivos, 34.830.481 linhas, 83,3 MB. Auxiliares (tabelas de códigos): 5 arquivos no release `entes-auxiliares`.
