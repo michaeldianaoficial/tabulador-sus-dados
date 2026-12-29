@@ -29,9 +29,9 @@
 | `painel_comparacao_estrato` | 2021 | 1 | 482.842 | 10,9 MB |
 | `painel_comparacao_estrato` | 2022 | 1 | 1.278.782 | 36,9 MB |
 | `painel_comparacao_estrato` | 2023 | 1 | 1.278.653 | 35,9 MB |
-| `painel_comparacao_estrato` | 2024 | 1 | 1.512.524 | 42,4 MB |
-| `painel_comparacao_estrato` | 2025 | 1 | 1.514.833 | 42,4 MB |
-| `painel_comparacao_estrato` | 2026 | 1 | 317.358 | 6,5 MB |
+| `painel_comparacao_estrato` | 2024 | 1 | 1.379.534 | 38,4 MB |
+| `painel_comparacao_estrato` | 2025 | 1 | 1.381.405 | 38,6 MB |
+| `painel_comparacao_estrato` | 2026 | 1 | 306.226 | 6,3 MB |
 | `painel_cuba_mes` | geral | 1 | 173.423 | 1,6 MB |
 | `painel_mediana_brasil` | 2000 | 1 | 8 | 0,0 MB |
 | `painel_mediana_brasil` | 2001 | 1 | 8 | 0,0 MB |
@@ -57,9 +57,9 @@
 | `painel_mediana_brasil` | 2021 | 1 | 45 | 0,0 MB |
 | `painel_mediana_brasil` | 2022 | 1 | 45 | 0,0 MB |
 | `painel_mediana_brasil` | 2023 | 1 | 45 | 0,0 MB |
-| `painel_mediana_brasil` | 2024 | 1 | 52 | 0,0 MB |
-| `painel_mediana_brasil` | 2025 | 1 | 52 | 0,0 MB |
-| `painel_mediana_brasil` | 2026 | 1 | 29 | 0,0 MB |
+| `painel_mediana_brasil` | 2024 | 1 | 48 | 0,0 MB |
+| `painel_mediana_brasil` | 2025 | 1 | 48 | 0,0 MB |
+| `painel_mediana_brasil` | 2026 | 1 | 28 | 0,0 MB |
 | `painel_municipio_ano` | 2000 | 1 | 5.570 | 0,3 MB |
 | `painel_municipio_ano` | 2001 | 1 | 5.570 | 0,3 MB |
 | `painel_municipio_ano` | 2002 | 1 | 5.570 | 0,4 MB |
@@ -80,13 +80,13 @@
 | `painel_municipio_ano` | 2017 | 1 | 5.570 | 2,8 MB |
 | `painel_municipio_ano` | 2018 | 1 | 5.570 | 2,9 MB |
 | `painel_municipio_ano` | 2019 | 1 | 5.570 | 2,9 MB |
-| `painel_municipio_ano` | 2020 | 1 | 5.570 | 3,0 MB |
+| `painel_municipio_ano` | 2020 | 1 | 5.570 | 2,9 MB |
 | `painel_municipio_ano` | 2021 | 1 | 5.570 | 3,0 MB |
 | `painel_municipio_ano` | 2022 | 1 | 5.570 | 3,0 MB |
 | `painel_municipio_ano` | 2023 | 1 | 5.570 | 3,0 MB |
 | `painel_municipio_ano` | 2024 | 1 | 5.570 | 3,2 MB |
-| `painel_municipio_ano` | 2025 | 1 | 5.571 | 3,3 MB |
-| `painel_municipio_ano` | 2026 | 1 | 5.571 | 1,5 MB |
+| `painel_municipio_ano` | 2025 | 1 | 5.571 | 3,2 MB |
+| `painel_municipio_ano` | 2026 | 1 | 5.571 | 1,4 MB |
 | `painel_pmm_naotratados` | geral | 1 | 130.572 | 12,1 MB |
 
-Total: 84 arquivos, 15.918.548 linhas, 462,2 MB. Auxiliares (tabelas de códigos): 25 arquivos no release `painel-auxiliares`.
+Total: 84 arquivos, 15.640.989 linhas, 453,8 MB. Auxiliares (tabelas de códigos): 25 arquivos no release `painel-auxiliares`.
