@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "ligacao",
  "titulo": "Ligação AIH × APAC por paciente (agregados, experimental)",
- "gerado_em": "2026-12-28T18:38:59-03:00",
+ "gerado_em": "2026-12-28T22:55:34-03:00",
  "fonte": {
   "acesso": "público (AIH e APAC) e ligação própria",
   "orgao": "Ministério da Saúde, DATASUS (SIH/SUS e SIA/SUS)",
@@ -140,6 +140,7 @@
     "cnes": "INTEGER",
     "agrupamento": "SMALLINT",
     "estabelecimentos": "INTEGER",
+    "hospital_avaliavel": "SMALLINT",
     "ligacao_avaliavel": "SMALLINT",
     "pacientes_quimio": "BIGINT",
     "pacientes_cep_generico": "BIGINT",
@@ -936,8 +937,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2008/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2008/ligacao_oncologia_quimio_estabelecimento_2008_brasil.parquet",
-   "tamanho": 6043,
-   "sha256": "e67adde4b098795e35bf3b5d14a98d7d8b9fabdd9cc76b820abc12a87129ec50",
+   "tamanho": 6325,
+   "sha256": "20bea32366e345b79d2c1691324576ea3f3f22a4989429c9357671bb79372ac4",
    "linhas": 262
   },
   {
@@ -946,8 +947,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2009/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2009/ligacao_oncologia_quimio_estabelecimento_2009_brasil.parquet",
-   "tamanho": 6275,
-   "sha256": "cb7e0866c782b34f57cd085b7f15b1c2890294f0b81bb16167003f4b81f93a85",
+   "tamanho": 6560,
+   "sha256": "0af9986ebded8c6c365815f93c034af4965aeaa46da79130637de09af944374f",
    "linhas": 276
   },
   {
@@ -956,8 +957,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2010/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2010/ligacao_oncologia_quimio_estabelecimento_2010_brasil.parquet",
-   "tamanho": 6079,
-   "sha256": "73e55cdd906a6c0827c39db24cc6fc8f162ef35e5ddf84f1eef006053e2d4c48",
+   "tamanho": 6350,
+   "sha256": "1c3e4ec715a81a89defd7c5404d519e8af3b437770e2aafc36b8f31d19bbc52d",
    "linhas": 253
   },
   {
@@ -966,8 +967,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2011/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2011/ligacao_oncologia_quimio_estabelecimento_2011_brasil.parquet",
-   "tamanho": 6231,
-   "sha256": "54dc3093ca3dbff6b4651459bfd5885598c437b455c3a1e76914c00339c01f2c",
+   "tamanho": 6502,
+   "sha256": "565230d30177682a5bd547db6ec15b5c59c811e93e66a767935239cf1ea9eaaa",
    "linhas": 258
   },
   {
@@ -976,8 +977,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2012/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2012/ligacao_oncologia_quimio_estabelecimento_2012_brasil.parquet",
-   "tamanho": 6297,
-   "sha256": "4b97af1bb82b7692fa1418194c995298d9e99f969f7722479c78204be3736698",
+   "tamanho": 6579,
+   "sha256": "32b9cc68c2b160fd86c533f6e5951ea4ec0e5d9fddf632410cf725b6b71eb896",
    "linhas": 266
   },
   {
@@ -986,8 +987,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2013/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2013/ligacao_oncologia_quimio_estabelecimento_2013_brasil.parquet",
-   "tamanho": 6449,
-   "sha256": "940779d733b6adb9b74e6d347106fcbfbe8336852b9bd9d23584146278aa4e70",
+   "tamanho": 6733,
+   "sha256": "38c2a32bdc50fd7ee4a25427334d617e415b234c1a5fa933b1a6e14bee98531b",
    "linhas": 270
   },
   {
@@ -996,8 +997,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2014/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2014/ligacao_oncologia_quimio_estabelecimento_2014_brasil.parquet",
-   "tamanho": 6525,
-   "sha256": "3e9e84e7c89785fba6b4206683c71bc747c7210a6f6286664f2080a3dc94f15c",
+   "tamanho": 6809,
+   "sha256": "91f756b74f804a9d200de5d3c1d2aad868bc327e48d202f70c831a522e7d86ae",
    "linhas": 274
   },
   {
@@ -1006,8 +1007,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2015/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2015/ligacao_oncologia_quimio_estabelecimento_2015_brasil.parquet",
-   "tamanho": 6588,
-   "sha256": "fb836dcaf97d5aa0f7d5c31beb73af9f8333d342dbf38ba2c615092d7e35d16e",
+   "tamanho": 6872,
+   "sha256": "d2835257599299d9c5e881ff9ab0423ad6f892822479a91bc0c68b35e2f0b7e5",
    "linhas": 275
   },
   {
@@ -1016,8 +1017,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2016/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2016/ligacao_oncologia_quimio_estabelecimento_2016_brasil.parquet",
-   "tamanho": 6798,
-   "sha256": "0f407ab6e08c7890db48d44227bf14492ae4208a414d217a57f0fee86af2ca23",
+   "tamanho": 7082,
+   "sha256": "8714205694a2c91247befcfa1cb1c6c7013132b85e9b5f58429ce668a0f8c2a2",
    "linhas": 283
   },
   {
@@ -1026,8 +1027,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2017/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2017/ligacao_oncologia_quimio_estabelecimento_2017_brasil.parquet",
-   "tamanho": 6922,
-   "sha256": "de445ace7ca61a1974e57c05219c01faf5966f027021a55dc2cdb030bc77ec40",
+   "tamanho": 7209,
+   "sha256": "2e381bffaf67dae4045553a033090338adf2951ed8ee0f207e1e11c1bbed7f0b",
    "linhas": 298
   },
   {
@@ -1036,8 +1037,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2018/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2018/ligacao_oncologia_quimio_estabelecimento_2018_brasil.parquet",
-   "tamanho": 6974,
-   "sha256": "9181a5fbb0e17a82263314c865e8a2b1e904415b4ec4e31653b0a7364e6f343f",
+   "tamanho": 7261,
+   "sha256": "39f5a0f7991d4b577853f64976dea1ac1038799706b54230c77f2f3f69798155",
    "linhas": 300
   },
   {
@@ -1046,8 +1047,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2019/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2019/ligacao_oncologia_quimio_estabelecimento_2019_brasil.parquet",
-   "tamanho": 7119,
-   "sha256": "08ae64971362cc39b8e90345ad6d81f530cdc29617e49a10b4fd5ac1ac20ee80",
+   "tamanho": 7406,
+   "sha256": "80ef67a68d37bfe06d4be97304a8afa681529d506d9d61561e16ffeebe275998",
    "linhas": 307
   },
   {
@@ -1056,8 +1057,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2020/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2020/ligacao_oncologia_quimio_estabelecimento_2020_brasil.parquet",
-   "tamanho": 7114,
-   "sha256": "2e17c62fcba22f5e5aaa920b3c2c586da6ffe69e099ec21176a9a5e9f03e1ee5",
+   "tamanho": 7401,
+   "sha256": "7c9363610c9d1b06712bf41706d8a3b9eab97a2de464d738d48d2beb1ac47464",
    "linhas": 303
   },
   {
@@ -1066,8 +1067,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2021/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2021/ligacao_oncologia_quimio_estabelecimento_2021_brasil.parquet",
-   "tamanho": 7126,
-   "sha256": "d4cba9387a2e5334463c2fe6e520c37f1c30a9f2e8e1f0e6f4a101a109af2c67",
+   "tamanho": 7413,
+   "sha256": "c79b6091274765ebd5a5e65801ad15a18abd1ac5f0ef20f8cbc0af8ac686c315",
    "linhas": 307
   },
   {
@@ -1076,8 +1077,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2022/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2022/ligacao_oncologia_quimio_estabelecimento_2022_brasil.parquet",
-   "tamanho": 7308,
-   "sha256": "98f4112058a8df0425a1782f4ddbf080863cfa84159da3303b711040895c7b87",
+   "tamanho": 7596,
+   "sha256": "0582067c1ec4c27db7ca4c6ffdb9880081b84c7b1e2c2c8a636d81131b4bad44",
    "linhas": 310
   },
   {
@@ -1086,8 +1087,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2023/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2023/ligacao_oncologia_quimio_estabelecimento_2023_brasil.parquet",
-   "tamanho": 7233,
-   "sha256": "27de7318057cf87888c3312ade8a531c98af90358efc0f3fb92186125360cdb8",
+   "tamanho": 7522,
+   "sha256": "2a7ff9b669abc8c2bf3fe0a748abd302ddede2029f63528d8468717f4902f567",
    "linhas": 313
   },
   {
@@ -1096,8 +1097,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2024/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2024/ligacao_oncologia_quimio_estabelecimento_2024_brasil.parquet",
-   "tamanho": 7512,
-   "sha256": "8061c64cbf1721f9feab2a0abfa1f50358df205f787ebc9e906dbe6bb4dd1806",
+   "tamanho": 7801,
+   "sha256": "4ce80c93f7e17a47c27353b574888fbfb2e0471b3ed29bf761acfa9411f3fb6e",
    "linhas": 322
   },
   {
@@ -1106,8 +1107,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2025/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2025/ligacao_oncologia_quimio_estabelecimento_2025_brasil.parquet",
-   "tamanho": 7412,
-   "sha256": "cb6f44fc21d27b1c59927c82c797dfe3587e1b0e7614c6ec1d9ed15d08f62fa2",
+   "tamanho": 7702,
+   "sha256": "a1030cee352dd9f2ee6eb3a087c6503a33d10c118aa2f7e1e4c4409f42277245",
    "linhas": 314
   },
   {
@@ -1116,8 +1117,8 @@
    "chave": "brasil",
    "caminho": "fatos/ligacao_oncologia_quimio_estabelecimento/ano_arquivo=2026/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/ligacao-2026/ligacao_oncologia_quimio_estabelecimento_2026_brasil.parquet",
-   "tamanho": 7112,
-   "sha256": "fbf330315637df550e8eb09ec50d34ba04b610b5bca37584778024936dc7a50f",
+   "tamanho": 7395,
+   "sha256": "e3fe7c76b4ac40717bd98d36a1c678cf9ea708fb9aa07a776d895716a834de44",
    "linhas": 295
   },
   {
