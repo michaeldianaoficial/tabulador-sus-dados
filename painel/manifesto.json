@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "painel",
  "titulo": "Painel municipal de cruzamentos",
- "gerado_em": "2026-12-30T08:21:52-03:00",
+ "gerado_em": "2026-12-30T16:13:55-03:00",
  "fonte": {
   "acesso": "público",
   "orgao": "vários (IBGE, ANS, Ministério da Saúde, Tesouro Nacional, Fundo Nacional de Saúde, Ministério do Trabalho e Emprego)",
@@ -250,8 +250,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2000/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2000/painel_municipio_ano_2000_painel.parquet",
-   "tamanho": 303682,
-   "sha256": "17f7305e2a843a49f4a8c6bbf162c8d5883e06784fcd8790863230b66b5a5700",
+   "tamanho": 303690,
+   "sha256": "5eab7c4c8a6cdb33af04256e80ec25b6f1f04e625911196a68322c7c72ba2c1b",
    "linhas": 5570
   },
   {
@@ -261,7 +261,7 @@
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2001/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2001/painel_municipio_ano_2001_painel.parquet",
    "tamanho": 304138,
-   "sha256": "fc84670fa60afc580a6f090f3d886f4ecf96043afcf7da5c6656625798dbf68d",
+   "sha256": "b9f693993abf2549b0f7133b437880d0588c4b36d4eb36c631b25e1b15879b85",
    "linhas": 5570
   },
   {
@@ -270,8 +270,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2002/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2002/painel_municipio_ano_2002_painel.parquet",
-   "tamanho": 431580,
-   "sha256": "e61872e380dc53d44fb5025f08f2ae8bb0c990bae7f6a85131606fa129241aef",
+   "tamanho": 431572,
+   "sha256": "0b074c8e3db56c6e15c88e8e34901dc8f68cb37ad603ef9c64184ace99f00501",
    "linhas": 5570
   },
   {
@@ -280,8 +280,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2003/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2003/painel_municipio_ano_2003_painel.parquet",
-   "tamanho": 429800,
-   "sha256": "ec08bc8021f6b669890e099a04e6fa1aa45a07c4803843861203824bcb9b4a34",
+   "tamanho": 429804,
+   "sha256": "fcf8167594d0dbdebe82c8a64767bd6840446b5226fef2fa25f8ef49371c3471",
    "linhas": 5570
   },
   {
@@ -290,8 +290,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2004/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2004/painel_municipio_ano_2004_painel.parquet",
-   "tamanho": 601879,
-   "sha256": "b330f2adea9b104b7524cd959f71da13e11e215976ea409014fdedf026dd6009",
+   "tamanho": 601880,
+   "sha256": "2c00fe19cdb7a8f4a34ab3f6b8e26c718fdcd2cb81c8c83184502e3ffdf36583",
    "linhas": 5570
   },
   {
@@ -301,7 +301,7 @@
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2005/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2005/painel_municipio_ano_2005_painel.parquet",
    "tamanho": 632486,
-   "sha256": "d9e666b9ad7e5ffcef86070c1a34c43d09b458c0ca6c4e9a6cddd3f644fe445b",
+   "sha256": "ad7ef9b1542818d7e41e60cc109d010f9475f02a21592fe0e953bfc73eea339e",
    "linhas": 5570
   },
   {
@@ -310,8 +310,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2006/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2006/painel_municipio_ano_2006_painel.parquet",
-   "tamanho": 639092,
-   "sha256": "ffc1323fd4cdc88ddecaa48b66b9285250d4223a478988b3f8cca723d4cdab5b",
+   "tamanho": 639099,
+   "sha256": "c919e9d544001ce399a061b06f03538794b466293f18df1d78a1e4f2a93ea246",
    "linhas": 5570
   },
   {
@@ -320,8 +320,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2007/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2007/painel_municipio_ano_2007_painel.parquet",
-   "tamanho": 669623,
-   "sha256": "ac4ed847a9665e014268f1953642d23ef4e15be383aba44e721d8b356877328b",
+   "tamanho": 669615,
+   "sha256": "0cb702a3de2aba28b49dc3712198eafcbfb4073f1a17b86327269b3c60dddb76",
    "linhas": 5570
   },
   {
@@ -330,8 +330,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2008/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2008/painel_municipio_ano_2008_painel.parquet",
-   "tamanho": 1176570,
-   "sha256": "02358f9d3f13c37e4f73af22d25b5f275b8c980fb17f895249ea6205673f8767",
+   "tamanho": 1176374,
+   "sha256": "ecf2ce11181bc23f8035db790dd390b89df29b1daa23f32f959fd2a79aefb1c5",
    "linhas": 5570
   },
   {
@@ -340,8 +340,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2009/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2009/painel_municipio_ano_2009_painel.parquet",
-   "tamanho": 1198995,
-   "sha256": "2e72633dfe4d2a740ca7846ef3e420bfad54871161ca8751e186b2535c5a7471",
+   "tamanho": 1198873,
+   "sha256": "fac5424b9f952a253f5ff86e2bb8b8f0363e12384be06f2edb7c0f66a4b10e59",
    "linhas": 5570
   },
   {
@@ -350,8 +350,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2010/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2010/painel_municipio_ano_2010_painel.parquet",
-   "tamanho": 1160555,
-   "sha256": "797466fefb49c6a641319c33ca5ab1f91fbd72ad2ee55b8855d5aa9c9620cf3d",
+   "tamanho": 1160412,
+   "sha256": "a23ab2795e1c3858203cb06d7f57f596b6694b2eb8796eadff093e9586090e7f",
    "linhas": 5570
   },
   {
@@ -360,8 +360,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2011/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2011/painel_municipio_ano_2011_painel.parquet",
-   "tamanho": 1174754,
-   "sha256": "a2965ff0946ddc0dcc2de3025b390b96c3353b7bb0793b798e96d43733365146",
+   "tamanho": 1174454,
+   "sha256": "f49dfff05cf40ee14769801327f524d03ca082f4f0e02355e9bb2f115d8fee72",
    "linhas": 5570
   },
   {
@@ -370,8 +370,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2012/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2012/painel_municipio_ano_2012_painel.parquet",
-   "tamanho": 1180913,
-   "sha256": "98667a3d8266db00d5e96428b6054b196469d63d500c7506b5b4e1334b866689",
+   "tamanho": 1180947,
+   "sha256": "fc41aec703ff3653c622401fc0f73549f66172614bcb019fdcc413010b04b5d5",
    "linhas": 5570
   },
   {
@@ -380,8 +380,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2013/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2013/painel_municipio_ano_2013_painel.parquet",
-   "tamanho": 2420322,
-   "sha256": "7c7c884e9280427240ee382e309a14294669076a580d019d7faa432986385bda",
+   "tamanho": 2420409,
+   "sha256": "097120d4a01bba754d050a6cb705cb768e801f07af2f592e1b075de7e940f056",
    "linhas": 5570
   },
   {
@@ -390,8 +390,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2014/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2014/painel_municipio_ano_2014_painel.parquet",
-   "tamanho": 2553326,
-   "sha256": "25a6b515c1a6f47aadd8d13e35c4a8f7163413bf42984ee9cfc34be5585a168d",
+   "tamanho": 2553203,
+   "sha256": "2831b0c3ccaf7010dc84f509211e02cde70d0fa095a3967ead05dc2b57d31826",
    "linhas": 5570
   },
   {
@@ -400,8 +400,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2015/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2015/painel_municipio_ano_2015_painel.parquet",
-   "tamanho": 2591834,
-   "sha256": "a91b50143ff525a16165c23346d27b068d1bce474f9678d2634c328146ee3132",
+   "tamanho": 2591948,
+   "sha256": "859251f3ec969370002a4065f5c4b106b4fc74ea8fada189adf4936b9fe8d7c9",
    "linhas": 5570
   },
   {
@@ -410,8 +410,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2016/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2016/painel_municipio_ano_2016_painel.parquet",
-   "tamanho": 2677905,
-   "sha256": "28aae2b1b03c8ed5c6e6c59dd29aa2f90e88411ae3de5d77a05aa1f90f46b725",
+   "tamanho": 2677659,
+   "sha256": "6e0869ed8f35b54bd0f70104710b66af8da53cfe2e32dd9b2a66db7631e73812",
    "linhas": 5570
   },
   {
@@ -420,8 +420,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2017/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2017/painel_municipio_ano_2017_painel.parquet",
-   "tamanho": 2783506,
-   "sha256": "338dc76630542be5ff13c5ce492fa58b2ccaf6da35dc5a814021800864ea0e63",
+   "tamanho": 2783809,
+   "sha256": "868528aa8726bd403432417bd5991414e8d9e4433fb4d92a88064955a0b33ebc",
    "linhas": 5570
   },
   {
@@ -430,8 +430,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2018/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2018/painel_municipio_ano_2018_painel.parquet",
-   "tamanho": 2824092,
-   "sha256": "0e5d00bf89ccd19ae57537622d3fcafb6c67df319fc3288ef11a9f45a72f69e1",
+   "tamanho": 2824160,
+   "sha256": "216c2943e79928f73f378fba6c3e215e0c6389f1fd8e6b74e11dbb2000a1fb8e",
    "linhas": 5570
   },
   {
@@ -440,8 +440,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2019/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2019/painel_municipio_ano_2019_painel.parquet",
-   "tamanho": 2823180,
-   "sha256": "883eb08d6964e6ac7039eb44ab5c8d6d5dd3aabc7b8384e16e8b410a81353c56",
+   "tamanho": 2823047,
+   "sha256": "c1b3cc861ddcb429b625adaf6be0bf2e2f166c1dc4f70d105e457c70bc8889bd",
    "linhas": 5570
   },
   {
@@ -450,8 +450,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2020/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2020/painel_municipio_ano_2020_painel.parquet",
-   "tamanho": 2901950,
-   "sha256": "949a8acc34296cc712c060361de6c0d90bfbf231cb9627b41bb94547e62c2335",
+   "tamanho": 2902176,
+   "sha256": "c5116d195594bd920b5a9fbeeb237358b874e38dc75736bc79d4df79d2eb21c9",
    "linhas": 5570
   },
   {
@@ -460,8 +460,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2021/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2021/painel_municipio_ano_2021_painel.parquet",
-   "tamanho": 2953117,
-   "sha256": "12aa8b2c7dfa1364c96233a52dc8a92b92e14b1c9dc47ee900915443e72f8b2d",
+   "tamanho": 2952671,
+   "sha256": "815a6ce2030f2fba78eb66a335849da86812aed7a74bc771fb72f529c406b886",
    "linhas": 5570
   },
   {
@@ -470,8 +470,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2022/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2022/painel_municipio_ano_2022_painel.parquet",
-   "tamanho": 2947847,
-   "sha256": "f54acd5006f52d42f73b29a57c05f1cfceab9824a3c82a38c2a214072fd3d9f8",
+   "tamanho": 2947691,
+   "sha256": "654f4b89260ac78240bddc1a71c3beefaeefa7ed6cb661be133a3d4d3ed29440",
    "linhas": 5570
   },
   {
@@ -480,8 +480,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2023/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2023/painel_municipio_ano_2023_painel.parquet",
-   "tamanho": 2953903,
-   "sha256": "287a9435061383511a357264cb66a7b0778afc53b205c47623dd502e211b8a10",
+   "tamanho": 2954232,
+   "sha256": "e326a8c692ad8407815fdceaabc4d74a7adfcbcda80b6b8bb0d93bdc19fe9c27",
    "linhas": 5570
   },
   {
@@ -490,8 +490,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2024/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2024/painel_municipio_ano_2024_painel.parquet",
-   "tamanho": 3123792,
-   "sha256": "8ebc2527fca83e16030f804d5cd1582afec2191e967e4dbce1ee433bc125d8ff",
+   "tamanho": 3123702,
+   "sha256": "f198b2683d49d250deef878fcf824f401b75ad313ff6307f28ffd0b71469a29b",
    "linhas": 5570
   },
   {
@@ -500,8 +500,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2025/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2025/painel_municipio_ano_2025_painel.parquet",
-   "tamanho": 3180147,
-   "sha256": "72c8c1b83bbaa2cb31ea07f0706c345674d4f29082e13756069e9fd4c03ff441",
+   "tamanho": 3180210,
+   "sha256": "534a506fa90c51852d342ac4055f3c2497fef4e91c02e7e9d208c57afdf717a3",
    "linhas": 5571
   },
   {
@@ -510,8 +510,8 @@
    "chave": "painel",
    "caminho": "fatos/painel_municipio_ano/ano_arquivo=2026/painel.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-2026/painel_municipio_ano_2026_painel.parquet",
-   "tamanho": 1461580,
-   "sha256": "0546f8d3eacab80164e9e8dab251aa0fdfea46c1cde09e0b84dc0bb9aa6900e3",
+   "tamanho": 1462064,
+   "sha256": "9b08433b30acead2dad53f69632e75cb951c1291cf5b94dd52f903b553aad594",
    "linhas": 5571
   }
  ],
@@ -537,9 +537,9 @@
    "nome": "munic_res_municipios",
    "caminho": "auxiliares/munic_res_municipios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-auxiliares/aux_munic_res_municipios.parquet",
-   "tamanho": 136429,
-   "sha256": "9bd965980148724742c5f2c5c2531de386051cc4adfe69e235af4b3654cbeb1e",
-   "linhas": 6203,
+   "tamanho": 127699,
+   "sha256": "8a1b47a85e516a01a5d35ce668888415560fb6b15f1036020054fe35ca96e89a",
+   "linhas": 5599,
    "colunas": {
     "codigo": "INTEGER",
     "nome": "VARCHAR",
@@ -876,8 +876,8 @@
    "nome": "painel_municipio/registro.json",
    "caminho": "painel_municipio/registro.json",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/painel-auxiliares/painel_municipio__registro.json",
-   "tamanho": 4349,
-   "sha256": "23ac4fd21c6feed71293a430ae5be4abc1c55b8a20e6497e94c52e213caceb60",
+   "tamanho": 4348,
+   "sha256": "c5d6101a9d45723f67f1745e0ac9c6c67d7d31a4f3ed21be29cd0b8b75f653f2",
    "linhas": null
   }
  ]
