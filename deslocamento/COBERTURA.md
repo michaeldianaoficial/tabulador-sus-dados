@@ -5,24 +5,24 @@
 | Tabela | Ano | Arquivos | Linhas | Tamanho |
 |---|---|---:|---:|---:|
 | `deslocamento_pares` | geral | 1 | 1.569.985 | 32,0 MB |
-| `deslocamento_servico` | 2008 | 1 | 50.139 | 0,5 MB |
-| `deslocamento_servico` | 2009 | 1 | 50.139 | 0,5 MB |
-| `deslocamento_servico` | 2010 | 1 | 50.139 | 0,5 MB |
-| `deslocamento_servico` | 2011 | 1 | 50.139 | 0,5 MB |
-| `deslocamento_servico` | 2012 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2013 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2014 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2015 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2016 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2017 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2018 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2019 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2020 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2021 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2022 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2023 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2024 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2025 | 1 | 55.710 | 0,5 MB |
-| `deslocamento_servico` | 2026 | 1 | 55.710 | 0,5 MB |
+| `deslocamento_servico` | 2008 | 1 | 105.849 | 0,9 MB |
+| `deslocamento_servico` | 2009 | 1 | 105.849 | 0,9 MB |
+| `deslocamento_servico` | 2010 | 1 | 105.849 | 0,9 MB |
+| `deslocamento_servico` | 2011 | 1 | 105.849 | 0,9 MB |
+| `deslocamento_servico` | 2012 | 1 | 111.420 | 0,9 MB |
+| `deslocamento_servico` | 2013 | 1 | 116.991 | 1,0 MB |
+| `deslocamento_servico` | 2014 | 1 | 116.991 | 1,0 MB |
+| `deslocamento_servico` | 2015 | 1 | 116.991 | 1,0 MB |
+| `deslocamento_servico` | 2016 | 1 | 116.991 | 1,0 MB |
+| `deslocamento_servico` | 2017 | 1 | 116.991 | 1,0 MB |
+| `deslocamento_servico` | 2018 | 1 | 116.991 | 1,0 MB |
+| `deslocamento_servico` | 2019 | 1 | 116.991 | 1,0 MB |
+| `deslocamento_servico` | 2020 | 1 | 116.991 | 1,0 MB |
+| `deslocamento_servico` | 2021 | 1 | 116.991 | 1,0 MB |
+| `deslocamento_servico` | 2022 | 1 | 116.991 | 1,0 MB |
+| `deslocamento_servico` | 2023 | 1 | 116.991 | 1,0 MB |
+| `deslocamento_servico` | 2024 | 1 | 116.991 | 1,0 MB |
+| `deslocamento_servico` | 2025 | 1 | 116.991 | 1,0 MB |
+| `deslocamento_servico` | 2026 | 1 | 116.991 | 1,0 MB |
 
-Total: 20 arquivos, 2.606.191 linhas, 41,2 MB. Auxiliares (tabelas de códigos): 3 arquivos no release `deslocamento-auxiliares`.
+Total: 20 arquivos, 3.742.675 linhas, 50,0 MB. Auxiliares (tabelas de códigos): 3 arquivos no release `deslocamento-auxiliares`.

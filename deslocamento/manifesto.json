@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "deslocamento",
  "titulo": "Tempo de deslocamento entre municípios (estrada e barco)",
- "gerado_em": "2026-12-28T18:37:47-03:00",
+ "gerado_em": "2026-12-30T12:02:07-03:00",
  "fonte": {
   "acesso": "público (dados de entrada) e cálculo próprio",
   "orgao": "OpenStreetMap (© OpenStreetMap contributors, ODbL); IBGE (Localidades 2022, REGIC 2018 rotas 2021, Ligações rodoviárias e hidroviárias 2016); Ministério da Saúde (CNES, SIH, SIA, SIM, SINASC)",
@@ -73,8 +73,8 @@
    "chave": "pares",
    "caminho": "fatos/deslocamento_pares/pares.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-geral/deslocamento_pares_geral_pares.parquet",
-   "tamanho": 33533125,
-   "sha256": "a45971c30975a4dab1a5fe71a3ddf444fa57c9ebba076721841cda2025c83750",
+   "tamanho": 33533119,
+   "sha256": "4275f5158f09a706b507934a4e5b05e83688b34ac2eb9809fa4496a3651493e4",
    "linhas": 1569985
   },
   {
@@ -83,9 +83,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2008/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2008/deslocamento_servico_2008_brasil.parquet",
-   "tamanho": 484971,
-   "sha256": "6f7b14fdd94beb82d14ad8c1e7713c95adbbd8cc4211625c2865b08e2e10aeb6",
-   "linhas": 50139
+   "tamanho": 922559,
+   "sha256": "46c10ff44176818f36c716f7ba21ed1f32f3f31c066c7c1aaece2773e839615a",
+   "linhas": 105849
   },
   {
    "tabela": "deslocamento_servico",
@@ -93,9 +93,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2009/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2009/deslocamento_servico_2009_brasil.parquet",
-   "tamanho": 483885,
-   "sha256": "e4a68d381af97468b4f7a4143bfaa8645c849a19d589fe05f392585ff53d9ab0",
-   "linhas": 50139
+   "tamanho": 920530,
+   "sha256": "990789f77fe5b63b7fc4ddb572b316949d1c02f45b75508d295da704fae946c8",
+   "linhas": 105849
   },
   {
    "tabela": "deslocamento_servico",
@@ -103,9 +103,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2010/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2010/deslocamento_servico_2010_brasil.parquet",
-   "tamanho": 475212,
-   "sha256": "2f460bdf60658803b53acb66570e94f5a2f9271c92a2e710564f16c279511471",
-   "linhas": 50139
+   "tamanho": 914643,
+   "sha256": "d6850239bd53fd3eef267b12c2d4269d0cb8e2f11a68388fdefa81d74989dae2",
+   "linhas": 105849
   },
   {
    "tabela": "deslocamento_servico",
@@ -113,9 +113,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2011/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2011/deslocamento_servico_2011_brasil.parquet",
-   "tamanho": 482881,
-   "sha256": "8562c996ab905ff1760c82f408b5b587fb7c3721aa6e8ef76e85c9bdfbf7b7f5",
-   "linhas": 50139
+   "tamanho": 914277,
+   "sha256": "ec8636b401db544f9d8a7d1f95ca022f54019b7abe5212bed9f4f79414f6491f",
+   "linhas": 105849
   },
   {
    "tabela": "deslocamento_servico",
@@ -123,9 +123,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2012/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2012/deslocamento_servico_2012_brasil.parquet",
-   "tamanho": 573625,
-   "sha256": "a85615574bf53afbbc32c0f6addba045becbcb43134ad1d6a14a1799b846322f",
-   "linhas": 55710
+   "tamanho": 983225,
+   "sha256": "f6f290abf3fa16b48c98cd3de0a101c88ce696fee64aab17d1c5c61e8aa47db2",
+   "linhas": 111420
   },
   {
    "tabela": "deslocamento_servico",
@@ -133,9 +133,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2013/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2013/deslocamento_servico_2013_brasil.parquet",
-   "tamanho": 526751,
-   "sha256": "abc2b555794ff1ed234880a90a8afe77d7c1314ec46f7e69303cce7b0617b1e1",
-   "linhas": 55710
+   "tamanho": 1028721,
+   "sha256": "d7db6c87d60f04b91a4e864ac66c7f3a43ef843783f8e91b5a5d1e698560bcfa",
+   "linhas": 116991
   },
   {
    "tabela": "deslocamento_servico",
@@ -143,9 +143,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2014/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2014/deslocamento_servico_2014_brasil.parquet",
-   "tamanho": 523222,
-   "sha256": "0cbd475fd0473c241cfcda83df611251e51c71d2882c868130c28abd3a7a0da3",
-   "linhas": 55710
+   "tamanho": 1018868,
+   "sha256": "9cf56717d2e497bde75a7f658b16f51504bed3c0ef5221f049b330b8dd2b7e4e",
+   "linhas": 116991
   },
   {
    "tabela": "deslocamento_servico",
@@ -153,9 +153,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2015/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2015/deslocamento_servico_2015_brasil.parquet",
-   "tamanho": 514077,
-   "sha256": "4d2997fb24925e2194ce7cd5e30c7f7070e2d972c5b544021801a8843b637211",
-   "linhas": 55710
+   "tamanho": 1017476,
+   "sha256": "0cdd0670551e3756ddb3224592d27bd499dfea924a724bd6ef20d47c9eb3c60d",
+   "linhas": 116991
   },
   {
    "tabela": "deslocamento_servico",
@@ -163,9 +163,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2016/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2016/deslocamento_servico_2016_brasil.parquet",
-   "tamanho": 512870,
-   "sha256": "84bc6253f65c95c1aad3abcadc274d0bbb99fddc0275eaf6f2be1ba315fa7ab4",
-   "linhas": 55710
+   "tamanho": 1019044,
+   "sha256": "ab4d5d826c0405fe33c5c4811ad4d0c6efac4fe5fa294b3bb67d3f3e36d9b895",
+   "linhas": 116991
   },
   {
    "tabela": "deslocamento_servico",
@@ -173,9 +173,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2017/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2017/deslocamento_servico_2017_brasil.parquet",
-   "tamanho": 512923,
-   "sha256": "fb79db18dabba50bb8dbec04469b29c5d2c8d6b533d969d6bf945de98d982468",
-   "linhas": 55710
+   "tamanho": 1016738,
+   "sha256": "176d6f076ad4e5b58650b92b429ad45ee0db0d21a80a83c836ac15661c12ef9e",
+   "linhas": 116991
   },
   {
    "tabela": "deslocamento_servico",
@@ -183,9 +183,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2018/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2018/deslocamento_servico_2018_brasil.parquet",
-   "tamanho": 511721,
-   "sha256": "bff62203edef4d0db4ab4699fd41bb7c8899b9b16984dd1748f75a22b83722a9",
-   "linhas": 55710
+   "tamanho": 1014213,
+   "sha256": "b0af3604f8ace16a29bd57754704abcf9c98b1ccc0b0eef47807e721ad95f613",
+   "linhas": 116991
   },
   {
    "tabela": "deslocamento_servico",
@@ -193,9 +193,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2019/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2019/deslocamento_servico_2019_brasil.parquet",
-   "tamanho": 511694,
-   "sha256": "3f2f5e607bff94fe0fc3bf94abcdf81f5684a53ee2f568b0a3f8e63613b06882",
-   "linhas": 55710
+   "tamanho": 1012090,
+   "sha256": "50b2959fe5f8e9386006de8ce1a909776a77fc5381b14f8a7b4defeaf27911de",
+   "linhas": 116991
   },
   {
    "tabela": "deslocamento_servico",
@@ -203,9 +203,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2020/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2020/deslocamento_servico_2020_brasil.parquet",
-   "tamanho": 509501,
-   "sha256": "2eb06d1239003b23f5f47695462b67dbefec6cf52fe25004b2310d568b5e313b",
-   "linhas": 55710
+   "tamanho": 1016026,
+   "sha256": "2517162d276936596825d2712dbc6701195679df60dc52fda333016c315356cd",
+   "linhas": 116991
   },
   {
    "tabela": "deslocamento_servico",
@@ -213,9 +213,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2021/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2021/deslocamento_servico_2021_brasil.parquet",
-   "tamanho": 509926,
-   "sha256": "a259594abb7b3655d009dd65e78eea054f4854976b3102f415716cbd05fdbf09",
-   "linhas": 55710
+   "tamanho": 1015154,
+   "sha256": "aa97fad649d1288b6646c9f4a753c0da9a8c424eea92a4a9af16cb320184fab3",
+   "linhas": 116991
   },
   {
    "tabela": "deslocamento_servico",
@@ -223,9 +223,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2022/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2022/deslocamento_servico_2022_brasil.parquet",
-   "tamanho": 512123,
-   "sha256": "4ef41ed6b138087773a5cffd892f2bf21e8589185007be85c958c433ab0df4f6",
-   "linhas": 55710
+   "tamanho": 1011692,
+   "sha256": "9f56469240dbca936472842f30f90085c9363454762c2da3abd06278978e056d",
+   "linhas": 116991
   },
   {
    "tabela": "deslocamento_servico",
@@ -233,9 +233,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2023/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2023/deslocamento_servico_2023_brasil.parquet",
-   "tamanho": 512028,
-   "sha256": "d7a7bf6d9326bd4daf83ff66cca299b9e0212f82f2a2fb2e65ec32126f55b328",
-   "linhas": 55710
+   "tamanho": 1009091,
+   "sha256": "fdd4cc6348d010ce8fd5de7ff70235e65bcd9a762dd446c01d14b0916a1ed8df",
+   "linhas": 116991
   },
   {
    "tabela": "deslocamento_servico",
@@ -243,9 +243,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2024/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2024/deslocamento_servico_2024_brasil.parquet",
-   "tamanho": 512851,
-   "sha256": "8c05ecf757cc291fa33adac936f48773ea42fb41d4799b71b2b8202fa817a37f",
-   "linhas": 55710
+   "tamanho": 1007964,
+   "sha256": "8958f30614b0f049cce14e9f32074325bb4818bc33da89a9a503a3bdca7a131f",
+   "linhas": 116991
   },
   {
    "tabela": "deslocamento_servico",
@@ -253,9 +253,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2025/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2025/deslocamento_servico_2025_brasil.parquet",
-   "tamanho": 513798,
-   "sha256": "c51da248372734a507970c168b80275ef3071a2fc5fb838a9dd52c15048b6278",
-   "linhas": 55710
+   "tamanho": 1003798,
+   "sha256": "1b9ae6ee13363254b28ae2910b78d6cd17d7b4913b73ef07832b650214107d95",
+   "linhas": 116991
   },
   {
    "tabela": "deslocamento_servico",
@@ -263,9 +263,9 @@
    "chave": "brasil",
    "caminho": "fatos/deslocamento_servico/ano_arquivo=2026/brasil.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-2026/deslocamento_servico_2026_brasil.parquet",
-   "tamanho": 512046,
-   "sha256": "e8b154c302ad5fd7548840d605d0d4ad2739f08c3a71eb0484c59ccf1e161d1e",
-   "linhas": 55710
+   "tamanho": 1004194,
+   "sha256": "0340c790ecf0d3503bd6b61712fa059ae2964a7e1e56972650864c0b7d889332",
+   "linhas": 116991
   }
  ],
  "auxiliares": [
@@ -332,8 +332,8 @@
    "nome": "deslocamento/registro.json",
    "caminho": "deslocamento/registro.json",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-auxiliares/deslocamento__registro.json",
-   "tamanho": 8440,
-   "sha256": "d5ddcb062f392e57bc07e0e9add5aab808d9c4a3e44f14845c8b26173cb898c2",
+   "tamanho": 10217,
+   "sha256": "292133c360a831e7e426e9ef57ec8ee724ad0ff706328b58a0e3f596658ae5c4",
    "linhas": null
   }
  ],
