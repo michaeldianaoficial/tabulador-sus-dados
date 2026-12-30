@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "entes",
  "titulo": "Painel dos entes (municípios e Estados)",
- "gerado_em": "2026-12-29T07:44:18-03:00",
+ "gerado_em": "2026-12-30T06:28:45-03:00",
  "fonte": {
   "acesso": "público",
   "orgao": "vários (ver a coluna fonte de entes_variaveis)",
@@ -28,17 +28,6 @@
    "colunas": {
     "municipio": "INTEGER",
     "mes": "DATE",
-    "variavel": "VARCHAR",
-    "valor": "DOUBLE",
-    "provisorio": "BOOLEAN",
-    "ano_arquivo": "BIGINT"
-   },
-   "colunas_retiradas": []
-  },
-  "entes_uf_ano": {
-   "rotulo": "Variáveis por Estado (UF) e ano (formato longo)",
-   "colunas": {
-    "uf": "SMALLINT",
     "variavel": "VARCHAR",
     "valor": "DOUBLE",
     "provisorio": "BOOLEAN",
@@ -270,9 +259,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2010/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2010/entes_municipio_ano_2010_capacidades.parquet",
-   "tamanho": 280742,
-   "sha256": "955ac430732186404814524ab0ce2fe0290df6b2feee861b897c244d569de887",
-   "linhas": 119225
+   "tamanho": 86146,
+   "sha256": "ffbd0d218ce0e0bfb77e9dc2dac74a31ae48b6a741ceea8faf04bedcdeefb6da",
+   "linhas": 50130
   },
   {
    "tabela": "entes_municipio_ano",
@@ -300,9 +289,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2011/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2011/entes_municipio_ano_2011_capacidades.parquet",
-   "tamanho": 283125,
-   "sha256": "2a5ac33e14d6bae469be59f5568c9cc2ea865cbc6e82e199b16e837f8560c633",
-   "linhas": 119056
+   "tamanho": 85875,
+   "sha256": "1ca3dead961db235b11c2e9a68103801270ce42dd64d18f8ff08a78bb547e510",
+   "linhas": 50130
   },
   {
    "tabela": "entes_municipio_ano",
@@ -340,9 +329,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2012/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2012/entes_municipio_ano_2012_capacidades.parquet",
-   "tamanho": 270865,
-   "sha256": "8eefb316bba56f126dc4e98eee09e3ab0f0e1e66131120f8d85fe5d2338e2792",
-   "linhas": 117587
+   "tamanho": 87407,
+   "sha256": "abb108c5129781d32eadfedfbbd1fc03f3d14ba47c80dd77b6727e2c75ee5a10",
+   "linhas": 50130
   },
   {
    "tabela": "entes_municipio_ano",
@@ -380,9 +369,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2013/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_municipio_ano_2013_capacidades.parquet",
-   "tamanho": 303421,
-   "sha256": "ddc3a3c1fa75edd9ad8f2ebf7aef03830ac12147d267761d487bced972409610",
-   "linhas": 119004
+   "tamanho": 88229,
+   "sha256": "341bba8a8985ba1e4fec787b71b8bfae1d8e0aba95d7796e6f0b6e26a1079321",
+   "linhas": 50130
   },
   {
    "tabela": "entes_municipio_ano",
@@ -430,9 +419,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2014/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_municipio_ano_2014_capacidades.parquet",
-   "tamanho": 304618,
-   "sha256": "76becc20eaa845a55221f2f3118605595d3ef77f58ae2868939ec158a44733fa",
-   "linhas": 119498
+   "tamanho": 89435,
+   "sha256": "756c64bd1f2b1ed89af5cbcb636ca3aacc45dcbac4165c0465fc2c894d1858fe",
+   "linhas": 50130
   },
   {
    "tabela": "entes_municipio_ano",
@@ -490,9 +479,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2015/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_municipio_ano_2015_capacidades.parquet",
-   "tamanho": 306076,
-   "sha256": "ed3fc408684015f659ca9e42c018f876a8537174926061c8369990becdfbcb4f",
-   "linhas": 119901
+   "tamanho": 89367,
+   "sha256": "1e51d979696438db7c9e23e5e784076dfe216d7180e722f9da4c0f774626f4c4",
+   "linhas": 50130
   },
   {
    "tabela": "entes_municipio_ano",
@@ -550,9 +539,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2016/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_municipio_ano_2016_capacidades.parquet",
-   "tamanho": 282432,
-   "sha256": "d267444608076296d200f65080cb2b0346f202c793ba6cdb440fbdef42badc0d",
-   "linhas": 118887
+   "tamanho": 90213,
+   "sha256": "66ad07226dfd1c82f9bb2f5e00474187d1f52a3af23291934c995efbdb5d04de",
+   "linhas": 50130
   },
   {
    "tabela": "entes_municipio_ano",
@@ -600,9 +589,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2017/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_municipio_ano_2017_capacidades.parquet",
-   "tamanho": 326044,
-   "sha256": "9d8dad90892017cc120771b238795caf83a5d4f61c860f7ac9147df43552c899",
-   "linhas": 142428
+   "tamanho": 112941,
+   "sha256": "9611baa00227ec4aa62e4747f8cd798d348369a7337a0a0c703db699e964e217",
+   "linhas": 72410
   },
   {
    "tabela": "entes_municipio_ano",
@@ -670,9 +659,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2018/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_municipio_ano_2018_capacidades.parquet",
-   "tamanho": 394996,
-   "sha256": "cba54017907d9ddcfc15bc490aed7d5e734e18d87adad5b337ac751ff2e3a97e",
-   "linhas": 154071
+   "tamanho": 163343,
+   "sha256": "d4d41d384a5ebda53cd0333552e3e568204e897c204a569583aa3a55e29f00bc",
+   "linhas": 83546
   },
   {
    "tabela": "entes_municipio_ano",
@@ -740,9 +729,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2019/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_municipio_ano_2019_capacidades.parquet",
-   "tamanho": 401843,
-   "sha256": "4de53802eb7468a307b979685d2889ddee134e52f7d0fa2d81bd1d90caefdcd9",
-   "linhas": 154225
+   "tamanho": 166550,
+   "sha256": "80d01017a13165bedce8d119c18664b1a555aeba27fc7ac35c559f7ce9bc1b4d",
+   "linhas": 83544
   },
   {
    "tabela": "entes_municipio_ano",
@@ -810,9 +799,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2020/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_municipio_ano_2020_capacidades.parquet",
-   "tamanho": 399454,
-   "sha256": "1d2066caaced7aa7a3973a077b18dcccb29a0fed0babe7675ba6a5818cf14d19",
-   "linhas": 153814
+   "tamanho": 170489,
+   "sha256": "0928a641d2fd34a042da6e1a7cd9be39b56597412f190c97bf8d22ded21344da",
+   "linhas": 83536
   },
   {
    "tabela": "entes_municipio_ano",
@@ -870,9 +859,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2021/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_municipio_ano_2021_capacidades.parquet",
-   "tamanho": 423454,
-   "sha256": "d9abd2525d0f1ad785ef45c9753d979bd31eaaf13bd48bcf069678cf78bbdbab",
-   "linhas": 154227
+   "tamanho": 174522,
+   "sha256": "8fd2a600a52ccb2e61fe8e51b39bdf5e4a966f999801c69934dfb18d2d13059b",
+   "linhas": 83546
   },
   {
    "tabela": "entes_municipio_ano",
@@ -940,9 +929,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2022/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_municipio_ano_2022_capacidades.parquet",
-   "tamanho": 429643,
-   "sha256": "7f41ab489cf599ec4118c008556d65d4f51e9ba4e46a3a983cc0b2bd6a84ae69",
-   "linhas": 154173
+   "tamanho": 185072,
+   "sha256": "d7086656bd27d106b0abd8575ad870298ceec4100f2ffa28b4db074ec6ea37fb",
+   "linhas": 83544
   },
   {
    "tabela": "entes_municipio_ano",
@@ -1000,9 +989,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2023/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_municipio_ano_2023_capacidades.parquet",
-   "tamanho": 450835,
-   "sha256": "6861fe848890ffd93c4ad8098733f830a72ac8b7acd8dc639b3c0740d4c19a52",
-   "linhas": 155553
+   "tamanho": 188274,
+   "sha256": "e53648847b03e3bafffb455bb49aec2f1fb4c1690ae1a6215531c4abf78bef40",
+   "linhas": 83546
   },
   {
    "tabela": "entes_municipio_ano",
@@ -1070,9 +1059,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2024/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_ano_2024_capacidades.parquet",
-   "tamanho": 447704,
-   "sha256": "e3275c654908b9bb3b41d7906d35d28d9e262dd1c8406557c5802758aced4f70",
-   "linhas": 155618
+   "tamanho": 191138,
+   "sha256": "e7711f9dd908dc0da4d390f0ccf5bde70418b59a27734504b94397e69310694f",
+   "linhas": 83546
   },
   {
    "tabela": "entes_municipio_ano",
@@ -1130,9 +1119,9 @@
    "chave": "capacidades",
    "caminho": "fatos/entes_municipio_ano/ano_arquivo=2025/capacidades.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_ano_2025_capacidades.parquet",
-   "tamanho": 465169,
-   "sha256": "db876518c76af8c060bdb0e866990b06114da4bebd05a46ee5770a9c99ebb20a",
-   "linhas": 155789
+   "tamanho": 193903,
+   "sha256": "f305a9abeaa29e3c5f3bb0ac2c5ecd22d457e5a0019d6d58a24b74efa32c84a1",
+   "linhas": 83561
   },
   {
    "tabela": "entes_municipio_ano",
@@ -1803,406 +1792,6 @@
    "tamanho": 416485,
    "sha256": "1b682d485810fd2541342050f8c2dbcba6406ee2df24ce26a3ff4f1f28a5921d",
    "linhas": 2233715
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2007",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2007/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2007/entes_uf_ano_2007_capacidades.parquet",
-   "tamanho": 1899,
-   "sha256": "17ef4682c79e10573d6b312e382b12c9926ffedd860b2b41664cc1cb2426027a",
-   "linhas": 270
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2008",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2008/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2008/entes_uf_ano_2008_capacidades.parquet",
-   "tamanho": 1896,
-   "sha256": "04b2fc7aa48c05b0cf39a7a2aa97b4de4a5752113a3257bddf3a888e5bb3cfc1",
-   "linhas": 270
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2009",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2009/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2009/entes_uf_ano_2009_capacidades.parquet",
-   "tamanho": 1910,
-   "sha256": "e17cc7791dfac77f7824c6aa27baf34fc98ba7162bfec066a185a357c1cf894a",
-   "linhas": 270
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2010",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2010/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2010/entes_uf_ano_2010_capacidades.parquet",
-   "tamanho": 3542,
-   "sha256": "6ade87359aa35b6065e781d3946cf477e01ccffba0f3ed71ece60b0419554d58",
-   "linhas": 513
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2011",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2011/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2011/entes_uf_ano_2011_capacidades.parquet",
-   "tamanho": 3578,
-   "sha256": "fee813c9e09059a9a71607ec75fcb1c53df7549c70e5a900573b475e9c2864aa",
-   "linhas": 513
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2012",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2012/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2012/entes_uf_ano_2012_capacidades.parquet",
-   "tamanho": 3535,
-   "sha256": "8edf9680e875bb089c2ee82aa1562e92a72e8ae1f2f50a8aab20bc04bedc9231",
-   "linhas": 513
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2012",
-   "chave": "estadic",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2012/estadic.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2012/entes_uf_ano_2012_estadic.parquet",
-   "tamanho": 2765,
-   "sha256": "5ad1fbe1fb5a7f21a96a88a3fe4f8fe9f7a2a3fbe10836746bf46e1ea9e5d554",
-   "linhas": 253
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2013",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2013/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_uf_ano_2013_capacidades.parquet",
-   "tamanho": 3569,
-   "sha256": "dc9685bd015380f7e0303682ebefcebaa5fa70deb3101292db0c76f762f3f7f3",
-   "linhas": 509
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2013",
-   "chave": "estadic",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2013/estadic.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2013/entes_uf_ano_2013_estadic.parquet",
-   "tamanho": 2631,
-   "sha256": "3913a5872d2cd905412ae150b0b0cac00692da79ae814ac3e27d68956bf71dc7",
-   "linhas": 397
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2014",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2014/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_uf_ano_2014_capacidades.parquet",
-   "tamanho": 3530,
-   "sha256": "7f824193dc05e569d7ea3ad6452b764ae5036f73d7537346eacf8a1418b1758c",
-   "linhas": 509
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2014",
-   "chave": "estadic",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2014/estadic.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2014/entes_uf_ano_2014_estadic.parquet",
-   "tamanho": 3106,
-   "sha256": "aed129ad75c3a0e1045c49aea773a75dd4fb8afe80c02d33b1ef11bfd8eea1dd",
-   "linhas": 505
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2015",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2015/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2015/entes_uf_ano_2015_capacidades.parquet",
-   "tamanho": 3572,
-   "sha256": "0923a0f1046461c75f35f02ddeb8d0589841fad38ea3a91be0476e4cb24d332b",
-   "linhas": 513
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2016",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2016/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2016/entes_uf_ano_2016_capacidades.parquet",
-   "tamanho": 3563,
-   "sha256": "ec8b7cf5dec99f27b805059171f9b740c9265b02e68cd684bf547d82f32b7593",
-   "linhas": 513
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2017",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2017/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_uf_ano_2017_capacidades.parquet",
-   "tamanho": 3553,
-   "sha256": "4141e4070776798e995abd73b2bc4706f09b49bea5f8aa1fd6d9d75200129b10",
-   "linhas": 513
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2017",
-   "chave": "capag",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2017/capag.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_uf_ano_2017_capag.parquet",
-   "tamanho": 1508,
-   "sha256": "09f952c5c2e3cf9ee9bf5ccab199bb24fee4b714e8a69b619d17003f246af512",
-   "linhas": 159
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2017",
-   "chave": "estadic",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2017/estadic.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2017/entes_uf_ano_2017_estadic.parquet",
-   "tamanho": 2357,
-   "sha256": "fd307d6e5fcf9d954d35f507ecb0edc789630d034b4cc47bed6219be4890f94f",
-   "linhas": 191
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2018",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2018/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_uf_ano_2018_capacidades.parquet",
-   "tamanho": 4217,
-   "sha256": "8ea196640fb8e532e2a8e65e84696edee86aca8fdc819bfe9977ca018e560c49",
-   "linhas": 648
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2018",
-   "chave": "capag",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2018/capag.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_uf_ano_2018_capag.parquet",
-   "tamanho": 1860,
-   "sha256": "f7203e3256f6b295f7514c2153db85bc785c4b7c9772142f59580b05e8a0a45b",
-   "linhas": 240
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2018",
-   "chave": "estadic",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2018/estadic.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2018/entes_uf_ano_2018_estadic.parquet",
-   "tamanho": 3119,
-   "sha256": "36c459297706a9b67eb3b4f64541a162f5f14c8f8da71c46f55c50ff378319cb",
-   "linhas": 509
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2019",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2019/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_uf_ano_2019_capacidades.parquet",
-   "tamanho": 4211,
-   "sha256": "d82d46a5e29875ab53a08f29854f8e5e1b780e7acd59570c447a38d05bbd0952",
-   "linhas": 648
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2019",
-   "chave": "capag",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2019/capag.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_uf_ano_2019_capag.parquet",
-   "tamanho": 1874,
-   "sha256": "da2e613ee1588baabb462c5ae4a184549d05670324cdd0d75c42f6dfc3f9cbcc",
-   "linhas": 239
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2019",
-   "chave": "estadic",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2019/estadic.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2019/entes_uf_ano_2019_estadic.parquet",
-   "tamanho": 2393,
-   "sha256": "c4476a3045b695dce37356e074e6640a3d186063eb0b2776fb23a115abcbac38",
-   "linhas": 207
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2020",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2020/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_uf_ano_2020_capacidades.parquet",
-   "tamanho": 4320,
-   "sha256": "9bd435ae14339c17ae6feee3dec93eb68486a2e0a5a3e0a9136f882f5e219716",
-   "linhas": 648
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2020",
-   "chave": "capag",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2020/capag.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_uf_ano_2020_capag.parquet",
-   "tamanho": 1657,
-   "sha256": "3f9fa0272363785de9cffd52d646f3a5ae853d42091e2201c525ddb7ee9c3745",
-   "linhas": 242
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2020",
-   "chave": "estadic",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2020/estadic.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2020/entes_uf_ano_2020_estadic.parquet",
-   "tamanho": 2413,
-   "sha256": "2d46fc56539cc99cc713de46469d8b18460660b1d212f1d8cc6ad3307ba9f652",
-   "linhas": 208
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2021",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2021/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_uf_ano_2021_capacidades.parquet",
-   "tamanho": 4321,
-   "sha256": "a4889f59b512888730d5379bf7a0af425205611e5261195a4aed58ee8d5a42b2",
-   "linhas": 648
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2021",
-   "chave": "capag",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2021/capag.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_uf_ano_2021_capag.parquet",
-   "tamanho": 1572,
-   "sha256": "b599b736bd2c63309fe1d848c74fe39ca0fbe5baf4652124debb02895389a15c",
-   "linhas": 241
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2021",
-   "chave": "estadic",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2021/estadic.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2021/entes_uf_ano_2021_estadic.parquet",
-   "tamanho": 2795,
-   "sha256": "284facd6ad1cd35e65351653eae893796242aa64974ce40974eed6653212186d",
-   "linhas": 476
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2022",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2022/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_uf_ano_2022_capacidades.parquet",
-   "tamanho": 4375,
-   "sha256": "53f3add0da7b2fc90827391abc88de5884ce80a7a39f02c9c083902831ff20b3",
-   "linhas": 648
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2022",
-   "chave": "capag",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2022/capag.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2022/entes_uf_ano_2022_capag.parquet",
-   "tamanho": 1625,
-   "sha256": "fee1bbc2972e3c237520701140e3ab55ecb8e2e0037336b589b4d0a0601da141",
-   "linhas": 217
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2023",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2023/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_uf_ano_2023_capacidades.parquet",
-   "tamanho": 4395,
-   "sha256": "b476a20f2706c42c76af10ca3e2ec64fd608a23420b808357cf101040ef9ea47",
-   "linhas": 648
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2023",
-   "chave": "capag",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2023/capag.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_uf_ano_2023_capag.parquet",
-   "tamanho": 1743,
-   "sha256": "a1c3efe13bf1bc640ad4c6362efed4150e726d2b0d1efb7584cbd44087c7e185",
-   "linhas": 291
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2023",
-   "chave": "estadic",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2023/estadic.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2023/entes_uf_ano_2023_estadic.parquet",
-   "tamanho": 2346,
-   "sha256": "de8f04f4c0855eb76bc594ef2df8662680ddbef36b9ed7088af69dc092de9454",
-   "linhas": 199
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2024",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2024/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_uf_ano_2024_capacidades.parquet",
-   "tamanho": 4409,
-   "sha256": "a4e085950565543d321ad3dfa8681c2868e385a73de089f3b49a43863a559898",
-   "linhas": 648
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2024",
-   "chave": "capag",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2024/capag.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_uf_ano_2024_capag.parquet",
-   "tamanho": 1735,
-   "sha256": "116c0b3528952c677817542f0f0bd0721b32bd174e63205736a2c47e1dd376fa",
-   "linhas": 297
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2024",
-   "chave": "estadic",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2024/estadic.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_uf_ano_2024_estadic.parquet",
-   "tamanho": 2413,
-   "sha256": "256db1d8daace11e8626fcbe68b11d5a49fd96e306c8318a0b8a03673ed40f50",
-   "linhas": 206
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2025",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2025/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_uf_ano_2025_capacidades.parquet",
-   "tamanho": 4434,
-   "sha256": "bf33cc49f0508635740903671ebf0132db2aab164214022b40959eefc017dbad",
-   "linhas": 648
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2025",
-   "chave": "capag",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2025/capag.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_uf_ano_2025_capag.parquet",
-   "tamanho": 1737,
-   "sha256": "0858eb0230b09a2d2db655db5a5eda98a7d9cbedf6b7e4675ae53217f1a65418",
-   "linhas": 297
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2025",
-   "chave": "estadic",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2025/estadic.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_uf_ano_2025_estadic.parquet",
-   "tamanho": 2423,
-   "sha256": "c70013fb5b126914439573a639460f6cc97e50f2443b12a67ecc4f34b0e0bef4",
-   "linhas": 207
-  },
-  {
-   "tabela": "entes_uf_ano",
-   "ano": "2026",
-   "chave": "capacidades",
-   "caminho": "fatos/entes_uf_ano/ano_arquivo=2026/capacidades.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_uf_ano_2026_capacidades.parquet",
-   "tamanho": 1948,
-   "sha256": "de76f886fc76ac61b29325c69ae4dcf9142f6cedcfd61ad1e6a15e3514b13495",
-   "linhas": 270
   }
  ],
  "auxiliares": [
@@ -2235,9 +1824,9 @@
    "nome": "entes_variaveis",
    "caminho": "auxiliares/entes_variaveis.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-auxiliares/aux_entes_variaveis.parquet",
-   "tamanho": 23600,
-   "sha256": "f038f7daaf4c4fcf22abb8d3b618205314215060103216c126b6666f04c28bd3",
-   "linhas": 281,
+   "tamanho": 21788,
+   "sha256": "6b7b3110f3aeef9c7212ad0392a25d20340975b9ca14692d3912b80b67318fd6",
+   "linhas": 268,
    "colunas": {
     "codigo": "VARCHAR",
     "descricao": "VARCHAR",
