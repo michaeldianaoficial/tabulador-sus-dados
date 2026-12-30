@@ -1,6 +1,6 @@
 # Cobertura: Tipologias: grupos de comparação de municípios e hospitais
 
-> Grupos de comparação (tipologias) calculados pelo Tabulador SUS, versão 2026.1 (ano-base 2025), a partir de dados de acesso público: população, área, urbanização, rural-urbano e REGIC (IBGE), receitas (Siconfi), beneficiários de planos (ANS), leitos e cadastro (CNES), internações (SIH/SUS), regiões de saúde (Ministério da Saúde) e IED da APS (e-Gestor). Municípios: 2016 a 2019 e 2022 a 2025; hospitais: 2008 a 2025. Derivação do Tabulador SUS; não é classificação oficial do Ministério da Saúde, do IBGE nem de outro órgão. Os grupos não medem desempenho nem qualidade da gestão, não são tipos naturais e não formam ranking: servem para escolher com quem comparar. A lista de possíveis trocas de CNES (revisão manual) não é publicada.
+> Grupos de comparação (tipologias) calculados pelo Tabulador SUS, versão 2026.1 (ano-base 2025), a partir de dados de acesso público: população, área, urbanização, rural-urbano e REGIC (IBGE), receitas (Siconfi), beneficiários de planos (ANS), leitos e cadastro (CNES), internações (SIH/SUS), regiões de saúde (Ministério da Saúde) e IED da APS (e-Gestor). Municípios: 2016 a 2019 e 2022 a 2025; hospitais: 2008 a 2025. Derivação do Tabulador SUS; não é classificação oficial do Ministério da Saúde, do IBGE nem de outro órgão. Os grupos não medem desempenho nem qualidade da gestão, não são tipos naturais e não formam ranking: servem para escolher com quem comparar.
 
 | Tabela | Ano | Arquivos | Linhas | Tamanho |
 |---|---|---:|---:|---:|
