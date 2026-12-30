@@ -2,11 +2,11 @@
  "formato": 1,
  "conjunto": "entes",
  "titulo": "Painel dos entes (municípios e Estados)",
- "gerado_em": "2026-12-30T06:28:45-03:00",
+ "gerado_em": "2026-12-30T17:45:17-03:00",
  "fonte": {
   "acesso": "público",
   "orgao": "vários (ver a coluna fonte de entes_variaveis)",
-  "descricao": "Variáveis externas dos entes, todas de acesso público: PIB dos municípios (IBGE), receitas declaradas ao Siconfi (Tesouro Nacional) e ao SIOPS, repasses fundo a fundo e emendas (Fundo Nacional de Saúde e Portal da Transparência), CAPAG (Tesouro Transparente), MUNIC e ESTADIC (IBGE), Mais Médicos (dados abertos do Ministério da Saúde), beneficiários de planos (ANS) e indicadores calculados com o CNES, a RAIS, o SIOPS e o e-Gestor APS.",
+  "descricao": "Variáveis externas dos entes, todas de acesso público: PIB dos municípios (IBGE), receitas declaradas ao Siconfi (Tesouro Nacional) e ao SIOPS, repasses fundo a fundo e emendas (Fundo Nacional de Saúde e Portal da Transparência), CAPAG (Tesouro Transparente), MUNIC e ESTADIC (IBGE), Mais Médicos (dados abertos do Ministério da Saúde), beneficiários de planos (ANS) e indicadores calculados com o CNES, o SIOPS e o e-Gestor APS.",
   "aviso": "Derivação feita pelo Tabulador SUS a partir de dados de acesso público; não é publicação oficial do órgão de origem. Valores marcados como provisórios mudam; receitas com erro de declaração vêm corrigidas, com o valor declarado e o código da correção ao lado."
  },
  "repositorio": "https://github.com/michaeldianaoficial/tabulador-sus-dados",
@@ -59,9 +59,9 @@
    "chave": "provimento",
    "caminho": "fatos/entes_migracoes_medicos/ano_arquivo=2025/provimento.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_migracoes_medicos_2025_provimento.parquet",
-   "tamanho": 43954,
-   "sha256": "c128a73723d4c5d36e536399040743389047270fc8f2affe0e3e118755d8830c",
-   "linhas": 8518
+   "tamanho": 44193,
+   "sha256": "70300c399dd947c3f88941707a448c77dfe820e9d98188e979629fbe322cc4ba",
+   "linhas": 8641
   },
   {
    "tabela": "entes_migracoes_medicos",
@@ -69,9 +69,9 @@
    "chave": "provimento",
    "caminho": "fatos/entes_migracoes_medicos/ano_arquivo=2026/provimento.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_migracoes_medicos_2026_provimento.parquet",
-   "tamanho": 36988,
-   "sha256": "15d21e39e8c20602f6b83209d0dab2c60e6d7f4e77b961f12380daf15792fe12",
-   "linhas": 7026
+   "tamanho": 37244,
+   "sha256": "a2ed6b4ae911a96e9ae2cd536b7e6433be735d51c76f69d10c7386d02ee5d8a1",
+   "linhas": 7090
   },
   {
    "tabela": "entes_municipio_ano",
@@ -1709,8 +1709,8 @@
    "chave": "provimento",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2024/provimento.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2024/entes_municipio_mes_2024_provimento.parquet",
-   "tamanho": 110133,
-   "sha256": "9bce5033dbf7fa766677e27da50a105217677bc92bd88706cfde3fa7ac249ee6",
+   "tamanho": 109904,
+   "sha256": "7e3476948c3ddd8f7d30501dea96571da0f4a9caad47e65cb70c6de24cd22c0d",
    "linhas": 317415
   },
   {
@@ -1749,8 +1749,8 @@
    "chave": "provimento",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2025/provimento.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2025/entes_municipio_mes_2025_provimento.parquet",
-   "tamanho": 439600,
-   "sha256": "70044d56842f4d415bc98bde1356bc84f1be2dc037e8e2bdb4ea56cc3962d319",
+   "tamanho": 434898,
+   "sha256": "a8e27d064eba18b8f721dce5ff8a84a03f543fd4f9c8994a5b3ad91c33f9281a",
    "linhas": 2484128
   },
   {
@@ -1789,8 +1789,8 @@
    "chave": "provimento",
    "caminho": "fatos/entes_municipio_mes/ano_arquivo=2026/provimento.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-2026/entes_municipio_mes_2026_provimento.parquet",
-   "tamanho": 416485,
-   "sha256": "1b682d485810fd2541342050f8c2dbcba6406ee2df24ce26a3ff4f1f28a5921d",
+   "tamanho": 416672,
+   "sha256": "1eb47ca8d3f8fe475ef88307fae12c62bb9b5703181fd080c074825c779a10d1",
    "linhas": 2233715
   }
  ],
@@ -1824,9 +1824,9 @@
    "nome": "entes_variaveis",
    "caminho": "auxiliares/entes_variaveis.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-auxiliares/aux_entes_variaveis.parquet",
-   "tamanho": 21788,
-   "sha256": "6b7b3110f3aeef9c7212ad0392a25d20340975b9ca14692d3912b80b67318fd6",
-   "linhas": 268,
+   "tamanho": 18777,
+   "sha256": "db2a7e96216ce7c3347a33bd9bf9acc69ff074cb01516796f09ea0898e2fefe5",
+   "linhas": 212,
    "colunas": {
     "codigo": "VARCHAR",
     "descricao": "VARCHAR",
@@ -1841,9 +1841,9 @@
    "nome": "munic_res_municipios",
    "caminho": "auxiliares/munic_res_municipios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/entes-auxiliares/aux_munic_res_municipios.parquet",
-   "tamanho": 136429,
-   "sha256": "9bd965980148724742c5f2c5c2531de386051cc4adfe69e235af4b3654cbeb1e",
-   "linhas": 6203,
+   "tamanho": 127699,
+   "sha256": "8a1b47a85e516a01a5d35ce668888415560fb6b15f1036020054fe35ca96e89a",
+   "linhas": 5599,
    "colunas": {
     "codigo": "INTEGER",
     "nome": "VARCHAR",

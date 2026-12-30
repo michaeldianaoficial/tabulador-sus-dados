@@ -1,11 +1,11 @@
 # Cobertura: Painel dos entes (municípios e Estados)
 
-> Variáveis externas dos entes, todas de acesso público: PIB dos municípios (IBGE), receitas declaradas ao Siconfi (Tesouro Nacional) e ao SIOPS, repasses fundo a fundo e emendas (Fundo Nacional de Saúde e Portal da Transparência), CAPAG (Tesouro Transparente), MUNIC e ESTADIC (IBGE), Mais Médicos (dados abertos do Ministério da Saúde), beneficiários de planos (ANS) e indicadores calculados com o CNES, a RAIS, o SIOPS e o e-Gestor APS. Derivação feita pelo Tabulador SUS a partir de dados de acesso público; não é publicação oficial do órgão de origem. Valores marcados como provisórios mudam; receitas com erro de declaração vêm corrigidas, com o valor declarado e o código da correção ao lado.
+> Variáveis externas dos entes, todas de acesso público: PIB dos municípios (IBGE), receitas declaradas ao Siconfi (Tesouro Nacional) e ao SIOPS, repasses fundo a fundo e emendas (Fundo Nacional de Saúde e Portal da Transparência), CAPAG (Tesouro Transparente), MUNIC e ESTADIC (IBGE), Mais Médicos (dados abertos do Ministério da Saúde), beneficiários de planos (ANS) e indicadores calculados com o CNES, o SIOPS e o e-Gestor APS. Derivação feita pelo Tabulador SUS a partir de dados de acesso público; não é publicação oficial do órgão de origem. Valores marcados como provisórios mudam; receitas com erro de declaração vêm corrigidas, com o valor declarado e o código da correção ao lado.
 
 | Tabela | Ano | Arquivos | Linhas | Tamanho |
 |---|---|---:|---:|---:|
-| `entes_migracoes_medicos` | 2025 | 1 | 8.518 | 0,0 MB |
-| `entes_migracoes_medicos` | 2026 | 1 | 7.026 | 0,0 MB |
+| `entes_migracoes_medicos` | 2025 | 1 | 8.641 | 0,0 MB |
+| `entes_migracoes_medicos` | 2026 | 1 | 7.090 | 0,0 MB |
 | `entes_municipio_ano` | 2002 | 1 | 38.920 | 0,2 MB |
 | `entes_municipio_ano` | 2003 | 1 | 38.920 | 0,2 MB |
 | `entes_municipio_ano` | 2004 | 2 | 60.228 | 0,4 MB |
@@ -59,4 +59,4 @@
 | `entes_municipio_mes` | 2025 | 4 | 3.890.705 | 3,6 MB |
 | `entes_municipio_mes` | 2026 | 4 | 3.568.514 | 3,3 MB |
 
-Total: 174 arquivos, 33.693.173 linhas, 79,7 MB. Auxiliares (tabelas de códigos): 5 arquivos no release `entes-auxiliares`.
+Total: 174 arquivos, 33.693.360 linhas, 79,7 MB. Auxiliares (tabelas de códigos): 5 arquivos no release `entes-auxiliares`.
