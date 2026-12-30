@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "drg",
  "titulo": "Complexidade das internações do SUS (agrupador adaptado)",
- "gerado_em": "2026-12-29T16:05:33-03:00",
+ "gerado_em": "2026-12-30T13:48:40-03:00",
  "fonte": {
   "acesso": "público (internações) e tradução própria",
   "orgao": "Ministério da Saúde, DATASUS (SIH/SUS); lógica pública de agrupamento da Noruega (NordDRG, Helsedirektoratet), adaptada",
@@ -5254,8 +5254,8 @@
    "nome": "drg_drgs",
    "caminho": "auxiliares/drg_drgs.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/aux_drg_drgs.parquet",
-   "tamanho": 22258,
-   "sha256": "4f8ba53ce397a3c03665457fd129f5acf30660f5d4ffac55cae7d639d4aa7c74",
+   "tamanho": 18099,
+   "sha256": "2306a837b446c396389246ccb458325ac2e5ac0be54dc70dcb832d17bdb5e275",
    "linhas": 1011,
    "colunas": {
     "codigo": "VARCHAR",
@@ -5396,9 +5396,9 @@
    "nome": "munic_res_municipios",
    "caminho": "auxiliares/munic_res_municipios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/aux_munic_res_municipios.parquet",
-   "tamanho": 136429,
-   "sha256": "9bd965980148724742c5f2c5c2531de386051cc4adfe69e235af4b3654cbeb1e",
-   "linhas": 6203,
+   "tamanho": 127699,
+   "sha256": "8a1b47a85e516a01a5d35ce668888415560fb6b15f1036020054fe35ca96e89a",
+   "linhas": 5599,
    "colunas": {
     "codigo": "INTEGER",
     "nome": "VARCHAR",
@@ -5601,8 +5601,8 @@
    "nome": "drg/nomes_pt.csv",
    "caminho": "drg/nomes_pt.csv",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__nomes_pt.csv",
-   "tamanho": 55279,
-   "sha256": "ce310df3ac0dd06a322b615cd10cf504c0bf8e651c36e0cba8bbf975d2eaecb9",
+   "tamanho": 77856,
+   "sha256": "6d0a551c73bbc536e62134bec0994af4efdee12dd5c319ffd9d606cdd8a4450b",
    "linhas": null
   },
   {
