@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "deslocamento",
  "titulo": "Tempo de deslocamento entre municípios (estrada e barco)",
- "gerado_em": "2026-12-30T12:02:07-03:00",
+ "gerado_em": "2026-12-30T19:59:18-03:00",
  "fonte": {
   "acesso": "público (dados de entrada) e cálculo próprio",
   "orgao": "OpenStreetMap (© OpenStreetMap contributors, ODbL); IBGE (Localidades 2022, REGIC 2018 rotas 2021, Ligações rodoviárias e hidroviárias 2016); Ministério da Saúde (CNES, SIH, SIA, SIM, SINASC)",
@@ -273,9 +273,9 @@
    "nome": "munic_res_municipios",
    "caminho": "auxiliares/munic_res_municipios.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/deslocamento-auxiliares/aux_munic_res_municipios.parquet",
-   "tamanho": 136429,
-   "sha256": "9bd965980148724742c5f2c5c2531de386051cc4adfe69e235af4b3654cbeb1e",
-   "linhas": 6203,
+   "tamanho": 127699,
+   "sha256": "8a1b47a85e516a01a5d35ce668888415560fb6b15f1036020054fe35ca96e89a",
+   "linhas": 5599,
    "colunas": {
     "codigo": "INTEGER",
     "nome": "VARCHAR",
