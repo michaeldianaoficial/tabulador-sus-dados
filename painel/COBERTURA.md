@@ -1,6 +1,6 @@
 # Cobertura: Painel municipal de cruzamentos
 
-> Derivado dos conjuntos públicos já tratados pelo Tabulador SUS (SIH, SIA, CNES, APS, SIM, SINASC, RAIS, e-Gestor APS, SIOPS, Mais Médicos, ressarcimento, mix e painel dos entes), agregados por município e ano, 2000 em diante (cada coluna a partir do ano em que a fonte existe). Derivação feita pelo Tabulador SUS a partir de dados de acesso público; não é publicação oficial do órgão de origem. Indicadores calculados pelo Tabulador SUS; comparação só dentro do estrato (porte × quintil), sem ranking. Anos marcados como provisórios mudam.
+> Derivado dos conjuntos públicos já tratados pelo Tabulador SUS (SIH, SIA, CNES, APS, SIM, SINASC, e-Gestor APS, SIOPS, Mais Médicos e painel dos entes), agregados por município e ano, 2000 em diante (cada coluna a partir do ano em que a fonte existe). Derivação feita pelo Tabulador SUS a partir de dados de acesso público; não é publicação oficial do órgão de origem. Indicadores calculados pelo Tabulador SUS, sem ranking. Anos marcados como provisórios mudam.
 
 | Tabela | Ano | Arquivos | Linhas | Tamanho |
 |---|---|---:|---:|---:|
@@ -33,4 +33,4 @@
 | `painel_municipio_ano` | 2025 | 1 | 5.571 | 3,0 MB |
 | `painel_municipio_ano` | 2026 | 1 | 5.571 | 1,4 MB |
 
-Total: 28 arquivos, 222.739 linhas, 47,8 MB. Auxiliares (tabelas de códigos): 26 arquivos no release `painel-auxiliares`.
+Total: 28 arquivos, 222.739 linhas, 47,8 MB. Auxiliares (tabelas de códigos): 19 arquivos no release `painel-auxiliares`.
