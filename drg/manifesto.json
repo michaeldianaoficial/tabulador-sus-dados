@@ -2,11 +2,11 @@
  "formato": 1,
  "conjunto": "drg",
  "titulo": "Complexidade das internações do SUS (agrupador adaptado)",
- "gerado_em": "2026-12-30T13:48:40-03:00",
+ "gerado_em": "2026-12-30T16:03:10-03:00",
  "fonte": {
   "acesso": "público (internações) e tradução própria",
   "orgao": "Ministério da Saúde, DATASUS (SIH/SUS); lógica pública de agrupamento da Noruega (NordDRG, Helsedirektoratet), adaptada",
-  "descricao": "Adaptação experimental, feita pelo Tabulador SUS, da lógica pública de agrupamento da Noruega (NordDRG, Helsedirektoratet), pelo método de grupos de diagnóstico relacionados (DRG), aplicada às AIH do SIH/SUS (FTP público do DATASUS), 2008 a 2025 (mesma lógica em todos os anos). Não é o NordDRG oficial. Pesos congelados \"pesos SUS 2024–2025 versão 1.0\" (SIH 2024–2025) e nomes dos grupos traduzidos para o português pelo Tabulador SUS. Funil de mortalidade por estabelecimento e ano: experimental, não é ranking nem medida isolada de qualidade. Cirurgia ambulatorial: grupos e pesos próprios do Tabulador SUS e a produção cirúrgica ponderada por estabelecimento e ano (AIH e SIA, percentual no SIA e marca acima de 25%), fora do índice de complexidade. Episódios (AIH ligadas): só agregados, com supressão abaixo de 10 episódios.",
+  "descricao": "Adaptação experimental, feita pelo Tabulador SUS, da lógica pública de agrupamento da Noruega (NordDRG, Helsedirektoratet), pelo método de grupos de diagnóstico relacionados (DRG), aplicada às AIH do SIH/SUS (FTP público do DATASUS), 2008 a 2025 (mesma lógica em todos os anos). Não é o NordDRG oficial. Pesos congelados \"pesos SUS 2024–2025 versão 1.0\" (SIH 2024–2025) e nomes dos grupos traduzidos para o português pelo Tabulador SUS. Cirurgia ambulatorial: grupos e pesos próprios do Tabulador SUS, usados no piso da AIH cirúrgica de 0 dia.",
   "lista_oficial": "https://www.helsedirektoratet.no/tilskudd-og-finansiering/finansiering/innsatsstyrt-finansiering-isf/drg-systemet",
   "ftp": "ftp://ftp.datasus.gov.br/dissemin/publicos/SIHSUS/",
   "privacidade": "Sem número da AIH, nome, CNS, CPF nem datas (só a competência).",
@@ -5254,31 +5254,14 @@
    "nome": "drg_drgs",
    "caminho": "auxiliares/drg_drgs.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/aux_drg_drgs.parquet",
-   "tamanho": 18099,
-   "sha256": "2306a837b446c396389246ccb458325ac2e5ac0be54dc70dcb832d17bdb5e275",
+   "tamanho": 18032,
+   "sha256": "2e23543b189cd3fc8ffe929decf428881d4a632fedb43a80dece1166a8c99e87",
    "linhas": 1011,
    "colunas": {
     "codigo": "VARCHAR",
     "descricao": "VARCHAR",
     "mdc": "VARCHAR",
     "tipo": "VARCHAR"
-   },
-   "colunas_retiradas": [
-    "nome_ingles",
-    "nome_noruegues",
-    "peso_noruegues"
-   ]
-  },
-  {
-   "nome": "drg_funil",
-   "caminho": "auxiliares/drg_funil.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/aux_drg_funil.parquet",
-   "tamanho": 647,
-   "sha256": "9d9eeed78c6658a7f6046922e176360d266118fbfc186218fa9adb13330445e4",
-   "linhas": 6,
-   "colunas": {
-    "codigo": "SMALLINT",
-    "descricao": "VARCHAR"
    }
   },
   {
@@ -5507,16 +5490,16 @@
    "nome": "drg/pesos/sus_2024_2025_versao_1_0/versao.json",
    "caminho": "drg/pesos/sus_2024_2025_versao_1_0/versao.json",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__pesos__sus_2024_2025_versao_1_0__versao.json",
-   "tamanho": 7112,
-   "sha256": "f90dbab2507c3abe9c30d75ed0629aac5480fc0b275928fd8a506dc46dc60ecb",
+   "tamanho": 7224,
+   "sha256": "cf05afef1346c0ca8d6ad7bfd7a455aac9b68e16e58af3af59bd393e2c27ff3c",
    "linhas": null
   },
   {
    "nome": "drg/pesos/sus_2024_2025_versao_1_0/drgs.parquet",
    "caminho": "drg/pesos/sus_2024_2025_versao_1_0/drgs.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__pesos__sus_2024_2025_versao_1_0__drgs.parquet",
-   "tamanho": 14350,
-   "sha256": "73bb3e87ca264cf755ca6b528e2023d0bc46026fcc899aca30f2998aa2480276",
+   "tamanho": 17165,
+   "sha256": "88bec34912e2bae91beec0ddd75d419f234adfa345a7b89153ade90de25ce377",
    "linhas": 684,
    "colunas": {
     "drg": "VARCHAR",
@@ -5526,17 +5509,14 @@
     "por_alta": "SMALLINT",
     "por_duracao": "SMALLINT",
     "tipo": "VARCHAR"
-   },
-   "colunas_retiradas": [
-    "peso_no"
-   ]
+   }
   },
   {
    "nome": "drg/pesos/sus_2024_2025_versao_1_0/celulas.parquet",
    "caminho": "drg/pesos/sus_2024_2025_versao_1_0/celulas.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__pesos__sus_2024_2025_versao_1_0__celulas.parquet",
-   "tamanho": 250538,
-   "sha256": "90c6aaece5b8e4754c25ce2386d95cbc7b0f6a4cbba6e19f00562fa5e19a711e",
+   "tamanho": 257466,
+   "sha256": "8f463615164474fc0fead184ef8450990ac82623d39be1c8022dfcd57e2d1c3a",
    "linhas": 5472,
    "colunas": {
     "drg": "VARCHAR",
@@ -5556,8 +5536,8 @@
    "nome": "drg/pesos/sus_2024_2025_versao_1_0/obito_esperado.parquet",
    "caminho": "drg/pesos/sus_2024_2025_versao_1_0/obito_esperado.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__pesos__sus_2024_2025_versao_1_0__obito_esperado.parquet",
-   "tamanho": 326627,
-   "sha256": "4498d536b8d1acbef8ec92f4c3e4bd54d027a63fab29aa96d37108a6a47f31e7",
+   "tamanho": 325336,
+   "sha256": "5340d049b41dcbc2abef1b0d54ef82e34f9273f16f546e12f0ecd9e99f157c7d",
    "linhas": 42381,
    "colunas": {
     "drg": "VARCHAR",
@@ -5572,8 +5552,8 @@
    "nome": "drg/pesos/sus_2024_2025_versao_1_0/grupos.parquet",
    "caminho": "drg/pesos/sus_2024_2025_versao_1_0/grupos.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__pesos__sus_2024_2025_versao_1_0__grupos.parquet",
-   "tamanho": 85520,
-   "sha256": "1c4932364f8a23e7b1fde1e19c1d6282ddb90cb391fd0f433cdaf6e05904e5b4",
+   "tamanho": 85522,
+   "sha256": "a6be1cd952dd6c1c756c756beb2d6c06eda3ef5e1f02273e8bf9f14fea29420a",
    "linhas": 883,
    "colunas": {
     "origem": "SMALLINT",
@@ -5601,76 +5581,17 @@
    "nome": "drg/nomes_pt.csv",
    "caminho": "drg/nomes_pt.csv",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__nomes_pt.csv",
-   "tamanho": 77856,
-   "sha256": "6d0a551c73bbc536e62134bec0994af4efdee12dd5c319ffd9d606cdd8a4450b",
+   "tamanho": 77695,
+   "sha256": "418f19dbd37d9e67ad9cee4502a132974d7320c96bd3c2d4c3be18cc2b5892af",
    "linhas": null
-  },
-  {
-   "nome": "drg/funil.parquet",
-   "caminho": "drg/funil.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__funil.parquet",
-   "tamanho": 3181989,
-   "sha256": "0e00315b549de1f19f58e7dd8cf862a68c55075d40049c9912c95e6fd283e7a4",
-   "linhas": 267399,
-   "colunas": {
-    "cnes": "INTEGER",
-    "ano_arquivo": "SMALLINT",
-    "esquema": "VARCHAR",
-    "obitos": "DOUBLE",
-    "obitos_esperados": "DOUBLE",
-    "phi": "DOUBLE",
-    "classe": "SMALLINT"
-   }
-  },
-  {
-   "nome": "drg/funil_grupo.parquet",
-   "caminho": "drg/funil_grupo.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__funil_grupo.parquet",
-   "tamanho": 2945921,
-   "sha256": "4dae2743aa4d5fde20f9dcea733ed5c643cacb6f8264bf8d508a79453731750d",
-   "linhas": 82332,
-   "colunas": {
-    "cnes": "INTEGER",
-    "ano_arquivo": "SMALLINT",
-    "grupo": "SMALLINT",
-    "obitos": "DOUBLE",
-    "obitos_esperados": "DOUBLE",
-    "razao_oe": "DOUBLE",
-    "razao_grupo": "DOUBLE",
-    "janela": "SMALLINT",
-    "obitos_janela": "DOUBLE",
-    "esperados_grupo_janela": "DOUBLE",
-    "razao_oe_grupo": "DOUBLE",
-    "phi": "DOUBLE",
-    "classe_grupo": "SMALLINT"
-   }
   },
   {
    "nome": "drg/registro.json",
    "caminho": "drg/registro.json",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__registro.json",
-   "tamanho": 143518,
-   "sha256": "64137024519c445d1527324908c4f19dbbee01f8b9c6309bc29bc46d1f9fd454",
+   "tamanho": 124130,
+   "sha256": "1d59854e1d940f50e6b4c98379d11c64307975926f598fd75660bd6b7f2ba119",
    "linhas": null
-  },
-  {
-   "nome": "drg/producao_cirurgica.parquet",
-   "caminho": "drg/producao_cirurgica.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__producao_cirurgica.parquet",
-   "tamanho": 746873,
-   "sha256": "121d71eaf750223701254313105650e23be028099b144961b852bd0fc520741f",
-   "linhas": 95616,
-   "colunas": {
-    "cnes": "INTEGER",
-    "ano_arquivo": "SMALLINT",
-    "aih_cirurgicas": "BIGINT",
-    "producao_aih": "DOUBLE",
-    "atos_sia": "DOUBLE",
-    "producao_sia": "DOUBLE",
-    "producao_total": "DOUBLE",
-    "percentual_sia": "DOUBLE",
-    "sia_acima_25": "SMALLINT"
-   }
   },
   {
    "nome": "drg/cirurgia_ambulatorial/cirurgia_ambulatorial_procedimentos.parquet",
@@ -5726,27 +5647,6 @@
    }
   },
   {
-   "nome": "drg/cirurgia_ambulatorial/producao_sia.parquet",
-   "caminho": "drg/cirurgia_ambulatorial/producao_sia.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__cirurgia_ambulatorial__producao_sia.parquet",
-   "tamanho": 1365077,
-   "sha256": "a57c9a5388826c55cf0b860f31fbb5f1fa061ce0279e9b85bdcf8f3ea5ddf0d9",
-   "linhas": 57888,
-   "colunas": {
-    "cnes": "INTEGER",
-    "ano": "INTEGER",
-    "instrumento": "VARCHAR",
-    "atos_sia": "DOUBLE",
-    "atos_sia_producao": "DOUBLE",
-    "producao_sia_ponderada": "DOUBLE",
-    "producao_sia_ponderada_todos": "DOUBLE",
-    "valor_sia_tabela": "DOUBLE",
-    "valor_sia_pago": "DOUBLE",
-    "versao_pesos": "VARCHAR",
-    "versao": "VARCHAR"
-   }
-  },
-  {
    "nome": "drg/pesos/sus_2024_2025_versao_1_0/piso_0dia.parquet",
    "caminho": "drg/pesos/sus_2024_2025_versao_1_0/piso_0dia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__pesos__sus_2024_2025_versao_1_0__piso_0dia.parquet",
@@ -5761,49 +5661,16 @@
    }
   },
   {
-   "nome": "drg/pesos/sus_2024_2025_versao_1_0/episodios.json",
-   "caminho": "drg/pesos/sus_2024_2025_versao_1_0/episodios.json",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__pesos__sus_2024_2025_versao_1_0__episodios.json",
-   "tamanho": 13174,
-   "sha256": "e640fbd79ee063076bbc29ef1008cdf7d4e9939f61303e6af7cece34bd630211",
-   "linhas": null
-  },
-  {
    "nome": "drg/pesos/sus_2024_2025_versao_1_0/cauda_p99.parquet",
    "caminho": "drg/pesos/sus_2024_2025_versao_1_0/cauda_p99.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__pesos__sus_2024_2025_versao_1_0__cauda_p99.parquet",
-   "tamanho": 8624,
-   "sha256": "a6008c5a54d662e69aeff688ffb673248a88047b05cf02edadb0ca5c95248678",
+   "tamanho": 8635,
+   "sha256": "5aebd4fd92ff4f6a3eee30a4a40bf5a8dcfe3dec89c9a51ae99424cc3c8e48de",
    "linhas": 652,
    "colunas": {
     "drg": "VARCHAR",
     "teto_dias": "DOUBLE",
     "aih": "BIGINT"
-   }
-  },
-  {
-   "nome": "drg/episodio_agregados.parquet",
-   "caminho": "drg/episodio_agregados.parquet",
-   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/drg-auxiliares/drg__episodio_agregados.parquet",
-   "tamanho": 6119410,
-   "sha256": "7ea4eac592abaf77367075df211b14ed5af1469fc90f2605a0dc7cc564d80c49",
-   "linhas": 117787,
-   "colunas": {
-    "nivel": "VARCHAR",
-    "chave": "VARCHAR",
-    "ano_arquivo": "SMALLINT",
-    "classe": "VARCHAR",
-    "episodios": "BIGINT",
-    "aih": "DOUBLE",
-    "soma_peso_episodio": "DOUBLE",
-    "soma_peso_fragmentos": "DOUBLE",
-    "soma_peso_base": "DOUBLE",
-    "recurso": "DOUBLE",
-    "dias": "DOUBLE",
-    "dias_esperados": "DOUBLE",
-    "obitos": "DOUBLE",
-    "obitos_esperados": "DOUBLE",
-    "episodios_so_fortes": "BIGINT"
    }
   }
  ]

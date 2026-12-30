@@ -1,6 +1,6 @@
 # Cobertura: Complexidade das internações do SUS (agrupador adaptado)
 
-> Adaptação experimental, feita pelo Tabulador SUS, da lógica pública de agrupamento da Noruega (NordDRG, Helsedirektoratet), pelo método de grupos de diagnóstico relacionados (DRG), aplicada às AIH do SIH/SUS (FTP público do DATASUS), 2008 a 2025 (mesma lógica em todos os anos). Não é o NordDRG oficial. Pesos congelados "pesos SUS 2024–2025 versão 1.0" (SIH 2024–2025) e nomes dos grupos traduzidos para o português pelo Tabulador SUS. Funil de mortalidade por estabelecimento e ano: experimental, não é ranking nem medida isolada de qualidade. Cirurgia ambulatorial: grupos e pesos próprios do Tabulador SUS e a produção cirúrgica ponderada por estabelecimento e ano (AIH e SIA, percentual no SIA e marca acima de 25%), fora do índice de complexidade. Episódios (AIH ligadas): só agregados, com supressão abaixo de 10 episódios. Derivação experimental do Tabulador SUS; não é publicação oficial do Ministério da Saúde nem do Helsedirektoratet, e não tem ligação com produtos comerciais de DRG. As tabelas norueguesas do NordDRG não são redistribuídas.
+> Adaptação experimental, feita pelo Tabulador SUS, da lógica pública de agrupamento da Noruega (NordDRG, Helsedirektoratet), pelo método de grupos de diagnóstico relacionados (DRG), aplicada às AIH do SIH/SUS (FTP público do DATASUS), 2008 a 2025 (mesma lógica em todos os anos). Não é o NordDRG oficial. Pesos congelados "pesos SUS 2024–2025 versão 1.0" (SIH 2024–2025) e nomes dos grupos traduzidos para o português pelo Tabulador SUS. Cirurgia ambulatorial: grupos e pesos próprios do Tabulador SUS, usados no piso da AIH cirúrgica de 0 dia. Derivação experimental do Tabulador SUS; não é publicação oficial do Ministério da Saúde nem do Helsedirektoratet, e não tem ligação com produtos comerciais de DRG. As tabelas norueguesas do NordDRG não são redistribuídas.
 
 | Tabela | Ano | Arquivos | Linhas | Tamanho |
 |---|---|---:|---:|---:|
@@ -24,4 +24,4 @@
 | `drg_aih` | 2025 | 27 | 14.648.527 | 191,2 MB |
 | `drg_aih` | 2026 | 27 | 11.160.893 | 146,9 MB |
 
-Total: 513 arquivos, 227.938.672 linhas, 2775,6 MB. Auxiliares (tabelas de códigos): 35 arquivos no release `drg-auxiliares`.
+Total: 513 arquivos, 227.938.672 linhas, 2775,6 MB. Auxiliares (tabelas de códigos): 28 arquivos no release `drg-auxiliares`.
