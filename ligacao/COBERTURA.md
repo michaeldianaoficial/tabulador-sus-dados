@@ -4,25 +4,6 @@
 
 | Tabela | Ano | Arquivos | Linhas | Tamanho |
 |---|---|---:|---:|---:|
-| `ligacao_nefrologia_estabelecimento` | 2008 | 1 | 280 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2009 | 1 | 303 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2010 | 1 | 324 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2011 | 1 | 348 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2012 | 1 | 346 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2013 | 1 | 371 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2014 | 1 | 415 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2015 | 1 | 434 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2016 | 1 | 468 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2017 | 1 | 488 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2018 | 1 | 510 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2019 | 1 | 551 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2020 | 1 | 527 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2021 | 1 | 546 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2022 | 1 | 630 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2023 | 1 | 683 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2024 | 1 | 700 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2025 | 1 | 751 | 0,0 MB |
-| `ligacao_nefrologia_estabelecimento` | 2026 | 1 | 681 | 0,0 MB |
 | `ligacao_nefrologia_municipio` | 2008 | 1 | 191 | 0,0 MB |
 | `ligacao_nefrologia_municipio` | 2009 | 1 | 208 | 0,0 MB |
 | `ligacao_nefrologia_municipio` | 2010 | 1 | 216 | 0,0 MB |
@@ -119,4 +100,4 @@
 | `ligacao_oncologia_quimio_municipio` | 2025 | 1 | 4.784 | 0,0 MB |
 | `ligacao_oncologia_quimio_municipio` | 2026 | 1 | 4.354 | 0,0 MB |
 
-Total: 114 arquivos, 152.060 linhas, 2,1 MB. Auxiliares (tabelas de códigos): 5 arquivos no release `ligacao-auxiliares`.
+Total: 95 arquivos, 142.704 linhas, 1,8 MB. Auxiliares (tabelas de códigos): 5 arquivos no release `ligacao-auxiliares`.
