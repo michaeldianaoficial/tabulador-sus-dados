@@ -2,7 +2,7 @@
  "formato": 1,
  "conjunto": "tipologias",
  "titulo": "Tipologias: grupos de comparação de municípios e hospitais",
- "gerado_em": "2026-12-30T17:54:33-03:00",
+ "gerado_em": "2026-12-31T18:04:09-03:00",
  "fonte": {
   "acesso": "público (dados de entrada) e classificação própria",
   "orgao": "vários (IBGE, Tesouro Nacional, ANS, Ministério da Saúde: CNES, SIH, regiões de saúde e e-Gestor APS)",
@@ -117,8 +117,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2008/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2008/painel_tipologia_hospital_2008_tipologia.parquet",
-   "tamanho": 436590,
-   "sha256": "44541c605af9f8f8243554dc50cdf5261a37899c2e52e26a85421ce4f4bd8047",
+   "tamanho": 436564,
+   "sha256": "fec5ab1bba7390a267205e49a13e698b074237c92e8e6c7e905acd52453b2fe5",
    "linhas": 7351
   },
   {
@@ -127,8 +127,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2009/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2009/painel_tipologia_hospital_2009_tipologia.parquet",
-   "tamanho": 432501,
-   "sha256": "08f6d596ad78a8652efc955608ede50e625d66912e8b3415b7e5a5a89df0c5a0",
+   "tamanho": 432516,
+   "sha256": "acf007a04d1b4ce27a18dcd5181b3674796e22571813ab9e87cd4bf15ce12641",
    "linhas": 7402
   },
   {
@@ -137,8 +137,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2010/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2010/painel_tipologia_hospital_2010_tipologia.parquet",
-   "tamanho": 432845,
-   "sha256": "b89e56358a811731bf022ced5477c22280548987ce47c267b3e7befd2c2f84da",
+   "tamanho": 432852,
+   "sha256": "0e502020c66ae19075af43dff5b24df3713afb13096e2247ee3788d08886a0d5",
    "linhas": 7402
   },
   {
@@ -147,8 +147,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2011/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2011/painel_tipologia_hospital_2011_tipologia.parquet",
-   "tamanho": 426385,
-   "sha256": "a907b0a320761d6553988a28e2c064d84a852957abf93d31c1af3fccf210459c",
+   "tamanho": 426373,
+   "sha256": "00118d74fe7ef3a47c6e02aa8658f23a294c92f17e2ba9ceb5e7f800d42f6000",
    "linhas": 7263
   },
   {
@@ -157,8 +157,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2012/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2012/painel_tipologia_hospital_2012_tipologia.parquet",
-   "tamanho": 420809,
-   "sha256": "e005120cdf1c4aa7fcfa8712f4cf7228136b8e71c219c2c8f682fcc49a28a959",
+   "tamanho": 420811,
+   "sha256": "c7a6079383da72ac4982d4ebdf7a6c218223cff692a2685ca84a4652fd7d5095",
    "linhas": 7228
   },
   {
@@ -167,8 +167,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2013/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2013/painel_tipologia_hospital_2013_tipologia.parquet",
-   "tamanho": 416771,
-   "sha256": "ed2ed874b039d75acb4e45f6beda38217edfb5bef66bcdff5be60c0009fcaa16",
+   "tamanho": 416766,
+   "sha256": "f46f028933f00df199ba32544f6bb26382961763dfb464262cf5e49af6a257e6",
    "linhas": 7211
   },
   {
@@ -177,8 +177,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2014/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2014/painel_tipologia_hospital_2014_tipologia.parquet",
-   "tamanho": 414571,
-   "sha256": "ce2beb1f519f123df241d412ea488f806206e788fd49570d7df0a4d8db9ab78a",
+   "tamanho": 414582,
+   "sha256": "be7090c9ba66e2f2ba23fe03088fb50e98a2f8eeafc6c8d8525f1d9a584deaec",
    "linhas": 7249
   },
   {
@@ -187,8 +187,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2015/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2015/painel_tipologia_hospital_2015_tipologia.parquet",
-   "tamanho": 405994,
-   "sha256": "fc28dd61ba553635c8516afb9c950caf437d1d7ae0c50ab8e79094e7171d60a1",
+   "tamanho": 405996,
+   "sha256": "19d63599039d7542a1926fb1d643193fbf2ca464463bf26ac6f38e5b73079052",
    "linhas": 7040
   },
   {
@@ -197,8 +197,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2016/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2016/painel_tipologia_hospital_2016_tipologia.parquet",
-   "tamanho": 400386,
-   "sha256": "be6c89c1567466b668cf21dee3861be1da69bbf5639a6848950da06072b4a1c1",
+   "tamanho": 400387,
+   "sha256": "a7f49b19f646cb83c88e07c5fb56ca445ac32dca50146ba15265edbb5c728cad",
    "linhas": 6996
   },
   {
@@ -207,8 +207,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2017/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2017/painel_tipologia_hospital_2017_tipologia.parquet",
-   "tamanho": 398598,
-   "sha256": "d64d33d87886300861709c05d36fd6d9c4aa1eff2e7dc49a7e5a8fe0e4fffa41",
+   "tamanho": 398602,
+   "sha256": "0d0ba75f23f48503960ce501ff3551e73356a47c22ea74c79c10f0cf0c465b0b",
    "linhas": 7038
   },
   {
@@ -217,8 +217,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2018/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2018/painel_tipologia_hospital_2018_tipologia.parquet",
-   "tamanho": 395291,
-   "sha256": "c0ef5f558d1e1bfd7a5aaea10cb516652232b8ccf5df5f67100f2a650c75c4e0",
+   "tamanho": 395281,
+   "sha256": "fe9457a4bfbd9751d584454e2847175f5de7331614125faa61a3777f22c40cec",
    "linhas": 6910
   },
   {
@@ -227,8 +227,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2019/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2019/painel_tipologia_hospital_2019_tipologia.parquet",
-   "tamanho": 393438,
-   "sha256": "3a41bdd52fcaaa78ab7b2b04a419cc98c0401f20f3ac4ee3e48986b2a0742fd5",
+   "tamanho": 393440,
+   "sha256": "c92904e7f4034376f4c346a4fdabad14750ccc6e8a1fbce12e8aa190dafb5e2c",
    "linhas": 6893
   },
   {
@@ -237,8 +237,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2020/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2020/painel_tipologia_hospital_2020_tipologia.parquet",
-   "tamanho": 406202,
-   "sha256": "df3a31cb2ece240c8f73c97e20a5d61f5cf31e3054574c1d4111061189b25d65",
+   "tamanho": 406191,
+   "sha256": "5bffb840d4eba6334ac8bb6e2290b1737c8fe08d86651237388cbf2d9b370e96",
    "linhas": 7179
   },
   {
@@ -247,8 +247,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2021/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2021/painel_tipologia_hospital_2021_tipologia.parquet",
-   "tamanho": 411300,
-   "sha256": "a9b0feb67745d4da24aee9cb0e2b6b7b8a3e92a0a454f1dafe97196d49767231",
+   "tamanho": 411292,
+   "sha256": "f493a722bf030dd377d1d8fa2a8624deb7fa45d1f98d99c4b45f1632e8a810ff",
    "linhas": 7273
   },
   {
@@ -257,8 +257,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2022/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2022/painel_tipologia_hospital_2022_tipologia.parquet",
-   "tamanho": 409425,
-   "sha256": "230f800773378108054e79d0d6dd5b2c48311df2fb5d7deb330d4e09f7013eeb",
+   "tamanho": 409423,
+   "sha256": "4876403b7614c532056c1106b4ce5f50efcbf5649697a2777b432aee36727533",
    "linhas": 7231
   },
   {
@@ -267,8 +267,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2023/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2023/painel_tipologia_hospital_2023_tipologia.parquet",
-   "tamanho": 409277,
-   "sha256": "99afe48e3e1bb2e276e364b514fc99eefe756b06bb8665528ceaf10b4f9a9316",
+   "tamanho": 409265,
+   "sha256": "ddeb1e6c1882684bef2f573a2717a33cfe3f3053fabc6a29443060ac2f77a16a",
    "linhas": 7257
   },
   {
@@ -277,8 +277,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2024/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2024/painel_tipologia_hospital_2024_tipologia.parquet",
-   "tamanho": 414220,
-   "sha256": "d73af5ef9d613e5bab75ff9a5edf524b7f8aa8ead986056e360c861be2fe1178",
+   "tamanho": 414218,
+   "sha256": "a8972216e1919695f03b6abda671b4a4bd2a0d53b79b2eee94fe26ce97c9ae32",
    "linhas": 7385
   },
   {
@@ -287,8 +287,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_hospital/ano_arquivo=2025/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2025/painel_tipologia_hospital_2025_tipologia.parquet",
-   "tamanho": 420087,
-   "sha256": "ee30db8791cfa359a6c9260e285c9c685d4ab892aea0295bffac643e532e534a",
+   "tamanho": 420091,
+   "sha256": "b2cf07620c497369c7d2732dfa8f4ee2596dbb6bfebf168b4c1b59eeae85ae76",
    "linhas": 7462
   },
   {
@@ -297,8 +297,8 @@
    "chave": "vizinhos",
    "caminho": "fatos/painel_tipologia_hospital_vizinhos/ano_arquivo=2025/vizinhos.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2025/painel_tipologia_hospital_vizinhos_2025_vizinhos.parquet",
-   "tamanho": 848403,
-   "sha256": "d1005ccb7b3a98eb886540b0f517841d3cdee1d81a104b74c39233d09f220339",
+   "tamanho": 848012,
+   "sha256": "59219dad05bdefb97619bf3e1f8546102bb30ada49247cd62a6b197ce1ee1841",
    "linhas": 98404
   },
   {
@@ -307,8 +307,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_municipio/ano_arquivo=2016/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2016/painel_tipologia_municipio_2016_tipologia.parquet",
-   "tamanho": 258872,
-   "sha256": "931d3cbd122eab77e2cef130934f4776b07496cc79edcf0c959f8e3ee3065038",
+   "tamanho": 258883,
+   "sha256": "a4155c019ac251e95692975bee01c2d0217182ba0c1d61ab592a8ab64d02d223",
    "linhas": 11140
   },
   {
@@ -317,8 +317,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_municipio/ano_arquivo=2017/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2017/painel_tipologia_municipio_2017_tipologia.parquet",
-   "tamanho": 258553,
-   "sha256": "bbdfcfbd3d7a6208dbea67a8fcbef05ca183058e2c8f0bd491266f8655059099",
+   "tamanho": 258560,
+   "sha256": "914ff74b205332534c547905f246c701122d712192c6deaa91281e987bdd0a91",
    "linhas": 11140
   },
   {
@@ -327,8 +327,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_municipio/ano_arquivo=2018/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2018/painel_tipologia_municipio_2018_tipologia.parquet",
-   "tamanho": 258378,
-   "sha256": "1c27675151e55a79a713d975d26dab4eed0f3e149fab4e2d85db9b0a86174618",
+   "tamanho": 258356,
+   "sha256": "fdac0aea5662a38684cfc413c1c06da9a9a979bdf8a34bace2afb26e812362af",
    "linhas": 11140
   },
   {
@@ -337,8 +337,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_municipio/ano_arquivo=2019/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2019/painel_tipologia_municipio_2019_tipologia.parquet",
-   "tamanho": 258067,
-   "sha256": "d9ba4c0189b4d26d859d5ee7bcd5c2b7d1bf358efcff60e22c526a97abde6474",
+   "tamanho": 258081,
+   "sha256": "353d84c27dab81c38bba11de925a1d0da146fe794095bbcdf2117ab06cd739c9",
    "linhas": 11140
   },
   {
@@ -347,8 +347,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_municipio/ano_arquivo=2022/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2022/painel_tipologia_municipio_2022_tipologia.parquet",
-   "tamanho": 258312,
-   "sha256": "40f9afaf3995a76fb7235fdc1f0f85e00b6756f74d4484326316046da219dbf8",
+   "tamanho": 258291,
+   "sha256": "64a5d41f72a60e2a15a39e7ef0e14a35ce1c0a443fc27b4b2d3f57cde2977ed3",
    "linhas": 11140
   },
   {
@@ -357,8 +357,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_municipio/ano_arquivo=2023/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2023/painel_tipologia_municipio_2023_tipologia.parquet",
-   "tamanho": 258211,
-   "sha256": "fb6c871994fb3233368ea42d6ed6775337f4bbeeda00c38355407467b9c57f4e",
+   "tamanho": 258221,
+   "sha256": "9b1002011fd27c4f4e850cea149d2f4ec6c9ef640c78dd51a9f43d7d4161d1d0",
    "linhas": 11140
   },
   {
@@ -367,8 +367,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_municipio/ano_arquivo=2024/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2024/painel_tipologia_municipio_2024_tipologia.parquet",
-   "tamanho": 260249,
-   "sha256": "169a1baf62dcbc00f7a266369bf03f16910f8a6a2d8d8d54941c73790ddd25b1",
+   "tamanho": 260242,
+   "sha256": "1f0ceb639cc5fa21ff6887bb8480be4eb0e71457f158195c567904b18445e039",
    "linhas": 11140
   },
   {
@@ -377,8 +377,8 @@
    "chave": "tipologia",
    "caminho": "fatos/painel_tipologia_municipio/ano_arquivo=2025/tipologia.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2025/painel_tipologia_municipio_2025_tipologia.parquet",
-   "tamanho": 259157,
-   "sha256": "76ff081e96edcda76e4914e63af5a9c485b8c677b8d7d62b29b51cefb39a9e88",
+   "tamanho": 259158,
+   "sha256": "cc889cd69f83b30a466b87b8e13725b55cf6eff1ad5d64daffd40a4e446ef639",
    "linhas": 11142
   },
   {
@@ -387,8 +387,8 @@
    "chave": "vizinhos",
    "caminho": "fatos/painel_tipologia_vizinhos/ano_arquivo=2025/vizinhos.parquet",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-2025/painel_tipologia_vizinhos_2025_vizinhos.parquet",
-   "tamanho": 5830485,
-   "sha256": "47bfda9c78e6fc2b74db36e3d68832094d51b3760f3be14c55349ae3b39e11c4",
+   "tamanho": 5828806,
+   "sha256": "3daef8ff32a92cf946ab736109ab209f32e72f255d228760484d08ba53ff8820",
    "linhas": 665304
   }
  ],
@@ -617,8 +617,8 @@
    "nome": "painel_municipio/tipologias.json",
    "caminho": "painel_municipio/tipologias.json",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/tipologias-auxiliares/painel_municipio__tipologias.json",
-   "tamanho": 641,
-   "sha256": "330f8cd2094662c3fe28a6d06f3f7b8302aaabe7f0f2b20f98ff35761a394ddd",
+   "tamanho": 642,
+   "sha256": "796a6efc919bcb2ba8c40aa90b19f30148b0503c6f64c1f0699ed17da6081a5f",
    "linhas": null
   }
  ]
