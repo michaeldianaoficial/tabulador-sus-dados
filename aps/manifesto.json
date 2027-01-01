@@ -1,6 +1,6 @@
 {
  "formato": 1,
- "gerado_em": "2026-12-20T01:48:09-03:00",
+ "gerado_em": "2027-01-01T06:01:39-03:00",
  "fonte": {
   "acesso": "público",
   "descricao": "Dados baixados do acesso público do SIAPS: painel público \"Práticas assistenciais\" do Ministério da Saúde, sem login e sem acesso restrito.",
@@ -67,7 +67,7 @@
  "catalogo": {
   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-catalogos/catalogos.json",
   "tamanho": 2641613,
-  "sha256": "029bc755b7688a6343ea1235cd08b691ccf306a0254065b4c1bd35a24984607b"
+  "sha256": "c6db2c618bf4aca760a69b9a42acba79acc83710a8bf6fb48a052a23f56e1724"
  },
  "arquivos": [
   {
@@ -1661,6 +1661,16 @@
    "carregado_em": "2026-12-17T23:10:28-03:00"
   },
   {
+   "tabela": "ac_tipo",
+   "competencia": "202607",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2026/ac_tipo_202607.parquet",
+   "tamanho": 35904,
+   "sha256": "ed0b8d73094d1f384259aebdd1bda01b8e672ec7e923e6adeffbfbabe70e6f55",
+   "linhas": 21306,
+   "quantidade": 730396,
+   "carregado_em": "2027-01-01T05:09:04-03:00"
+  },
+  {
    "tabela": "ai_diagnostico",
    "competencia": "201304",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/ai_diagnostico_201304.parquet",
@@ -3249,6 +3259,16 @@
    "linhas": 7838233,
    "quantidade": 35586376,
    "carregado_em": "2026-12-03T08:15:52"
+  },
+  {
+   "tabela": "ai_diagnostico",
+   "competencia": "202607",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2026/ai_diagnostico_202607.parquet",
+   "tamanho": 16938354,
+   "sha256": "2daa23724cfdba5ecf9797f7f04953440790134d744233bc4692cf9bc727b623",
+   "linhas": 8411486,
+   "quantidade": 39942977,
+   "carregado_em": "2027-01-01T05:26:00-03:00"
   },
   {
    "tabela": "od_faixa_sexo",
@@ -4841,6 +4861,16 @@
    "carregado_em": "2026-12-17T23:10:39-03:00"
   },
   {
+   "tabela": "od_faixa_sexo",
+   "competencia": "202607",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2026/od_faixa_sexo_202607.parquet",
+   "tamanho": 188507,
+   "sha256": "d6c486b3175161b38441f39f940b67de855d73431b540e6ae31e692fccafb811",
+   "linhas": 120101,
+   "quantidade": 5431022,
+   "carregado_em": "2027-01-01T05:11:09-03:00"
+  },
+  {
    "tabela": "pr_procedimento",
    "competencia": "201304",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/pr_procedimento_201304.parquet",
@@ -6431,6 +6461,16 @@
    "carregado_em": "2026-12-18T04:18:58-03:00"
   },
   {
+   "tabela": "pr_procedimento",
+   "competencia": "202607",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2026/pr_procedimento_202607.parquet",
+   "tamanho": 5783457,
+   "sha256": "f42ff7565e37e139efbdf0f0fa8d5dab28f620fb4af619892e5f4b08071c4f50",
+   "linhas": 3726661,
+   "quantidade": 135600075,
+   "carregado_em": "2027-01-01T05:35:31-03:00"
+  },
+  {
    "tabela": "vd_desfecho",
    "competencia": "201304",
    "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2013/vd_desfecho_201304.parquet",
@@ -8019,6 +8059,16 @@
    "linhas": 279084,
    "quantidade": 68746849,
    "carregado_em": "2026-12-17T23:11:18-03:00"
+  },
+  {
+   "tabela": "vd_desfecho",
+   "competencia": "202607",
+   "url": "https://github.com/michaeldianaoficial/tabulador-sus-dados/releases/download/aps-2026/vd_desfecho_202607.parquet",
+   "tamanho": 494027,
+   "sha256": "fba955220c5402f4d17ad44ed16de066bea37092a16da10341cf6ffbee974ac9",
+   "linhas": 280747,
+   "quantidade": 71773800,
+   "carregado_em": "2027-01-01T05:14:26-03:00"
   }
  ]
 }
